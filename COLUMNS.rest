@@ -144,3 +144,7 @@ root@localhost : information_schema 09:29:07> show full columns from sbtest.sbte
 +-------+------------------+-----------+------+-----+---------+----------------+---------------------------------+---------+
 4 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`COLLATION_CHARACTER_SET_APPLICABILITY表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLLATION_CHARACTER_SET_APPLICABILITY>`_ |下一篇：`COLUMN_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMN_PRIVILEGES>`_ 
