@@ -54,3 +54,7 @@ root@localhost : test 11:59:18> SELECT * FROM INFORMATION_SCHEMA.INNODB_FT_INDEX
 +------+--------------+-------------+-----------+--------+----------+
 8 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_FT_INDEX_TABLE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_INDEX_TABLE>`_ |下一篇：`INNODB_SYS_TABLESPACES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLESPACES>`_ 
