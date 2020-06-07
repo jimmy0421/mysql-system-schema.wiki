@@ -112,3 +112,7 @@ NOT_YOUNG_MAKE_PER_THOUSAND_GETS: 0
               UNCOMPRESS_CURRENT: 0
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_CMPMEM和INNODB_CMPMEM_RESET表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_CMPMEM%E5%92%8CINNODB_CMPMEM_RESET>`_ |下一篇：`INNODB_SYS_COLUMNS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_COLUMNS>`_ 
