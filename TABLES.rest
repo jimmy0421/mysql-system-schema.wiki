@@ -112,3 +112,7 @@ Create_options: max_rows=1000000
 # 或者使用like子句
 show table status from sbtest like 'sbtest1';
 ```
+
+------
+
+上一篇：`STATISTICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/STATISTICS>`_ |下一篇：`TABLESPACES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLESPACES>`_ 
