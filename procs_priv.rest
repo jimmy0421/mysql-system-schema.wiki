@@ -23,3 +23,7 @@ CREATE TABLE `procs_priv` (
   \* Timestamp：和tables_priv表中的Timestamp字段含义相同
 
   \* Grantor：和tables_priv表中的Grantor字段含义相同
+
+------
+
+上一篇：`columns_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/columns_priv>`_ |下一篇：`proxies_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/proxies_priv>`_ 
