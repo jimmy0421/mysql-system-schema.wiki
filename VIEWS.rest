@@ -57,3 +57,6 @@ COLLATION_CONNECTION: utf8_general_ci
 1 row in set (0.02 sec)
 ```
 
+------
+
+上一篇：`USER_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/USER_PRIVILEGES>`_ |下一篇：`INNODB_LOCKS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCKS>`_ 
