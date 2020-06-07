@@ -1,5 +1,5 @@
 * INFORMATION_SCHEMA提供了对数据库元数据、统计信息、以及有关MySQL Server的信息访问（例如：数据库名或表名，字段的数据类型和访问权限等）。该库中保存的信息也可以称为MySQL的数据字典或系统目录
- * 在每个MySQL 实例中都有一个独立的INFORMATION_SCHEMA，用来存储MySQL实例中所有其他数据库的基本信息。INFORMATION_SCHEMA数据库下包含多个只读表(非持久表)，所以在磁盘中的数据目录下没有对应的关联文件，且不能对这些表设置触发器。虽然在查询时可以使用USE语句将默认数据库设置为INFORMATION_SCHEMA，但该库下的所有表是只读的，不能执行INSERT、UPDATE、DELETE等数据变更操作。
+ ** 在每个MySQL 实例中都有一个独立的INFORMATION_SCHEMA，用来存储MySQL实例中所有其他数据库的基本信息。INFORMATION_SCHEMA数据库下包含多个只读表(非持久表)，所以在磁盘中的数据目录下没有对应的关联文件，且不能对这些表设置触发器。虽然在查询时可以使用USE语句将默认数据库设置为INFORMATION_SCHEMA，但该库下的所有表是只读的，不能执行INSERT、UPDATE、DELETE等数据变更操作。
 
 * 针对INFORMATION_SCHEMA下的表的查询操作可以替代一些show查询语句（例如：SHOW DATABASES，SHOW TABLES等），与使用show语句相比，通过查询INFORMATION_SCHEMA下的表获取数据有以下优势：
  * 它符合"Codd法则"，所有的访问都是基于表的访问完成的。
