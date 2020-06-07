@@ -32,3 +32,7 @@ CREATE TEMPORARY TABLE `TABLESPACES` (
 ```
 # 暂无，需要创建NDB存储引擎表
 ```
+
+------
+
+上一篇：`TABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLES>`_ |下一篇：`TABLE_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ 
