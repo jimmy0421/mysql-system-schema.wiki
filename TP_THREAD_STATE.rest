@@ -42,3 +42,7 @@ root@localhost : information_schema 12:25:07> select * from TP_THREAD_STATE limi
 +-------------+------------------+---------------+-----------+
 5 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`TP_THREAD_GROUP_STATS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_GROUP_STATS>`_ |下一篇：`CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS>`_ 
