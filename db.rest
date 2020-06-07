@@ -69,3 +69,7 @@ Create_tmp_table_priv: N
          Trigger_priv: N
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/user>`_ |下一篇：`tables_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/tables_priv>`_ 
