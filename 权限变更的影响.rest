@@ -8,3 +8,7 @@
   \* PS：如果回收了某用户的某库的权限，但客户端是已经建立连接的且客户端当前默认库正好是已回收权限的库，则如果客户端不使用use db_name;语句切换默认库，对于该客户端来讲可能无法感知到库级别权限发生了修改
  * 对于全局权限和密码的修改，不影响已建立连接的客户端，只针对重连或新创建的客户端连接生效
 * 如果Server 启动时使用了--skip-grant-tables选项，则Server不会读权限表，也不会进行任何访问权限控制，这个时候任何人都可以免密码登录数据库并可以做任何事情，这种情况除非维护时间窗口，否则禁止使用，在这种情况下，如果要重新加载权限表，无需重新启动，只需要执行flush privileges;语句即可
+
+------
+
+上一篇：`第二阶段(权限检查) <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5(%E6%9D%83%E9%99%90%E6%A3%80%E6%9F%A5)>`_ |下一篇：`MySQL 常见连接问题 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98>`_ 
