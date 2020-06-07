@@ -58,3 +58,7 @@ INSERT INTO mysql.engine_cost
   CURRENT_TIMESTAMP, 'Using a slower disk for InnoDB');
 FLUSH OPTIMIZER_COSTS;
 ```
+
+------
+
+上一篇：`proc表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/proc>`_ |下一篇：`server_cost表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/server_cost>`_ 
