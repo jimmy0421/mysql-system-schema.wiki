@@ -9,7 +9,7 @@
 ##### [1.1.4. 权限变更的影响](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D)
 ##### [1.1.5. MySQL 常见连接问题](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98)
 #### 1.2. MySQL 访问权限系统表定义详解
-* MySQL 访问权限系统表包含如下几张表：
+MySQL 访问权限系统表包含如下几张表：
  * user：包含用户帐户和全局权限和其他非权限列表(安全配置选项和资源控制选项列)
  * db：数据库级别的权限表
  * tables_priv：表级别的权限表
@@ -17,7 +17,7 @@
  * procs_priv：存储过程和函数权限表
  * proxies_priv：代理用户权限表
 
-* 要更改权限表的内容，推荐使用帐号管理语句（如：CREATE USER、GRANT、REVOKE）来间接修改，不建议直接使用DML语句修改权限表，否则后果自负
+要更改权限表的内容，推荐使用帐号管理语句（如：CREATE USER、GRANT、REVOKE）来间接修改，不建议直接使用DML语句修改权限表，否则后果自负
 ##### 1.2.1. user
 ##### 1.2.2. db
 ##### 1.2.3. tables_priv
