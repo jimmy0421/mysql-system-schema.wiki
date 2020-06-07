@@ -81,3 +81,7 @@ Empty set (0.00 sec)
  * 在server运行期间动态修改connection_control_failed_connections_threshold系统变量，将导致所有客户端的计数被删除
  * 该表中记录的是没有匹配到正确的帐号名或者密码的客户端（但在mysql.user表中有正确的host记录的），如果客户端在mysql.user表中没有正确的host记录，则CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS表中不会记录任何信息（因为server在更早的阶段已经拒绝了该客户端的连接，此时该客户端对于该表不可见）
  * 该information_schema表需要额外安装插件才能使用，参考链接：https://dev.mysql.com/doc/refman/5.7/en/connection-control-installation.html
+
+------
+
+上一篇：`TP_THREAD_STATE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_STATE>`_ |下一篇：`information_schema详解 附录 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95>`_ 
