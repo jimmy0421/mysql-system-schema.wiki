@@ -24,3 +24,6 @@ root@localhost : mysql 10:31:59> select * from audit_log_filter;
 1 row in set (0.00 sec)
 ```
 
+------
+
+上一篇：`日志审计表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E5%AE%A1%E8%AE%A1%E8%A1%A8>`_ |下一篇：`audit_log_user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_user%E8%A1%A8>`_ 
