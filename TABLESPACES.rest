@@ -1,0 +1,34 @@
+* 该表提供查询关于活跃表空间的相关信息（主要记录的是NDB存储引擎表空间信息）
+ * 该表为Memory引擎临时表
+ * 注意：该表不提供有关InnoDB存储引擎的表空间的信息。 对于InnoDB表空间元数据信息，请查询INNODB_SYS_TABLESPACES和INNODB_SYS_DATAFILES表。另外，从MySQL 5.7.8开始，INFORMATION_SCHEMA.FILES表也提供查询InnoDB表空间的元数据信息
+
+* 表定义语句
+```
+CREATE TEMPORARY TABLE `TABLESPACES` (
+  `TABLESPACE_NAME` varchar(64) NOT NULL DEFAULT '',
+  `ENGINE` varchar(64) NOT NULL DEFAULT '',
+  `TABLESPACE_TYPE` varchar(64) DEFAULT NULL,
+  `LOGFILE_GROUP_NAME` varchar(64) DEFAULT NULL,
+  `EXTENT_SIZE` bigint(21) unsigned DEFAULT NULL,
+  `AUTOEXTEND_SIZE` bigint(21) unsigned DEFAULT NULL,
+  `MAXIMUM_SIZE` bigint(21) unsigned DEFAULT NULL,
+  `NODEGROUP_ID` bigint(21) unsigned DEFAULT NULL,
+  `TABLESPACE_COMMENT` varchar(2048) DEFAULT NULL
+) ENGINE=MEMORY DEFAULT CHARSET=utf8
+```
+
+* 表字段含义（该表中的所有字段为 "MySQL extension" 列）
+ * TABLESPACE_NAME：表空间文件名称
+ * ENGINE：引擎名称
+ * TABLESPACE_TYPE：表空间类型
+ * LOGFILE_GROUP_NAME：日志文件组名称
+ * EXTENT_SIZE：区块大小
+ * AUTOEXTEND_SIZE：自动扩展大小
+ * MAXIMUM_SIZE：表空间文件最大大小
+ * NODEGROUP_ID：节点ID
+ * TABLESPACE_COMMENT：表空间文件注释信息
+
+* 表记录内容示例
+```
+# 暂无，需要创建NDB存储引擎表
+```
