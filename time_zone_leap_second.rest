@@ -23,3 +23,7 @@ root@localhost : mysql 04:51:44> select * from time_zone_leap_second;
 | 94694401 | 2 |
 ......
 ```
+
+------
+
+上一篇：`time_zone表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone>`_ |下一篇：`time_zone_name表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_name>`_ 
