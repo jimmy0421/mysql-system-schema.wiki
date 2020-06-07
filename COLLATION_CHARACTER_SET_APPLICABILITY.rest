@@ -32,3 +32,7 @@ admin@localhost : information_schema 03:32:28> select * from COLLATION_CHARACTER
 +-------------------+--------------------+
 20 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`COLLATIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLLATIONS>`_ |下一篇：`COLUMNS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMNS>`_ 
