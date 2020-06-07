@@ -49,3 +49,7 @@ root@localhost : (none) 12:53:44> select * from information_schema.INNODB_SYS_TA
 * PS：flag列bit位值解释
  * 详见链接：https://dev.mysql.com/doc/refman/5.7/en/innodb-sys-tables-table.html
  * 链接中的表格查看方法：例如flag列值为33，则在"Decimal Numeric Value" 列表示的十进制数字中，找到存在32与1的值的行，即第一行 和第三行，然后，从这两行的"Description"列的解释我们可以得出，该表的行存储格式要么为Dynamic要么为Compressed，而从ZIP_PAGE_SIZE 列值我们可以看到该表是否有使用压缩格式，从而可以进一步确定该表到底使用的何种行存储格式(当然，这个值对于一般使用者并无多大用处，了解即可)
+
+------
+
+上一篇：`INNODB_SYS_INDEXES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_INDEXES>`_ |下一篇：`INNODB_SYS_FIELDS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FIELDS>`_ 
