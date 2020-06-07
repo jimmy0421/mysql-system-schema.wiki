@@ -64,3 +64,7 @@ CHARACTER_MAXIMUM_LENGTH: 64
 ```
 
 * PS：对于存储过程或函数存在连续参数时，ORDINAL_POSITION列值为1,2,3,...这样记录。但对于存储函数中还有一行RETURNS子句的数据类型。它返回值不是一个真实的参数(可能是一堆字符串数据)，所以ORDINAL_POSITION列值记录为0，且PARAMETER_NAME和PARAMETER_MODE列值记录为NULL，因为此时函数返回的值没有参数名称，所以不适用
+
+------
+
+上一篇：`OPTIMIZER_TRACE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/OPTIMIZER_TRACE>`_ |下一篇：`PARTITIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARTITIONS>`_ 
