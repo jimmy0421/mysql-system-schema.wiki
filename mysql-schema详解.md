@@ -91,31 +91,45 @@ shell> mysql -u root mysql <file_name
 
 参考链接：https://dev.mysql.com/doc/refman/5.7/en/time-zone-support.html
 
-##### 2.9.1. time_zone
-##### 2.9.2. time_zone_leap_second
-##### 2.9.3. time_zone_name
-##### 2.9.4. time_zone_transition
-##### 2.9.5. time_zone_transition_type
-#### 2.10. servers
+##### [2.9.1. time_zone](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone)
+##### [2.9.2. time_zone_leap_second](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_leap_second)
+##### [2.9.3. time_zone_name](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_name)
+##### [2.9.4. time_zone_transition](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition)
+##### [2.9.5. time_zone_transition_type](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition_type)
+#### [2.10. servers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers)
 ### 3、复制信息表
-#### 3.1. slave_master_info
-#### 3.2. slave_relay_log_info
-#### 3.3. slave_worker_info
-### 4、日志表
-#### 4.1. general_log
-#### 4.2. slow_log
-### 5、帮助信息表
-#### 5.1. help_category
-#### 5.2. help_keyword
-#### 5.3. help_relation
-#### 5.4. help_topic
+复制信息表用于在从库在复制主库的数据期间，用于保存从主库转发到从库的二进制日志事件、记录有关中继日志当前状态和位置的信息。一共有三种类型的日志，如下：
+* master.info文件或者mysql.slave_master_info表：用于保存从库的IO线程连接主库的连接状态、帐号、IP、端口、密码以及IO线程当前读取主库binlog的file和position等信息（被称为IO线程信息日志。默认情况下，IO线程的连接信息和状态保存在master.info文件中(默认位置在datadir下，可以使用master_info_file选项执行master.info文件路径)，如果需要保存在mysql.slave_master_info表中，需要在server启动之前设置master-info-repository = TABLE）
+* relay-log.info文件或者mysql.slave_relay_log_info表：从库的IO线程从主库获取到最新的binlog事件信息会先写入到从库本地的relay log中，SQL线程再去读取relay log解析并重放，而relay_log.info文件或者mysql.slave_relay_log_info表就是用于记录最新的relay log的file和position以及SQL线程当前重放的事件对应主库binlog的file和position（relay log即被称为中继日志，SQL线程位置被称为SQL线程信息日志。默认情况下，relay log的位置信息和SQL线程的位置信息保存在relay-log.info文件中(默认位置在datadir下，可以使用relay_log_info_file选项执行relay-log.info文件路径)，如果需要保存在mysql.slave_relay_log_info表中，需要在server启动之前设置relay-log-info-repository = TABLE）
+
+设置relay_log_info_repository和master_info_repository设置为TABLE可以提高数据库本身或者所在主机意外终止之后crash recovery的能力（这两张表是innodb表，可以保证crash之后表中的位置信息不丢失），且可以保证数据一致性
+
+从库crash时，SQL线程可能还有一部分relay log重放延迟，另外，IO线程的位置也可能正处于一个事务的中间，并不完整，所以必须在从库上启用参数relay-log-recovery=ON，启用该参数之后，从库crash recovery时会清理掉SQL线程未重放完成的relay log，并以SQL线程的位置为准重置掉IO线程的位置重新从主库请求
+
+这两张表在数据库实例启动时如果无法被mysqld初始化，则mysqld允许继续启动，但会在错误日志中写入警告信息，这种情况在MySQL从不支持该表的版本升级到支持该表的版本时常常遇见
+
+PS：
+* 不要尝试手动更新slave_master_info或slave_relay_log_info表，否则后果自负
+* 从库中复制线程在持续工作时，不允许任何可能对这两张表加写锁的语句执行，但允许对这两张表做只读的语句执行
+
+#### [3.1. slave_master_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_master_info)
+#### [3.2. slave_relay_log_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info)
+#### [3.3. slave_worker_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_worker_info)
+### [4、日志表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8)
+#### [4.1. general_log](https://github.com/xiaoboluo768/mysql-system-schema/wiki/general_log)
+#### [4.2. slow_log](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slow_log)
+### [5、帮助信息表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%B8%AE%E5%8A%A9%E4%BF%A1%E6%81%AF%E8%A1%A8)
+#### [5.1. help_category](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_category)
+#### [5.2. help_keyword](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_keyword)
+#### [5.3. help_relation](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_relation)
+#### [5.4. help_topic](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_topic)
 #### 5.5. MySQL 命令行帮助
-##### 5.5.1. Server端帮助文档
-##### 5.5.2. Client 端帮助文档
+##### [5.5.1. Server端帮助文档](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Server%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
+##### [5.5.2. Client 端帮助文档](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
 ### 6、其他
-#### 6.1. 日志审计表
-##### 6.1.1. audit_log_filter表
-##### 6.1.2. audit_log_user表
-#### 6.2. 防火墙规则表
-##### 6.2.1. firewall_users表
-##### 6.2.2. firewall_whitelist表
+#### [6.1. 日志审计表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E5%AE%A1%E8%AE%A1%E8%A1%A8)
+##### [6.1.1. audit_log_filter表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_filter%E8%A1%A8)
+##### [6.1.2. audit_log_user表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_user%E8%A1%A8)
+#### [6.2. 防火墙规则表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E9%98%B2%E7%81%AB%E5%A2%99%E8%A7%84%E5%88%99%E8%A1%A8)
+##### [6.2.1. firewall_users表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_users%E8%A1%A8)
+##### [6.2.2. firewall_whitelist表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_whitelist%E8%A1%A8)
