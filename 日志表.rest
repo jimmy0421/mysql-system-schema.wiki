@@ -50,3 +50,7 @@ RENAME TABLE general_log TO general_log_backup，general_log2 TO general_log;
 * PS：MySQL的查询日志、错误日志等是使用明文记录的，所以，这些日志中有可能会记录用户的明文密码信息，可以使用rewrite插件来使用原始格式记录，详见链接：
  * https://dev.mysql.com/doc/refman/5.7/en/plugin-types.html#query-rewrite-plugin-type
  * https://dev.mysql.com/doc/refman/5.7/en/rewriter-query-rewrite-plugin.html
+
+------
+
+上一篇：`slave_worker_info表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_worker_info>`_ |下一篇：`general_log表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/general_log>`_ 
