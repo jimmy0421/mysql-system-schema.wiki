@@ -39,3 +39,7 @@ root@localhost : test 11:58:58> SELECT * FROM INFORMATION_SCHEMA.INNODB_FT_CONFI
   \* stopword_table_name：用户定义的保存停用词表的数据库/表名。如果未自定义停用词表，则该项记录的value列为空
 
   \* use_stopword：表示是否使用停用词表，该停用词表在创建FULLTEXT索引时定义，默认停用词表为INFORMATION_SCHEMA.INNODB_FT_DEFAULT_STOPWORD
+
+------
+
+上一篇：`INNODB_SYS_DATAFILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ |下一篇：`INNODB_SYS_VIRTUAL表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_VIRTUAL>`_ 
