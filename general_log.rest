@@ -77,3 +77,7 @@ SET GLOBAL general_log ='ON';
  * 如果带密码的语句中，指定了密码是一个hash值时，则密码字符串不会被重写，例如：CREATE USER 'user1'@'localhost' IDENTIFIED BY PASSWORD 'not-so-secret';就会被原本原因地记录下来，但是如果去掉PASSWORD关键字CREATE USER 'user1'@'localhost' IDENTIFIED BY 'not-so-secret';，则在查询日志中就会被重写为：CREATE USER 'user1'@'localhost' IDENTIFIED WITH 'mysql_native_password' AS '<secret>'
 * 一些语法错误的SQL默认情况下也不会被记录到查询日志中，使用--low-raw选项启动Server会记录所有的原始SQL语句
 * 查询日志表中的时间戳信息来源于系统变量log_timestamps（包括慢查询日志文件和错误日志文件中的时间戳都来自此系统变量的值），该时间戳值在查询时可以使用CONVERT_TZ（）函数或通过设置会话将从这些表中的时间戳信息从本地系统时区转换为任何所需时区（修改会话级别的time_zone变量值）
+
+------
+
+上一篇：`日志表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8>`_ |下一篇：`slow_log表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slow_log>`_ 
