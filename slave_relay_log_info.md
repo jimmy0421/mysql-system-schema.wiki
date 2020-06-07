@@ -56,6 +56,7 @@ Number_of_workers: 16
 * 使用语句：FLUSH LOGS或mysqladmin flush-logs命令时
 * 当前中继日志文件的大小变得“太大”时，日志滚动规则如下：
  \* 如果max_relay_log_size系统变量的值大于0，那么中继日志按照此参数指定的大小进行滚动
+
  \* 如果max_relay_log_size系统变量的值为0，则中继日志按照max_binlog_size系统变量指定的大小进行滚动
 
 SQL线程在执行完relay log之后，会自行决定何时清理掉这些已经执行完成的relay log文件，但如果使用FLUSH LOGS语句或mysqladmin flush-logs命令强制滚动中继日志时，SQL线程可能会同时清理掉已经执行完成的relay log文件。
