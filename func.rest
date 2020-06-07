@@ -34,3 +34,7 @@ root@localhost : mysql 12:52:05> select * from func;
 +--------------------------------+-----+--------------+-----------+
 10 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`event表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/event>`_ |下一篇：`gtid_executed表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/gtid_executed>`_ 
