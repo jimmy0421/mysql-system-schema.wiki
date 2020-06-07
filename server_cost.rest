@@ -39,3 +39,7 @@ root@localhost : mysql 01:07:25> select * from server_cost;
  * key_compare_cost（默认0.1）：比较索引键值记录的成本常量。增加此值会让查询优化器认为查询较多索引键值是昂贵的。因为，查询计划会尽量避免文件排序(基于索引的排序)
  * memory_temptable_create_cost（默认2.0），memory_temptable_row_cost（默认0.2）：基于MEMORY存储引擎的内部临时表的成本估算常量。增加这些值会增加使用内部内存临时表的成本估计值，即会使得优化器偏向于更少使用它
  * row_evaluate_cost（默认值为0.2）：评估记录行的成本常量。与读取较少行的范围扫描相比，表扫描变得相对昂贵，查询计划会偏向于更少使用表扫描
+
+------
+
+上一篇：`engine_cost表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/engine_cost>`_ |下一篇：`event表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/event>`_ 
