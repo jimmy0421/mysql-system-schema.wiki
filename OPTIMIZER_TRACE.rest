@@ -149,3 +149,7 @@ Query OK, 0 rows affected (0.00 sec)
 ```
 
 * 参考资料：https://dev.mysql.com/doc/internals/en/optimizer-tracing.html
+
+------
+
+上一篇：`KEY_COLUMN_USAGE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/KEY_COLUMN_USAGE>`_ |下一篇：`PARAMETERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARAMETERS>`_ 
