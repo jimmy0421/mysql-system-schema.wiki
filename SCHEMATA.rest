@@ -55,3 +55,7 @@ root@localhost : information_schema 06:41:30> show databases;
 +--------------------+
 9 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`ROUTINES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ROUTINES>`_ |下一篇：`SCHEMA_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/SCHEMA_PRIVILEGES>`_ 
