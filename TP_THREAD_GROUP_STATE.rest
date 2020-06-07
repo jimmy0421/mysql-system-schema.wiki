@@ -65,3 +65,7 @@ root@localhost : information_schema 12:25:54> select * from TP_THREAD_GROUP_STAT
 MAX_THREAD_IDS_IN_GROUP: 6
 1 row in set (0.02 sec)
 ```
+
+------
+
+上一篇：`INNODB_SYS_TABLESTATS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLESTATS>`_ |下一篇：`TP_THREAD_GROUP_STATS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_GROUP_STATS>`_ 
