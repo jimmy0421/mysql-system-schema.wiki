@@ -82,3 +82,6 @@ WAKE_THREAD_STALL_CHECKER: 32
 1 row in set (0.01 sec)
 ```
 
+------
+
+上一篇：`TP_THREAD_GROUP_STATE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_GROUP_STATE>`_ |下一篇：`TP_THREAD_STATE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_STATE>`_ 
