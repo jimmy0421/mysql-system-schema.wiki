@@ -17,3 +17,7 @@
  * INFORMATION_SCHEMA查询优化器：https://dev.mysql.com/doc/refman/5.7/en/information-schema-optimization.html
  * 校对规则对INFORMATION_SCHEMA查询的影响：https://dev.mysql.com/doc/refman/5.7/en/charset-collation-information-schema.html
  * 增强的show语句：https://dev.mysql.com/doc/refman/5.7/en/extended-show.html
+
+------
+
+上一篇：`CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS>`_ 
