@@ -167,7 +167,7 @@ root@localhost : (none) 11:55:05> show privileges;
 
   \* ALL [PRIVILEGES]
 
----
+------
 
 * 下面，我们挨个解释每个权限的作用
  * ALL或ALL PRIVILEGES：除了grant option之外，其他所有权限的简写方式
