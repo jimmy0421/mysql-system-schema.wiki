@@ -10,7 +10,9 @@
 * 配置单个表的统计信息持久化优化
  * innodb_stats_persistent，innodb_stats_auto_recalc和innodb_stats_persistent_sample_pages是全局的系统变量。如果你有需要忽略全局变量的值而单独指定某个表是否需要配置持久化统计信息，那么可以使用表的建表选项（STATS_PERSISTENT，STATS_AUTO_RECALC和STATS_SAMPLE_PAGES子句）来覆盖系统变量设置的值，建表选项可以在CREATE TABLE或ALTER TABLE语句中指定
   \* STATS_PERSISTENT：指定是否启用InnoDB表的持久统计信息。如果不设置，默认为DEFAULT，表示表的持久统计信息功能设置由innodb_stats_persistent系统变量确定。如果设置为1，则表示启用该表的持久统计信息，如果设置为则表示关闭此表的持久统计信息功能。如果通过CREATE TABLE或ALTER TABLE语句启用持久性统计信息功能，那么将在代表性数据加载到表中后，调用ANALYZE TABLE语句来计算统计信息。
+
   \* STATS_AUTO_RECALC：指定是否自动重新计算InnoDB表的持久统计信息。默认值为DEFAULT，表示表的持久统计信息重新计算功能由系统变量innodb_stats_auto_recalc的值确定。当设置为1时表示启用自动重新计算功能。启用之后当表中数据的10％发生变更时会重新计算统计信息。当设置为0，表示关闭表的自动重新计算统计信息功能，要注意的是，如果关闭之后，表的数据发生了较大更改，那么请手动执行ANALYZE TABLE语句来重新计算统计信息。否则有可能造成因为统计信息不精确而导致执行计划不精确。
+
   \* STATS_SAMPLE_PAGES：设置估算索引列的基数和其他统计数据时要抽样的索引页数（例如：ANALYZE TABLE计算需要的采样页数）
 
  * 以下为这三个建表选项的使用示例：
