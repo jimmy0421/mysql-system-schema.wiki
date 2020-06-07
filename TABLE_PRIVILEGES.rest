@@ -72,3 +72,7 @@ Table_priv: Select,Insert,Update,Delete,Create,Drop,References,Index,Alter,Creat
 Column_priv: 
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`TABLE_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ |下一篇：`TRIGGERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TRIGGERS>`_ 
