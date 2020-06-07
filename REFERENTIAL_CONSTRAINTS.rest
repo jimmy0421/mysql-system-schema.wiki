@@ -43,3 +43,7 @@ UNIQUE_CONSTRAINT_SCHEMA: employees
     REFERENCED_TABLE_NAME: employees
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`PROFILING表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROFILING>`_ |下一篇：`ROUTINES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ROUTINES>`_ 
