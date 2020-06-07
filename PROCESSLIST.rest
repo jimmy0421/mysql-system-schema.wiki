@@ -66,3 +66,7 @@ Command: Binlog Dump
 * 参考资料
  * https://dev.mysql.com/doc/refman/5.7/en/processlist-table.html
  * https://dev.mysql.com/doc/refman/5.7/en/show-processlist.html
+
+------
+
+上一篇：`PLUGINS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PLUGINS>`_ |下一篇：`PROFILING表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROFILING>`_ 
