@@ -49,3 +49,7 @@ root@localhost : information_schema 12:21:41> show variables where Variable_name
 
 * 参考资料
  * https://dev.mysql.com/doc/refman/5.7/en/information-schema.html
+
+*** 
+
+[上一页][下一页]
