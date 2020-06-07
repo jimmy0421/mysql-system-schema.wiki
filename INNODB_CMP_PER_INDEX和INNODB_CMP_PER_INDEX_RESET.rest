@@ -48,3 +48,7 @@ root@localhost : test 12:38:11> select * from information_schema.INNODB_CMP_PER_
 +---------------+------------+------------+--------------+-----------------+---------------+----------------+-----------------+
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_FT_BEING_DELETED表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_BEING_DELETED>`_ |下一篇：`INNODB_FT_DELETED表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_DELETED>`_ 
