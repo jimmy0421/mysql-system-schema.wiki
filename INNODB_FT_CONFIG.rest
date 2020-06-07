@@ -33,6 +33,9 @@ root@localhost : test 11:58:58> SELECT * FROM INFORMATION_SCHEMA.INNODB_FT_CONFI
  * 该表仅用于内部配置使用。并不用做统计信息
  * KEY列的值可能会根据InnoDB全文处理的性能调优和调试需求而变化。其中记录的元数据项名称值包括：
   \* optimize_checkpoint_limit：OPTIMIZE TABLE语句执行的时间，单位秒
+
   \* synced_doc_id：下一个要执行的DOC_ID值
+
   \* stopword_table_name：用户定义的保存停用词表的数据库/表名。如果未自定义停用词表，则该项记录的value列为空
+
   \* use_stopword：表示是否使用停用词表，该停用词表在创建FULLTEXT索引时定义，默认停用词表为INFORMATION_SCHEMA.INNODB_FT_DEFAULT_STOPWORD
