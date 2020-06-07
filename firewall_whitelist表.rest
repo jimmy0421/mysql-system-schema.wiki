@@ -24,3 +24,7 @@ root@localhost : sakila 08:19:35> select * from mysql.firewall_whitelist limit 2
 +------------------+--------------------------------------------------------------------------+
 2 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`firewall_users表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_users%E8%A1%A8>`_ | 结束
