@@ -62,3 +62,7 @@ root@localhost : information_schema 10:21:05> show engines;
 +--------------------+---------+----------------------------------------------------------------+--------------+------+------------+
 9 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`COLUMN_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMN_PRIVILEGES>`_ |下一篇：`EVENTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/EVENTS>`_ 
