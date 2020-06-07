@@ -93,3 +93,7 @@ Ssl_verify_server_cert: 0
            Tls_version: 
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`servers表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers>`_ |下一篇：`slave_relay_log_info表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info>`_ 
