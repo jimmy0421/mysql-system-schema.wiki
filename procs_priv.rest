@@ -21,4 +21,5 @@ CREATE TABLE `procs_priv` (
  * Proc_priv官方称为权限列，该权限列也是一个集合类型，代表存储程序的'Execute','Alter Routine','Grant'权限
  * 其他列：
   \* Timestamp：和tables_priv表中的Timestamp字段含义相同
+
   \* Grantor：和tables_priv表中的Grantor字段含义相同
