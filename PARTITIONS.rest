@@ -107,3 +107,7 @@ SUBPARTITION_ORDINAL_POSITION: NULL
 ```
 
 * 分区表更多信息详见：https://dev.mysql.com/doc/refman/5.7/en/partitioning.html
+
+------
+
+上一篇：`PARAMETERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARAMETERS>`_ |下一篇：`PLUGINS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PLUGINS>`_ 
