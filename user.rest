@@ -56,23 +56,36 @@ CREATE TABLE `user` (
 * 表字段含义
  * host和user两个列官方称为范围列，可以理解为这两个字段构成了允许访问的客户端范围以及客户端可以访问的数据库资源范围（这里没有像db表那样的db字段限制库范围，可以理解为整个实例范围的数据库）
   \* host：代表允许用户从哪些主机访问数据库，可以用通配符和DNS
+
   \* user：用户名
  * 权限列：从 Select_priv到Create_tablespace_priv及其之间的列，官方称为权限列，每一个列对应一个具体的权限，为Y代表有权限，为N代表没权限
  * 以下列官方称为安全列，与客户端与服务端之间的安全、加密通讯有关
   \* ssl_type：如果用户配置了使用加密ssl连接，则该字段记录用户使用的加密证书类型
+
   \* ssl_cipher：表示用于SSL连接握手中可能使用到的密码列表
+
   \* x509_issuer：x509证书相关字段
+
   \* x509_subject：x509证书相关字段
+
   \* plugin：代表该用户使用的密码认证插件名称
+
   \* authentication_string：表示用户密码的md5加密字符串
+
   \* password_expired：表示用户密码是否过期，为Y试表示用户密码会过期，为N表示用户密码永不过期
+
   \* password_last_changed：表示用户密码的最近一次修改时间，该字段如果使用MySQL内建的认证插件(mysql_native_password or sha256_password)则该字段为非空，如果是使用外部认证插件则该字段为空，当使用MySQL内建的认证插件时，该字段初始值为CREATE USER、ALTER USER、SET PASSWORD、GRANT语句执行创建用户或者修改密码时的时间
+
   \* password_lifetime：如果password_expired字段为Y，则该字段记录该用户剩余的密码未过期天数，假设该字段值为N，则表示用户需要每N天修改一次密码。如果用户未单独指定该值，则使用全局系统变量default_password_lifetime的值代替。当该字段值为NULL且全局系统变量default_password_lifetime为0时或者该字段值为0时，表示该用户的密码永不过期
+
   \* account_locked：代表用户当前状态是锁定状态还是处于激活可用状态
  * 以下列官方称为资源控制列，用于限制用户的一些访问资源
   \* max_questions：代表所有用户每小时的最大并发查询数
+
   \* max_updates：代表所有用户每小时最大并发更新次数
+
   \* max_connections：代表所有用户每小时的最大并发连接数
+
   \* max_user_connections：代表该行记录中的用户每小时的最大并发连接数
 
 * 表记录内容示例
