@@ -100,3 +100,7 @@ collation_connection: utf8_general_ci
   Database Collation: utf8_bin
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`TABLE_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLE_PRIVILEGES>`_ |下一篇：`USER_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/USER_PRIVILEGES>`_ 
