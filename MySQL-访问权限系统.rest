@@ -40,3 +40,7 @@ root@localhost : mysql 01:03:22> show grants for test_a@'%';
  * https://dev.mysql.com/doc/refman/5.7/en/privilege-system.html
  * https://dev.mysql.com/doc/refman/5.7/en/user-account-management.html
  * https://dev.mysql.com/doc/refman/5.7/en/grant-tables.html
+
+------
+
+上一篇：`mysql schema详解 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/mysql-schema%E8%AF%A6%E8%A7%A3>`_ |下一篇：`MySQL 提供了哪些权限 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B%E6%9D%83%E9%99%90>`_ 
