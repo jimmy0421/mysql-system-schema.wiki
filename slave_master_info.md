@@ -96,4 +96,4 @@ Ssl_verify_server_cert: 0
 
 ------
 
-上一篇：[servers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers) | 下一篇：[slave_relay_log_info表] (https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info)
+上一篇： [servers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers) | 下一篇： [slave_relay_log_info表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info)
