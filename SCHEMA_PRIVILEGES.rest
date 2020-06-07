@@ -91,3 +91,7 @@ Create_tmp_table_priv: Y
         Trigger_priv: Y
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`SCHEMATA表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/SCHEMATA>`_ |下一篇：`STATISTICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/STATISTICS>`_ 
