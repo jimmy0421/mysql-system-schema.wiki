@@ -69,4 +69,4 @@
 
 ***
 
-下一篇：[information_schema使用说明](https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+开始 | 下一篇：[information_schema使用说明](https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
