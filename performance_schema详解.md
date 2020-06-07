@@ -74,7 +74,7 @@
 ##### 3.14.4. events_transactions_summary_*表
 ##### 3.14.5. objects_summary_global_by_type表
 ##### 3.14.6.file_summary_*表
-##### 3.14.7. table__summary_表
+##### 3.14.7. table_*_summary_*表
 ##### 3.14.8. socket_summary_*表
 ##### 3.14.9. memory_summary_*表
 ##### 3.14.10. status_by_account、status_by_host、status_by_user
