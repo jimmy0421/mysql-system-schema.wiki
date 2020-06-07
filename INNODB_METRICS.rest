@@ -68,3 +68,7 @@ AVG_COUNT_RESET: NULL
         COMMENT: Number of lock timeouts
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_SYS_TABLESPACES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLESPACES>`_ |下一篇：`INNODB_SYS_FOREIGN_COLS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FOREIGN_COLS>`_ 
