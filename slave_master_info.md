@@ -33,10 +33,9 @@ CREATE TABLE `slave_master_info` (
 ```
 
 * 表字段与show slave status输出字段、master.info文件中的行信息对应关系及其表字段含义如下：
+
 |master.info文件中的行数|mysql.slave_master_info表字段|show slave status命令输出字段|字段含义描述|
-
 |--|--|--|--|
-
 |1|Number_of_lines|[None]|表示master.info中的信息行数或者slave_master_info表中的信息字段数|
 |2|Master_log_name|Master_Log_File|表示从库IO线程当前读取主库最新的binlog file名称|
 |3|Master_log_pos|Read_Master_Log_Pos|表示从库IO线程当前读取主库最新的binlog position|
