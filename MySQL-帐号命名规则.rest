@@ -26,3 +26,7 @@
 * MySQL Server使用DNS解析时，需要注意以下问题：
  * 假设本地网络上的主机具有host1.example.com的完全限定名称（DNS地址）。如果DNS将此主机解析为host1.example.com返回，则在MySQL帐号名的主机名部分也需要使用host1.example.com，如果DNS解析仅返回为host1，则在MySQL帐号名的主机名部分也需要使用host1，否则会被拒绝连接
  * 如果DNS返回的是IP地址192.51.100.2，那么它将优先进行IP地址的精确匹配，然后匹配对应网络的通配符，但不匹配非法的IP地址(例如：192.51.100.2)或子网(例如：192.51.100.％）
+
+------
+
+上一篇：`MySQL 提供了哪些权限 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B%E6%9D%83%E9%99%90>`_ |下一篇：`第一阶段(帐号和密码认证) <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5(%E5%B8%90%E5%8F%B7%E5%92%8C%E5%AF%86%E7%A0%81%E8%AE%A4%E8%AF%81)>`_ 
