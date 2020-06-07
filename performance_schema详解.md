@@ -1,91 +1,91 @@
-performance_schema详解
-1、 简介
-2、配置
-2.1. 编译安装配置
-2.2. 启动时配置
-2.3. 运行时配置
-2.3.1. performance_schema事件计时器配置
-2.3.2. performance_schema事件过滤配置
-2.3.3. Pre-Filtering 事件配置
-2.3.3.1. Pre-Filtering by instruments
-2.3.3.2. Pre-Filtering by objects
-2.3.3.3. Pre-Filtering by threads
-2.3.3.4. Pre-Filtering by consumers
-2.3.3.5. setup_instruments和setup_consumers配置协作示例
-3、performance_schema表描述
-3.1. setup_*配置表
-3.1.1. setup_actors
-3.1.2. setup_consumers
-3.1.3. setup_instruments
-3.1.4. setup_objects
-3.1.5. setup_timers
-3.2. instance tables
-3.2.1. cond_instances
-3.2.2. file_instances
-3.2.3. mutex_instances
-3.2.4. rwlock_instances
-3.2.5. socket_instances
-3.3. wait event tables
-3.3.1. events_waits_current
-3.3.2. events_waits_history
-3.3.3. events_waits_history_long
-3.4. stage event tables
-3.4.1. events_stages_current
-3.4.2. events_stages_history
-3.4.3. events_stages_history_long
-3.5. statement event tables
-3.5.1. events_statements_current
-3.5.2. events_statements_history
-3.5.3. events_statements_history_long
-3.5.4.prepared_statements_instances
-3.6. transacton tables
-3.6.1. events_transactions_current
-3.6.2. events_transactions_history
-3.6.3. events_transactions_history_long
-3.7. connection tables
-3.7.1. accounts
-3.7.2. hosts
-3.7.3. users
-3.8. connection attribute tables
-3.8.1. session_account_connect_attrs
-3.8.2. session_connect_attrs
-3.9. user variables tables
-3.9.1. user_variables_by_thread
-3.10. replication tables
-3.10.1. replication_applier_configuration
-3.10.2.replication_applier_status
-3.10.3.replication_applier_status_by_coordinator
-3.10.4.replication_applier_status_by_worker
-3.10.5.replication_connection_configuration
-3.10.6.replication_connection_status
-3.10.7.replication_group_member_stats
-3.10.8.replication_group_members
-3.11. lock tables
-3.11.1. metadata_locks
-3.11.2. table_handles
-3.12. system variables tables
-3.12.1. global_variables与session_variables
-3.13. status variables tables
-3.13.1. global_status与session_status
-3.14. summary tables
-3.14.1. events_waits_summary_*表与objects_summary_global_by_type
-3.14.2. events_stages_summary_*表
-3.14.3. events_statements_summary_*表与prepared_statements_instances
-3.14.4. events_transactions_summary_*表
-3.14.5. objects_summary_global_by_type表
-3.14.6.file_summary_*表
-3.14.7. table__summary_表
-3.14.8. socket_summary_*表
-3.14.9. memory_summary_*表
-3.14.10. status_by_account、status_by_host、status_by_user
-3.15. 其他混杂表
-3.15.1. host_cache
-3.15.2. performance_timers
-3.15.3. threads
-3.2. performance_schema中信息摘要表
-4、performance_schema内存分配模型
-5、性能分析思路
-6、相关system variables和status variables
-7、使用示例
-7.1. 快速入门
-8、总结
+## performance_schema详解
+### 1、 简介
+### 2、配置
+#### 2.1. 编译安装配置
+#### 2.2. 启动时配置
+#### 2.3. 运行时配置
+##### 2.3.1. performance_schema事件计时器配置
+##### 2.3.2. performance_schema事件过滤配置
+##### 2.3.3. Pre-Filtering 事件配置
+###### 2.3.3.1. Pre-Filtering by instruments
+###### 2.3.3.2. Pre-Filtering by objects
+###### 2.3.3.3. Pre-Filtering by threads
+###### 2.3.3.4. Pre-Filtering by consumers
+###### 2.3.3.5. setup_instruments和setup_consumers配置协作示例
+### 3、performance_schema表描述
+#### 3.1. setup_*配置表
+##### 3.1.1. setup_actors
+##### 3.1.2. setup_consumers
+##### 3.1.3. setup_instruments
+##### 3.1.4. setup_objects
+##### 3.1.5. setup_timers
+#### 3.2. instance tables
+##### 3.2.1. cond_instances
+##### 3.2.2. file_instances
+##### 3.2.3. mutex_instances
+##### 3.2.4. rwlock_instances
+##### 3.2.5. socket_instances
+#### 3.3. wait event tables
+##### 3.3.1. events_waits_current
+##### 3.3.2. events_waits_history
+##### 3.3.3. events_waits_history_long
+#### 3.4. stage event tables
+##### 3.4.1. events_stages_current
+##### 3.4.2. events_stages_history
+##### 3.4.3. events_stages_history_long
+#### 3.5. statement event tables
+##### 3.5.1. events_statements_current
+##### 3.5.2. events_statements_history
+##### 3.5.3. events_statements_history_long
+##### 3.5.4.prepared_statements_instances
+#### 3.6. transacton tables
+##### 3.6.1. events_transactions_current
+##### 3.6.2. events_transactions_history
+##### 3.6.3. events_transactions_history_long
+#### 3.7. connection tables
+##### 3.7.1. accounts
+##### 3.7.2. hosts
+##### 3.7.3. users
+#### 3.8. connection attribute tables
+##### 3.8.1. session_account_connect_attrs
+##### 3.8.2. session_connect_attrs
+#### 3.9. user variables tables
+##### 3.9.1. user_variables_by_thread
+#### 3.10. replication tables
+##### 3.10.1. replication_applier_configuration
+##### 3.10.2.replication_applier_status
+##### 3.10.3.replication_applier_status_by_coordinator
+##### 3.10.4.replication_applier_status_by_worker
+##### 3.10.5.replication_connection_configuration
+##### 3.10.6.replication_connection_status
+##### 3.10.7.replication_group_member_stats
+##### 3.10.8.replication_group_members
+#### 3.11. lock tables
+##### 3.11.1. metadata_locks
+##### 3.11.2. table_handles
+#### 3.12. system variables tables
+##### 3.12.1. global_variables与session_variables
+#### 3.13. status variables tables
+##### 3.13.1. global_status与session_status
+#### 3.14. summary tables
+##### 3.14.1. events_waits_summary_*表与objects_summary_global_by_type
+##### 3.14.2. events_stages_summary_*表
+##### 3.14.3. events_statements_summary_*表与prepared_statements_instances
+##### 3.14.4. events_transactions_summary_*表
+##### 3.14.5. objects_summary_global_by_type表
+##### 3.14.6.file_summary_*表
+##### 3.14.7. table__summary_表
+##### 3.14.8. socket_summary_*表
+##### 3.14.9. memory_summary_*表
+##### 3.14.10. status_by_account、status_by_host、status_by_user
+#### 3.15. 其他混杂表
+##### 3.15.1. host_cache
+##### 3.15.2. performance_timers
+##### 3.15.3. threads
+#### 3.16. performance_schema中信息摘要表
+### 4、performance_schema内存分配模型
+### 5、性能分析思路
+### 6、相关system variables和status variables
+### 7、使用示例
+#### 7.1. 快速入门
+### 8、总结
