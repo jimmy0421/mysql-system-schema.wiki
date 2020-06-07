@@ -34,3 +34,7 @@ admin@localhost : information_schema 06:41:33> select * from INNODB_SYS_FIELDS l
 +----------+----------+-----+
 10 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_SYS_TABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLES>`_ |下一篇：`INNODB_BUFFER_PAGE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_BUFFER_PAGE>`_ 
