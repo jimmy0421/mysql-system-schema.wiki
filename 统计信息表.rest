@@ -62,3 +62,7 @@ root@localhost : test 08:00:40> select * from test;
 +---+---+------+------+------+------+
 6 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`proxies_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/proxies_priv>`_ |下一篇：`innodb_table_stats表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_table_stats>`_ 
