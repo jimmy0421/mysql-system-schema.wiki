@@ -66,4 +66,7 @@
 ##### [2.4.1. CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS](https://github.com/xiaoboluo768/mysql-system-schema/wiki/CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS)
 ### [3、附录](https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95)
 
+
+***
+
 [下一页](https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
