@@ -24,3 +24,7 @@ root@localhost : mysql 01:00:20> select * from plugin;
 +------------------------------------------+-----------------------+
 2 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`ndb_binlog_index表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ndb_binlog_index>`_ |下一篇：`proc表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/proc>`_ 
