@@ -86,3 +86,7 @@ collation_connection: utf8_general_ci
            body_utf8: BEGIN RETURN LEFT(SUBSTRING_INDEX(SUBSTRING_INDEX(REPLACE(path, '\', '/'), '/', -2), '/', 1), 64); END
 1 row in set (0.01 sec)
 ```
+
+------
+
+上一篇：`plugin表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/plugin>`_ |下一篇：`engine_cost表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/engine_cost>`_ 
