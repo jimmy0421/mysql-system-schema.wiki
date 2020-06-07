@@ -30,3 +30,7 @@ OR routine privileges
 ```
 
 * PS：某些类型的一个语句可以需要请求多个类型的权限，例如：INSERT...SELECT，该语句需要请求INSERT和SELECT两个权限，而这两个权限可能在授予用户的时候授予范围不同，假如INSERT授予的是全局范围权限，而SELECT是授予的db级别的权限，此时，INSERT权限是保存在user表中的，SELECT权限是保存在db表中的，那么也就是说，这个时候Server需要分两次查询之后将两个表中记录的权限信息进行组合，然后再用于判断用户是否具INSERT...SELECT语句的访问请求权限，并返回相应的请求结果。如果任意一个权限不满足，则拒绝访问
+
+------
+
+上一篇：`第一阶段(帐号和密码认证) <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5(%E5%B8%90%E5%8F%B7%E5%92%8C%E5%AF%86%E7%A0%81%E8%AE%A4%E8%AF%81)>`_ |下一篇：`权限变更的影响 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D>`_ 
