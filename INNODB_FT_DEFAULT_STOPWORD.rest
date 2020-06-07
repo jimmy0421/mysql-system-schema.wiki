@@ -57,3 +57,7 @@ admin@localhost : information_schema 06:46:38> select * from INNODB_FT_DEFAULT_S
 +-------+
 36 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_BUFFER_PAGE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_BUFFER_PAGE>`_ |下一篇：`INNODB_FT_INDEX_TABLE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_INDEX_TABLE>`_ 
