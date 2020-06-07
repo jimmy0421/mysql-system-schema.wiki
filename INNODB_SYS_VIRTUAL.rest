@@ -62,3 +62,7 @@ root@localhost : (none) 01:22:53> select c.* from information_schema.innodb_sys_
 +----------+------+-------+-------+--------+-----+
 3 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_FT_CONFIG表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_CONFIG>`_ |下一篇：`INNODB_CMP和INNODB_CMP_RESET表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_CMP%E5%92%8CINNODB_CMP_RESET>`_ 
