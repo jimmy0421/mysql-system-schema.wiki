@@ -30,3 +30,7 @@ root@localhost : mysql 05:14:59> select * from time_zone_transition_type limit 2
 +--------------+--------------------+--------+--------+--------------+
 2 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`time_zone_transition表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition>`_ |下一篇：`servers表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers>`_ 
