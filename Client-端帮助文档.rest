@@ -39,3 +39,7 @@ resetconnection(\x) Clean session context.  # 重置会话连接中修改的会�
 
 For server side help, type 'help contents'
 ```
+
+------
+
+上一篇：`Server端帮助文档 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/Server%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3>`_ |下一篇：`日志审计表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E5%AE%A1%E8%AE%A1%E8%A1%A8>`_ 
