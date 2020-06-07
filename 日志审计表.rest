@@ -148,3 +148,7 @@ DROP FUNCTION audit_log_read_bookmark;
  * 为了防止审计日志插件在运行过程中被使用SQL语句卸载，可以在配置文件中使用选项 audit-log=FORCE_PLUS_PERMANENT 来禁止动态删除
  * 审计日志内容默认记录在datadir下的audit.log日志文件中
  * 由于该插件是企业版功能，加上该插件使用起来较为复杂，有需要的请自行研究，详见链接：https://dev.mysql.com/doc/refman/5.7/en/audit-log-filtering.html
+
+------
+
+上一篇：`Client 端帮助文档 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3>`_ |下一篇：`audit_log_filter表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_filter%E8%A1%A8>`_ 
