@@ -67,6 +67,6 @@ root@localhost : (none) 12:02:04> SHOW CHARACTER SET like 'utf8%';
 2 rows in set (0.00 sec)
 ```
 
----
+------
 
 上一篇：`information_schema使用说明 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E>`_ |下一篇：`COLLATIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLLATIONS>`_ 
