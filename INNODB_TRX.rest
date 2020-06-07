@@ -87,3 +87,7 @@ trx_adaptive_hash_timeout: 0
 trx_autocommit_non_locking: 0
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_LOCKS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCKS>`_ |下一篇：`INNODB_SYS_DATAFILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ 
