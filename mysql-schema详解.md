@@ -18,20 +18,29 @@ MySQL 访问权限系统表包含如下几张表：
  * proxies_priv：代理用户权限表
 
 要更改权限表的内容，推荐使用帐号管理语句（如：CREATE USER、GRANT、REVOKE）来间接修改，不建议直接使用DML语句修改权限表，否则后果自负
-##### 1.2.1. user
-##### 1.2.2. db
-##### 1.2.3. tables_priv
-##### 1.2.4. columns_priv
-##### 1.2.5. procs_priv
-##### 1.2.6. proxies_priv
+##### [1.2.1. user](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user)
+##### [1.2.2. db](https://github.com/xiaoboluo768/mysql-system-schema/wiki/db)
+##### [1.2.3. tables_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/tables_priv)
+##### [1.2.4. columns_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/columns_priv)
+##### [1.2.5. procs_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/procs_priv)
+##### [1.2.6. proxies_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/proxies_priv)
 ### 2、元数据和统计信息表
-#### 2.1. 统计信息表
-##### 2.1.1. innodb_table_stats
-##### 2.1.2. innodb_index_stats
-#### 2.2. ndb_binlog_index
-#### 2.3. plugin
-#### 2.4. proc
+#### [2.1. 统计信息表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF%E8%A1%A8)
+##### [2.1.1. innodb_table_stats](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_table_stats)
+##### [2.1.2. innodb_index_stats](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_index_stats)
+#### [2.2. ndb_binlog_index](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ndb_binlog_index)
+#### [2.3. plugin](https://github.com/xiaoboluo768/mysql-system-schema/wiki/plugin)
+#### [2.4. proc](https://github.com/xiaoboluo768/mysql-system-schema/wiki/proc)
 #### 2.5. 优化器成本模型数据
+为了生成执行计划，优化器使用了基于成本的模型来对各种操作成本进行估算。优化器具有一组可编辑的默认“成本常量”（这些值存储在mysql系统数据库下的server_cost和engine_cost表中），可用于调节执行计划的决策
+* server_cost：server常规操作需要使用到的优化器成本估算常量值
+* engine_cost：针对特定存储引擎的操作需要使用到的的优化器成本估算常量值
+当服务器启动时会将成本模型表读入内存中，在生成执行计划时使用内存中的值。表中指定的任何非NULL成本估算常量值优先使用。剩余其他任何NULL常量值在使用时会转换为内置的默认常量值
+成本常量值在服务器运行过程中允许动态修改(通过修改server_cost和engine_cost表实现，修改完成后需要执行FLUSH OPTIMIZER_COSTS语句重新加载)，如果发现修改不对或者需要重置，可以直接把响应的成本常量值设置为NULL即可
+对成本常量值的修改的影响类似于全局变量的修改，只对修改之后新的连接生效，对修改之前已经建立的连接不生效（无论是否执行过FLUSH OPTIMIZER_COSTS语句）
+server_cost和engine_cost表中的成本常量数据仅适用于当前实例，对其修改不会进行复制同步
+参考连接：https://dev.mysql.com/doc/refman/5.7/en/cost-model.html
+下面分别对这两张表进行详细说明
 ##### 2.5.1. engine_cost
 ##### 2.5.2. server_cost
 #### 2.6. event
