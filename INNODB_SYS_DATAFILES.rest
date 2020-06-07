@@ -28,3 +28,7 @@ admin@localhost : information_schema 06:26:55> select * from INNODB_SYS_DATAFILE
 +-------+---------------------------+
 5 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_TRX表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_TRX>`_ |下一篇：`INNODB_FT_CONFIG表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_CONFIG>`_ 
