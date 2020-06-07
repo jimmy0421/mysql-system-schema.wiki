@@ -1,0 +1,26 @@
+* 该表提供查询审计日志过滤规则信息
+
+* 表结构定义
+```
+CREATE TABLE `audit_log_filter` (
+  `NAME` varchar(64) COLLATE utf8_bin NOT NULL,
+  `FILTER` json NOT NULL,
+  PRIMARY KEY (`NAME`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+```
+
+* 表字段含义
+ * NAME：过滤规则名称
+ * 过滤规则内容
+
+* 表记录内容示例
+```
+root@localhost : mysql 10:31:59> select * from audit_log_filter;
++---------+---------------------------+
+| NAME | FILTER |
++---------+---------------------------+
+| log_all | {"filter": {"log": true}} |
++---------+---------------------------+
+1 row in set (0.00 sec)
+```
+
