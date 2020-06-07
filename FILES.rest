@@ -119,3 +119,7 @@ root@localhost : information_schema 12:22:27> SELECT FILE_ID, FILE_NAME, FILE_TY
 ```
 
 * 注意：该表中的数据没有对应的show语句查询方式
+
+------
+
+上一篇：`EVENTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/EVENTS>`_ |下一篇：`GLOBAL_STATUS、GLOBAL_VARIABLES、SESSION_STATUS、SESSION_VARIABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/GLOBAL_STATUS%E3%80%81GLOBAL_VARIABLES%E3%80%81SESSION_STATUS%E3%80%81SESSION_VARIABLES>`_ 
