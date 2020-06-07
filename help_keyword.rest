@@ -1,0 +1,30 @@
+* 该表提供查询与帮助主题相关的字符串信息
+
+* 表结构定义
+```
+CREATE TABLE `help_keyword` (
+  `help_keyword_id` int(10) unsigned NOT NULL,
+  `name` char(64) NOT NULL,
+  PRIMARY KEY (`help_keyword_id`),
+  UNIQUE KEY `name` (`name`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 STATS_PERSISTENT=0 COMMENT='help keywords';
+```
+
+* 表字段含义
+ * help_keyword_id：帮助主题名称在表中记录对应的ID
+ * name：帮助主题名称字符串
+
+* 表记录内容示例
+```
+root@localhost : mysql 01:12:07> select * from help_keyword limit 5;
++-----------------+---------+
+| help_keyword_id | name    |
++-----------------+---------+
+|             681 | (JSON   |
+|             486 | ->      |
+|             205 | ->>     |
+|             669 | <>      |
+|             521 | ACCOUNT |
++-----------------+---------+
+5 rows in set (0.00 sec)
+```
