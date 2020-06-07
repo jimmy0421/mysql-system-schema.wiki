@@ -67,3 +67,7 @@ root@localhost : mysql 01:10:59> select * from help_category;
 +------------------+-----------------------------------------------+--------------------+-----+
 40 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇：`帮助信息表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%B8%AE%E5%8A%A9%E4%BF%A1%E6%81%AF%E8%A1%A8>`_ |下一篇：`help_keyword表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_keyword>`_ 
