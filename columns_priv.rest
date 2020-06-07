@@ -30,3 +30,7 @@ root@localhost : mysql 12:55:13> select * from columns_priv;
 +------+--------+------+------------+-------------+---------------------+----------------------+
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`tables_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/tables_priv>`_ |下一篇：`procs_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/procs_priv>`_ 
