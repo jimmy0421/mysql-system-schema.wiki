@@ -62,3 +62,5 @@ Number_of_workers: 16
  \* 如果max_relay_log_size系统变量的值为0，则中继日志按照max_binlog_size系统变量指定的大小进行滚动
 
 SQL线程在执行完relay log之后，会自行决定何时清理掉这些已经执行完成的relay log文件，但如果使用FLUSH LOGS语句或mysqladmin flush-logs命令强制滚动中继日志时，SQL线程可能会同时清理掉已经执行完成的relay log文件。
+
+上一篇： [slave_master_info表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_master_info) | 下一篇： [slave_worker_info表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_worker_info)
