@@ -11,3 +11,7 @@
  * 如果你升级了服务端到最新版本，而客户端没有做相应的升级，则可能报认证协议不支持的错误(最好的办法是升级客户端版本，不建议去修改密码认证插件)：Client does not support authentication protocol requested by server; consider upgrading MySQL client
  * 服务端达到了最大用户连接数参数限制，此时使用具有super权限的管理员帐号登录数据库，修改最大连接数
  * 服务端达到了最大错误连接数参数限制，可能反复尝试连接的某些客户端被拒绝连接(例如使用错误的帐号或密码反复尝试多次，达到了最大错误连接数)，此时，使用管理员帐号从其他主机登录数据库执行flush hosts;语句刷新主机缓存信息，或者修改最大错误连接数参数
+
+------
+
+上一篇：`权限变更的影响 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D>`_ |下一篇：`user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/user>`_ 
