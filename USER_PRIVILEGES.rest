@@ -120,3 +120,7 @@ password_last_changed: 2018-01-29 00:44:59
         account_locked: N
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`TRIGGERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TRIGGERS>`_ |下一篇：`VIEWS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/VIEWS>`_ 
