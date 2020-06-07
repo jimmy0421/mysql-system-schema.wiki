@@ -57,3 +57,7 @@ OLDEST_MODIFICATION: 0
     FREE_PAGE_CLOCK: 0
 1 row in set (0.00 sec)
 ```
+
+------
+
+上一篇：`INNODB_FT_DELETED表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_DELETED>`_ |下一篇：`INNODB_LOCK_WAITS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCK_WAITS>`_ 
