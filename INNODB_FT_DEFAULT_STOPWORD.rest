@@ -1,0 +1,59 @@
+* 该表为默认的全文索引停用词表，提供查询停用词列表值。启用停用词表需要开启参数innodb_ft_enable_stopword=ON，该参数默认为ON，启用停用词功能之后，如果innodb_ft_user_stopword_table选项（针对指定的innodb引擎表中的全文索引生效）自定义了停用词库表名称值，则停用词功能使用innodb_ft_user_stopword_table选项指定的停用词表，如果innodb_ft_user_stopword_table选项未指定，而innodb_ft_server_stopword_table选项（针对所有的innodb引擎表中的全文索引生效）自定义了停用词库表名称值，则同停用词功能使用innodb_ft_server_stopword_table选项指定的停用词表，如果innodb_ft_server_stopword_table选项也未指定，则使用默认的停用词表，即INNODB_FT_DEFAULT_STOPWORD表。
+ * 查询该表需要账户有PROCESS权限，该表为Memory引擎临时表
+
+* 表定义语句
+```
+CREATE TEMPORARY TABLE `INNODB_FT_DEFAULT_STOPWORD` (
+  `value` varchar(18) NOT NULL DEFAULT ''
+) ENGINE=MEMORY DEFAULT CHARSET=utf8
+```
+
+* 表字段含义
+ * value：默认情况下用作InnoDB表的FULLTEXT索引的停用词列表值。如果innodb_ft_server_stopword_table或innodb_ft_user_stopword_table选项指定了停用词库表值，则会覆盖默认的停用词表，不使用默认的停用词表（INNODB_FT_DEFAULT_STOPWORD表）
+
+* 表记录内容示例
+```
+# 默认的停用词列表值如下
+admin@localhost : information_schema 06:46:38> select * from INNODB_FT_DEFAULT_STOPWORD;
++-------+
+| value |
++-------+
+| a    |
+| about |
+| an    |
+| are  |
+| as    |
+| at    |
+| be    |
+| by    |
+| com  |
+| de    |
+| en    |
+| for  |
+| from  |
+| how  |
+| i    |
+| in    |
+| is    |
+| it    |
+| la    |
+| of    |
+| on    |
+| or    |
+| that  |
+| the  |
+| this  |
+| to    |
+| was  |
+| what  |
+| when  |
+| where |
+| who  |
+| will  |
+| with  |
+| und  |
+| the  |
+| www  |
++-------+
+36 rows in set (0.00 sec)
+```
