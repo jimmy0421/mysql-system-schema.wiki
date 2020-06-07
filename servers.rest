@@ -222,3 +222,7 @@ root@localhost Tue Jun 5 00:34:28 2018 00:34:28 [federated]>select * from mysql.
 * PS：
  * 详见链接：https://dev.mysql.com/doc/refman/5.7/en/federated-storage-engine.html
  * CONNECTION字符串方式不会在mysql.servers表中添加记录
+
+------
+
+上一篇：`time_zone_transition_type表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition_type>`_ |下一篇：`slave_master_info表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_master_info>`_ 
