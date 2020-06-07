@@ -1,14 +1,23 @@
 ## mysql schema详解
-### 1、MySQL 访问权限系统
+### [1、MySQL 访问权限系统](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)
 #### 1.1. MySQL 访问权限系统详解
-##### 1.1.1. MySQL 提供了哪些权限
-##### 1.1.2. MySQL 帐号命名规则
+##### [1.1.1. MySQL 提供了哪些权限](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B%E6%9D%83%E9%99%90)
+##### [1.1.2. MySQL 帐号命名规则](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%90%E5%8F%B7%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99)
 ##### 1.1.3. MySQL 帐号访问控制两阶段
-###### 1.1.3.1. 第一阶段(帐号和密码认证)
-###### 1.1.3.2. 第二阶段(权限检查)
-##### 1.1.4. 权限变更的影响
-##### 1.1.5. MySQL 常见连接问题
+###### [1.1.3.1. 第一阶段(帐号和密码认证)](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5(%E5%B8%90%E5%8F%B7%E5%92%8C%E5%AF%86%E7%A0%81%E8%AE%A4%E8%AF%81))
+###### [1.1.3.2. 第二阶段(权限检查)](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5(%E6%9D%83%E9%99%90%E6%A3%80%E6%9F%A5))
+##### [1.1.4. 权限变更的影响](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D)
+##### [1.1.5. MySQL 常见连接问题](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98)
 #### 1.2. MySQL 访问权限系统表定义详解
+* MySQL 访问权限系统表包含如下几张表：
+ * user：包含用户帐户和全局权限和其他非权限列表(安全配置选项和资源控制选项列)
+ * db：数据库级别的权限表
+ * tables_priv：表级别的权限表
+ * columns_priv：列级权限表
+ * procs_priv：存储过程和函数权限表
+ * proxies_priv：代理用户权限表
+
+* 要更改权限表的内容，推荐使用帐号管理语句（如：CREATE USER、GRANT、REVOKE）来间接修改，不建议直接使用DML语句修改权限表，否则后果自负
 ##### 1.2.1. user
 ##### 1.2.2. db
 ##### 1.2.3. tables_priv
