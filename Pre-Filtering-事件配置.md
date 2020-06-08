@@ -13,3 +13,7 @@
 * 对于setup_consumers表的修改，例如关闭了某个事件的consumers，那么对于performance_schema库下这个事件的current和history表中的数据不会被立即清理，只是不会再记录新的数据。已经收集的事件信息仍然会保留在当前事件和历史记录表中，直到较新的事件记录写入到这些表中才会被覆盖。这些表可以使用TRUNCATE TABLE语句清空
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-pre-filtering.html
+
+------
+
+上一篇： [performance_schema事件过滤配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%BA%8B%E4%BB%B6%E8%BF%87%E6%BB%A4%E9%85%8D%E7%BD%AE) | 下一篇： [Pre Filtering by instruments](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-instruments)
