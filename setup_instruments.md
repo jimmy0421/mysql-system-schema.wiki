@@ -42,3 +42,7 @@ CREATE TABLE `setup_instruments` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/setup-instruments-table.html
+
+------
+
+上一篇： [setup_consumers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_consumers) | 下一篇： [setup_objects表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_objects)
