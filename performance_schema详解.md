@@ -33,14 +33,14 @@ mysql> SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'pe
 * 通过这些表你可以配置哪些instruments需要打开，哪些consumers记录表需要打开，instruments使用的时间单位，以及查询相关设置信息等待，如果您具有UPDATE这些表的权限，则可以使用UPDATE语句来修改这些配置表中的配置信息
   * 另外，还有一张用于设置线程对象的配置表：threads，该表是在线程创建的时候根据前面5张配置表中的设置自动生成的，生成之后可以在threads表中单独对某个线程进行配置
 
-##### 2.3.1. performance_schema事件计时器配置
-##### 2.3.2. performance_schema事件过滤配置
-##### 2.3.3. Pre-Filtering 事件配置
-###### 2.3.3.1. Pre-Filtering by instruments
-###### 2.3.3.2. Pre-Filtering by objects
-###### 2.3.3.3. Pre-Filtering by threads
-###### 2.3.3.4. Pre-Filtering by consumers
-###### 2.3.3.5. setup_instruments和setup_consumers配置协作示例
+##### [2.3.1. performance_schema事件计时器配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%BA%8B%E4%BB%B6%E8%AE%A1%E6%97%B6%E5%99%A8%E9%85%8D%E7%BD%AE)
+##### [2.3.2. performance_schema事件过滤配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%BA%8B%E4%BB%B6%E8%BF%87%E6%BB%A4%E9%85%8D%E7%BD%AE)
+##### [2.3.3. Pre-Filtering 事件配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AE)
+###### [2.3.3.1. Pre-Filtering by instruments](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-instruments)
+###### [2.3.3.2. Pre-Filtering by objects](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-objects)
+###### [2.3.3.3. Pre-Filtering by threads](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-threads)
+###### [2.3.3.4. Pre-Filtering by consumers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-consumers)
+###### [2.3.3.5. setup_instruments和setup_consumers配置协作示例](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments%E5%92%8Csetup_consumers%E9%85%8D%E7%BD%AE%E5%8D%8F%E4%BD%9C%E7%A4%BA%E4%BE%8B)
 ### 3、performance_schema表描述
 #### 3.1. setup_*配置表
 ##### 3.1.1. setup_actors
