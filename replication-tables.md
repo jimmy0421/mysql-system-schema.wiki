@@ -74,3 +74,7 @@ select STATE,ID,pr.THREAD_ID from performance_schema.replication_applier_status_
   * replication_applier_status
   * replication_connection_status
   * threads
+
+------
+
+上一篇： [user_variables_by_thread表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_variables_by_thread) | 下一篇： [replication_applier_configuration表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_configuration)
