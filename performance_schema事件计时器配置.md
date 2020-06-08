@@ -68,3 +68,6 @@ events_transactions_current
   * https://dev.mysql.com/doc/refman/5.7/en/performance-schema-timing.html
   * https://dev.mysql.com/doc/refman/5.7/en/performance-timers-table.html
 
+------
+
+上一篇： [启动时配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%90%AF%E5%8A%A8%E6%97%B6%E9%85%8D%E7%BD%AE) | 下一篇： [performance_schema事件过滤配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%BA%8B%E4%BB%B6%E8%BF%87%E6%BB%A4%E9%85%8D%E7%BD%AE)
