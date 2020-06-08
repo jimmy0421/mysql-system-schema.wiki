@@ -85,3 +85,7 @@ CREATE TABLE `status_by_thread` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-status-variable-tables.html
+
+------
+
+上一篇： [global_variables与session_variables表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables) | 下一篇： [summary tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/summary-tables)
