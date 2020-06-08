@@ -147,3 +147,7 @@ CREATE TABLE `events_statements_current` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-statements-current-table.html
+
+------
+
+上一篇： [statement event tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement-event-tables) | 下一篇： [events_statements_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history)
