@@ -83,3 +83,7 @@ CREATE TABLE `metadata_locks` (
 * PS：MDL元数据锁的类型有很多种，根据官方手册中对performance_schema.metadata_locks表的LOCK_TYPE字段的描述可得知，一共有9种，但，官方手册中并未找到每一种MDL锁的具体含义和发生的场景，关于MDL锁更详细的信息可参考如下这两个链接
   * https://blog.csdn.net/wanbf123/article/details/80697787
   * https://blog.csdn.net/finalkof1983/article/details/88063328
+
+------
+
+上一篇： [replication_group_members表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_members) | 下一篇： [table_handles表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_handles)
