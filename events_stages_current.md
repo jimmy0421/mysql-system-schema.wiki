@@ -74,3 +74,7 @@ CREATE TABLE `events_stages_current` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-stages-current-table.html
+
+------
+
+上一篇： [events_waits_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history_long) | 下一篇： [events_stages_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history)
