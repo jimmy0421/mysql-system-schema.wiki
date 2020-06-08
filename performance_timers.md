@@ -31,3 +31,7 @@ CREATE TABLE `performance_timers` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-timers-table.html
+
+------
+
+上一篇： [host_cache表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_cache) | 下一篇： [threads表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/threads)
