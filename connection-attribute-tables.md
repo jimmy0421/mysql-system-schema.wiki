@@ -41,3 +41,7 @@
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-connection-attribute-tables.html
+
+------
+
+上一篇： [users表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/users) | 下一篇： [session_account_connect_attrs表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_account_connect_attrs)
