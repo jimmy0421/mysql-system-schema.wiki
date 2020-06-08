@@ -131,58 +131,67 @@ Query OK, 0 rows affected (0.02 sec)
 ##### [3.4.2. events_stages_history](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history)
 ##### [3.4.3. events_stages_history_long](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history_long)
 #### [3.5. statement event tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement-event-tables)
-##### 3.5.1. events_statements_current
-##### 3.5.2. events_statements_history
-##### 3.5.3. events_statements_history_long
-##### 3.5.4.prepared_statements_instances
-#### 3.6. transacton tables
-##### 3.6.1. events_transactions_current
-##### 3.6.2. events_transactions_history
-##### 3.6.3. events_transactions_history_long
-#### 3.7. connection tables
-##### 3.7.1. accounts
-##### 3.7.2. hosts
-##### 3.7.3. users
-#### 3.8. connection attribute tables
-##### 3.8.1. session_account_connect_attrs
-##### 3.8.2. session_connect_attrs
+##### [3.5.1. events_statements_current](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_current)
+##### [3.5.2. events_statements_history](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history)
+##### [3.5.3. events_statements_history_long](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history_long)
+##### [3.5.4.prepared_statements_instances](https://github.com/xiaoboluo768/mysql-system-schema/wiki/prepared_statements_instances)
+#### [3.6. transacton tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/transacton-tables)
+##### [3.6.1. events_transactions_current](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_current)
+##### [3.6.2. events_transactions_history](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history)
+##### [3.6.3. events_transactions_history_long](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history_long)
+#### [3.7. connection tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-tables)
+##### [3.7.1. accounts](https://github.com/xiaoboluo768/mysql-system-schema/wiki/accounts)
+##### [3.7.2. hosts](https://github.com/xiaoboluo768/mysql-system-schema/wiki/hosts)
+##### [3.7.3. users](https://github.com/xiaoboluo768/mysql-system-schema/wiki/users)
+#### [3.8. connection attribute tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-attribute-tables)
+##### [3.8.1. session_account_connect_attrs](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_account_connect_attrs)
+##### [3.8.2. session_connect_attrs](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_connect_attrs)
 #### 3.9. user variables tables
-##### 3.9.1. user_variables_by_thread
-#### 3.10. replication tables
-##### 3.10.1. replication_applier_configuration
-##### 3.10.2.replication_applier_status
-##### 3.10.3.replication_applier_status_by_coordinator
-##### 3.10.4.replication_applier_status_by_worker
-##### 3.10.5.replication_connection_configuration
-##### 3.10.6.replication_connection_status
-##### 3.10.7.replication_group_member_stats
-##### 3.10.8.replication_group_members
+##### [3.9.1. user_variables_by_thread](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_variables_by_thread)
+#### [3.10. replication tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication-tables)
+##### [3.10.1. replication_applier_configuration](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_configuration)
+##### [3.10.2.replication_applier_status](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status)
+##### [3.10.3.replication_applier_status_by_coordinator](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_coordinator)
+##### [3.10.4.replication_applier_status_by_worker](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_worker)
+##### [3.10.5.replication_connection_configuration](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_connection_configuration)
+##### [3.10.6.replication_connection_status](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_connection_status)
+##### [3.10.7.replication_group_member_stats](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_member_stats)
+##### [3.10.8.replication_group_members](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_members)
 #### 3.11. lock tables
-##### 3.11.1. metadata_locks
-##### 3.11.2. table_handles
+* performance_schema通过如下表来记录相关的锁信息：
+  * metadata_locks：元数据锁的持有和请求记录
+  * table_handles：表锁的持有和请求记录
+##### [3.11.1. metadata_locks](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metadata_locks)
+##### [3.11.2. table_handles](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_handles)
 #### 3.12. system variables tables
-##### 3.12.1. global_variables与session_variables
+##### [3.12.1. global_variables与session_variables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables)
 #### 3.13. status variables tables
-##### 3.13.1. global_status与session_status
-#### 3.14. summary tables
-##### 3.14.1. events_waits_summary_*表与objects_summary_global_by_type
-##### 3.14.2. events_stages_summary_*表
-##### 3.14.3. events_statements_summary_*表与prepared_statements_instances
-##### 3.14.4. events_transactions_summary_*表
-##### 3.14.5. objects_summary_global_by_type表
-##### 3.14.6.file_summary_*表
-##### 3.14.7. table_*_summary_*表
-##### 3.14.8. socket_summary_*表
-##### 3.14.9. memory_summary_*表
-##### 3.14.10. status_by_account、status_by_host、status_by_user
+##### [3.13.1. global_status与session_status](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status)
+#### [3.14. summary tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/summary-tables)
+##### [3.14.1. events_waits_summary_*表与objects_summary_global_by_type](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type)
+##### [3.14.2. events_stages_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_summary_*%E8%A1%A8)
+##### [3.14.3. events_statements_summary_*表与prepared_statements_instances](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances)
+##### [3.14.4. events_transactions_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8)
+##### [3.14.5. objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8)
+##### [3.14.6.file_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_summary_*%E8%A1%A8)
+##### [3.14.7. table_*_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8)
+##### [3.14.8. socket_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_summary_*%E8%A1%A8)
+##### [3.14.9. memory_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8)
+##### [3.14.10. status_by_account、status_by_host、status_by_user](https://github.com/xiaoboluo768/mysql-system-schema/wiki/status_by_account%E3%80%81status_by_host%E3%80%81status_by_user)
 #### 3.15. 其他混杂表
-##### 3.15.1. host_cache
-##### 3.15.2. performance_timers
-##### 3.15.3. threads
-#### 3.16. performance_schema中信息摘要表
-### 4、performance_schema内存分配模型
-### 5、性能分析思路
-### 6、相关system variables和status variables
+* 以下这些表不属于前面讨论的任何类别，不便分类，所以单独在这个章节进行描述：
+  * host_cache：内部主机缓存信息表
+  * performance_timers：可用的事件计时器
+  * threads：有关server线程信息表，包含前台和后台线程
+##### [3.15.1. host_cache](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_cache)
+##### [3.15.2. performance_timers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_timers)
+##### [3.15.3. threads](https://github.com/xiaoboluo768/mysql-system-schema/wiki/threads)
+#### [3.16. performance_schema中信息摘要表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%B8%AD%E4%BF%A1%E6%81%AF%E6%91%98%E8%A6%81%E8%A1%A8)
+### [4、performance_schema内存分配模型](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema-%E5%86%85%E5%AD%98%E5%88%86%E9%85%8D%E6%A8%A1%E5%9E%8B)
+### [5、性能分析思路](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E6%80%9D%E8%B7%AF)
+### [6、相关system variables和status variables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%9B%B8%E5%85%B3system-variables%E5%92%8Cstatus-variables)
 ### 7、使用示例
-#### 7.1. 快速入门
-### 8、总结
+#### [7.1. 快速入门](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+### 8、附录
+* profiling功能在5.6开始逐渐被performance_schema取代，performance_schema使用配置方法参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-query-profiling.html
+* information_schema中部分性能数据收集迁移到了performance_schema中，详见链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-variable-table-migration.html
