@@ -45,3 +45,7 @@ CREATE TABLE `replication_group_members` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/replication-group-members-table.html
+
+------
+
+上一篇： [replication_group_member_stats表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_member_stats) | 下一篇： [metadata_locks表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metadata_locks)
