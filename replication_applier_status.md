@@ -33,3 +33,7 @@ CREATE TABLE `replication_applier_status` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/replication-applier-status-table.html
+
+------
+
+上一篇： [replication_applier_configuration表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_configuration) | 下一篇： [replication_applier_status_by_coordinator表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_coordinator)
