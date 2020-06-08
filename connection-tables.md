@@ -47,3 +47,7 @@ mysql>  SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'p
 * truncate *_summary_global汇总表也会隐式地truncate其对应的连接和线程汇总表中的信息。例如：truncate events_waits_summary_global_by_event_name会隐式地truncate按照帐户，主机，用户或线程聚合的等待事件汇总表
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-connection-tables.html
+
+------
+
+上一篇： [events_transactions_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history_long) | 下一篇： [accounts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/accounts)
