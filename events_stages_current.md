@@ -19,7 +19,7 @@
     * 3)、WORK_ESTIMATED值根据检测代码，可能在阶段事件执行过程中发生变化
     * 阶段事件进度指示器的表现行为有以下几种情况：
     * 1)、instruments不支持进度：没有可用进度数据， WORK_COMPLETED和WORK_ESTIMATED列都显示为NULL
-    * 2) 、instruments支持进度但对应的工作负载总工作量不可预估（无限进度）：只有WORK_COMPLETED列有意义（因为他显示正在执行的进度显示），WORK_ESTIMATED列此时无效，显示为0，因为没有可预估的总进度数据。通过查询events_stages_current表来监视会话，监控应用程序到目前为止执行了多少工作，但无法报告对应的工作是否接近完成
+    * 2)、instruments支持进度但对应的工作负载总工作量不可预估（无限进度）：只有WORK_COMPLETED列有意义（因为他显示正在执行的进度显示），WORK_ESTIMATED列此时无效，显示为0，因为没有可预估的总进度数据。通过查询events_stages_current表来监视会话，监控应用程序到目前为止执行了多少工作，但无法报告对应的工作是否接近完成
     * 3)、instruments支持进度，总工作量可预估（有限进度）：WORK_COMPLETED和WORK_ESTIMATED列值有效。这种类型的进度显示可用于online DDL期间的copy表阶段监视。通过查询events_stages_current表，可监控应用程序当前已经完成了多少工作，并且可以通过WORK_COMPLETED / WORK_ESTIMATED计算的比率来预估某个阶段总体完成百分比
   * NESTING_EVENT_ID：事件的嵌套事件EVENT_ID值（父事件ID）。
   * NESTING_EVENT_TYPE：嵌套事件类型。有效值为：为TRANSACTION，STATEMENT，STAGE，WAIT。阶段事件的嵌套事件通常是statement
