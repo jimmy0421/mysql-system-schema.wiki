@@ -42,3 +42,7 @@ CREATE TABLE `mutex_instances` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/mutex-instances-table.html 
+
+------
+
+上一篇： [file_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_instances) | 下一篇： [rwlock_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/rwlock_instances)
