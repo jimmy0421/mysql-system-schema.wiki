@@ -53,3 +53,7 @@
 * 摘要表可以用TRUNCATE TABLE语句。通常，是将摘要列值重置为0或者NULL值而不是删除行
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-summary-tables.html
+
+------
+
+上一篇： [global_status与session_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status) | 下一篇： [events_waits_summary_*表与objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type)
