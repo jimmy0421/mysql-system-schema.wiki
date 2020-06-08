@@ -28,3 +28,7 @@ CREATE TABLE `user_variables_by_thread` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-user-variable-tables.html
+
+------
+
+上一篇： [session_connect_attrs表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_connect_attrs) | 下一篇： [replication tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication-tables)
