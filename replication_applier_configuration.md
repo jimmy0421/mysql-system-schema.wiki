@@ -30,3 +30,7 @@ CREATE TABLE `replication_applier_configuration` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/replication-applier-configuration-table.html
+
+------
+
+上一篇： [replication tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication-tables) | 下一篇： [replication_applier_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status)
