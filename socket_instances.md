@@ -72,3 +72,7 @@ CREATE TABLE `socket_instances` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/socket-instances-table.html
+
+------
+
+上一篇： [rwlock_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/rwlock_instances) | 下一篇： [events_waits_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_current)
