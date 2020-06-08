@@ -1,13 +1,13 @@
 * performance_schema提供了针对prepare语句的instruments，prepare语句支持两个协议，如下：
-* 1、二进制协议。提供MySQL C API方式访问，访问时相关函数的访问被映射到底层server命令，映射表如下所示：
+  * 1、二进制协议。提供MySQL C API方式访问，访问时相关函数的访问被映射到底层server命令，映射表如下所示：
 
 |C API函数|对应的server命令|
 |--|--|
-|mysql_stmt_prepare（）|COM_STMT_PREPARE|
-|mysql_stmt_execute（）|COM_STMT_EXECUTE|
-|mysql_stmt_close（）|COM_STMT_CLOSE|
+|mysql_stmt_prepare()|COM_STMT_PREPARE|
+|mysql_stmt_execute()|COM_STMT_EXECUTE|
+|mysql_stmt_close()|COM_STMT_CLOSE|
 
-* 2、文本协议。提供以SQL语句方式访问，并把相关的SQL语句映射到底层server命令，映射表如下所示：
+  * 2、文本协议。提供以SQL语句方式访问，并把相关的SQL语句映射到底层server命令，映射表如下所示：
 
 |SQL语句|相应的server命令|
 |--|--|
