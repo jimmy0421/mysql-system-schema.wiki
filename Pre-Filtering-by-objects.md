@@ -76,3 +76,7 @@ admin@localhost : performance_schema 03:06:01> select * from setup_instruments w
 
 * 关于setup_actors表字段详解详见3.1.4. setup_objects小节
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-object-filtering.html
+
+------
+
+上一篇： [Pre Filtering by instruments](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-instruments) | 下一篇： [Pre Filtering by threads](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-threads)
