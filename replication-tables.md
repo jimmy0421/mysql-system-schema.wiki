@@ -66,7 +66,7 @@ select STATE,ID,pr.THREAD_ID from performance_schema.replication_applier_status_
   * Slave_running
 * 参考链接：
   * https://dev.mysql.com/doc/refman/5.7/en/performance-schema-replication-tables.html
- * http://www.iteye.com/news/32090
+  * http://www.iteye.com/news/32090
 
 * PS：对于组复制架构，组复制的监控信息散布在如下几张表中
   * replication_group_member_stats
