@@ -38,3 +38,7 @@ CREATE TABLE `table_handles` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/table-handles-table.html
+
+------
+
+上一篇： [metadata_locks表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metadata_locks) | 下一篇： [global_variables与session_variables表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables)
