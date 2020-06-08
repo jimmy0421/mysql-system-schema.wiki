@@ -71,3 +71,7 @@
   * xa commit 'name';
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-transaction-tables.html
+
+------
+
+上一篇： [prepared_statements_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/prepared_statements_instances) | 下一篇： [events_transactions_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_current)
