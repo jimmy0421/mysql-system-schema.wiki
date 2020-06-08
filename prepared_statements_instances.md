@@ -1,5 +1,5 @@
-* performance_schema提供了针对prepare语句的instruments，prepare语句支持两个协议，如下：
-  * 1、二进制协议。提供MySQL C API方式访问，访问时相关函数的访问被映射到底层server命令，映射表如下所示：
+performance_schema提供了针对prepare语句的instruments，prepare语句支持两个协议，如下：
+* 1、二进制协议。提供MySQL C API方式访问，访问时相关函数的访问被映射到底层server命令，映射表如下所示：
 
 |C API函数|对应的server命令|
 |--|--|
