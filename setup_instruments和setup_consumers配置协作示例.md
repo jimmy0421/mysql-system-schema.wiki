@@ -26,3 +26,7 @@ mysql> SELECT NAME FROM setup_consumers WHERE NAME LIKE'pattern';
 * 参考链接：
   * https://dev.mysql.com/doc/refman/5.7/en/performance-schema-consumer-configurations.html
   * https://dev.mysql.com/doc/refman/5.7/en/performance-schema-filtering-names.html
+
+------
+
+上一篇： [Pre Filtering by consumers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-consumers) | 下一篇： [setup_actors表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_actors)
