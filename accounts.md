@@ -29,3 +29,7 @@ CREATE TABLE `accounts` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/accounts-table.html
+
+------
+
+上一篇： [connection tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-tables) | 下一篇： [hosts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/hosts)
