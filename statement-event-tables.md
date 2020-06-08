@@ -32,3 +32,7 @@
 * 对于统计信息，只汇总具有最终（具体名称而不是抽象名称）instruments的语句，对于statement/abstract/Query之类的abstract instruments，不汇总任何统计信息，因为没有任何语句被分类为abstract instruments 作为最终语句名称
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-statement-tables.html
+
+------
+
+上一篇： [events_stages_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history_long) | 下一篇： [events_statements_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_current)
