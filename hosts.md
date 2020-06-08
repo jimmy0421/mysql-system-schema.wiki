@@ -27,3 +27,7 @@ CREATE TABLE `hosts` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/hosts-table.html
+
+------
+
+上一篇： [accounts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/accounts) | 下一篇： [users表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/users)
