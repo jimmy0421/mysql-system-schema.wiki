@@ -37,3 +37,7 @@ CREATE TABLE `setup_consumers` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/setup-consumers-table.html
+
+------
+
+上一篇： [setup_actors表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_actors) | 下一篇： [setup_instruments表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments)
