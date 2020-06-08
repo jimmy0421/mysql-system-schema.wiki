@@ -54,3 +54,7 @@ CREATE TABLE `setup_objects` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/setup-objects-table.html
+
+------
+
+上一篇： [setup_instruments表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments) | 下一篇： [setup_timers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_timers)
