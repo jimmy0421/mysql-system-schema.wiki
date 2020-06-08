@@ -2,7 +2,6 @@
 相关名词解释：
 * instruments和consumers：performance_schema采用生产者/消费者模型
  \* instruments：这里指的是用于在mysql源码文件中用于实现事件信息收集的一套机制的代码，我们可以把他叫做事件的监视器，用于检测mysql内部在做各种事情事产生了哪些事件，以及这些事件的资源开销等，它是事件数据的来源，提供者，生产者
-
  \* consumers：这里指的是performance_schema下的视图表，用于存放instruments检测产生的事件数据，对于instruments来讲，它是事件数据的消费者
 * objects：在performance_schema的setup_objects表中，按照特定对象作为配置规则来进行配置监控，如按库（schema）、表、事件（这里指的应该是任务调度器，即event scheduler）、存储程序(存储过程、存储函数)的纬度来进行配置，Objects指的就是这些库、表、事件、存储程序。
 
