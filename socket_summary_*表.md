@@ -114,3 +114,7 @@ SUM_NUMBER_OF_BYTES_WRITE: 16464
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/socket-summary-tables.html
+
+------
+
+上一篇： [table_*_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8) | 下一篇： [memory_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8)
