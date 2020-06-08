@@ -120,3 +120,7 @@ admin@localhost : performance_schema 02:50:45> select * from objects_summary_glo
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/wait-summary-tables.html
+
+------
+
+上一篇： [summary tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/summary-tables) | 下一篇： [events_stages_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_summary_*%E8%A1%A8)
