@@ -7,11 +7,32 @@
 
 参考链接：
 * performance_schema：https://dev.mysql.com/doc/refman/5.7/en/performance-schema.html
-### 1、 简介
+### [1、 简介](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AE%80%E4%BB%8B)
 ### 2、配置
-#### 2.1. 编译安装配置
-#### 2.2. 启动时配置
+* 关于performance_schema的配置，按照官方文档的顺序梳理为三个部分，即编译安装时指定的编译配置选项、启动server时指定的配置选项、以及在server运行期间给定的配置选项分别进行讲解
+
+#### [2.1. 编译安装配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE)
+#### [2.2. 启动时配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%90%AF%E5%8A%A8%E6%97%B6%E9%85%8D%E7%BD%AE)
 #### 2.3. 运行时配置
+* performance_schema使用如下几张配置表来配置相关监视功能配置：
+```
+mysql> SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'performance_schema' AND TABLE_NAME LIKE 'setup%';
+
++-------------------+
+| TABLE_NAME        |
++-------------------+
+| setup_actors      |
+| setup_consumers   |
+| setup_instruments |
+| setup_objects     |
+| setup_timers      |
++-------------------+
+5 rows in set (0.01 sec)
+```
+
+* 通过这些表你可以配置哪些instruments需要打开，哪些consumers记录表需要打开，instruments使用的时间单位，以及查询相关设置信息等待，如果您具有UPDATE这些表的权限，则可以使用UPDATE语句来修改这些配置表中的配置信息
+  * 另外，还有一张用于设置线程对象的配置表：threads，该表是在线程创建的时候根据前面5张配置表中的设置自动生成的，生成之后可以在threads表中单独对某个线程进行配置
+
 ##### 2.3.1. performance_schema事件计时器配置
 ##### 2.3.2. performance_schema事件过滤配置
 ##### 2.3.3. Pre-Filtering 事件配置
