@@ -117,3 +117,7 @@ CREATE TABLE `threads` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/threads-table.html
+
+------
+
+上一篇： [performance_timers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_timers) | 下一篇： [performance_schema中信息摘要表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%B8%AD%E4%BF%A1%E6%81%AF%E6%91%98%E8%A6%81%E8%A1%A8)
