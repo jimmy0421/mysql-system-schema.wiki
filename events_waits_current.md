@@ -89,3 +89,7 @@ CREATE TABLE `events_waits_current` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-waits-current-table.html
+
+------
+
+上一篇： [socket_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_instances) | 下一篇： [events_waits_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history)
