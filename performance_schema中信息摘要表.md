@@ -104,3 +104,7 @@ admin@localhost : performance_schema 06:16:14> SELECT * FROM setup_instruments W
 +----------------------------------------------------------------------+---------+-------+
 4 rows in set (0.00 sec)
 ```
+
+------
+
+上一篇： [threads表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/threads) | 下一篇： [performance_schema 内存分配模型](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema-%E5%86%85%E5%AD%98%E5%88%86%E9%85%8D%E6%A8%A1%E5%9E%8B)
