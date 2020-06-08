@@ -73,3 +73,7 @@ mysql> SELECT THREAD_ID, NUMBER_OF_BYTES FROM events_waits_history WHERE EVENT_N
   * 对于"Pre-Filtering" 事件，详见2.3.3小节，对于"Post-Filtering"，其实就是使用select + 合适的where条件 + 合适的instruments名称即可，不再针对"Post-Filtering"进行熬述
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-filtering.html
+
+------
+
+上一篇： [performance_schema事件计时器配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%BA%8B%E4%BB%B6%E8%AE%A1%E6%97%B6%E5%99%A8%E9%85%8D%E7%BD%AE) | 下一篇： [Pre Filtering 事件配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AE)
