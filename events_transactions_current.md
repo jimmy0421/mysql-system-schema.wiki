@@ -109,3 +109,7 @@ CREATE TABLE `events_transactions_current` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-transactions-current-table.html
+
+------
+
+上一篇： [transacton tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/transacton-tables) | 下一篇： [events_transactions_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history)
