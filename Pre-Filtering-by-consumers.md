@@ -33,7 +33,7 @@ mysql> UPDATE setup_consumers SET ENABLED = 'NO' WHERE NAME LIKE '%history%';
 ```
 
 * setup_consumers表中的consumers按照优先级顺序，可列举为如下层次结构（你可以根据这个层次结构，关闭你可能不需要的较低级别的consumers，这样有助于节省性能开销，且后续查看采集的事件信息时也方便进行筛选）：
-
+![consumers_structure](https://github.com/xiaoboluo768/mysql-system-schema/blob/master/image/consumers_structure.jpeg)
 * 从上面的信息中可以看到，setup_consumers表中consumers配置层次结构中：
   * global_instrumentation处于顶级位置，优先级最高。
     * 当global_instrumentation为YES时，会检查setup_consumers表中的statements_digest和thread_instrumentation的配置，会附带检查setup_instruments、setup_objects、setup_timers配置表
