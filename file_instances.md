@@ -26,3 +26,7 @@ CREATE TABLE `file_instances` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/file-instances-table.html
+
+------
+
+上一篇： [cond_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/cond_instances) | 下一篇： [mutex_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/mutex_instances)
