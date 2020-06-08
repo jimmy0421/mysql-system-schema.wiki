@@ -2,3 +2,7 @@
 * events_stages_history_long与events_stages_current表结构相同
 * 允许使用TRUNCATE TABLE语句
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-stages-history-long-table.html
+
+------
+
+上一篇： [events_stages_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history) | 下一篇： [statement event tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement-event-tables)
