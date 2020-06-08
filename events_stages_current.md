@@ -11,16 +11,16 @@
     * 关于事件时间单位以及可以设置的有效时间单位，请参见链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-timing.html
   * WORK_COMPLETED，WORK_ESTIMATED：这些列提供了阶段事件进度信息
     * 表中的WORK_COMPLETED和WORK_ESTIMATED两列，它们共同协作显示每一行的进度显示：
-    * 1)、WORK_COMPLETED：显示阶段事件已完成的工作单元数
-    * 2)、WORK_ESTIMATED：显示预计阶段事件将要完成的工作单元数
+      * 1)、WORK_COMPLETED：显示阶段事件已完成的工作单元数
+      * 2)、WORK_ESTIMATED：显示预计阶段事件将要完成的工作单元数
     * 如果instruments没有提供进度相关的功能，则该instruments执行事件采集时就不会有进度信息显示，WORK_COMPLETED和WORK_ESTIMATED列都会显示为NULL。如果进度信息可用，则进度信息如何显示取决于instruments的执行情况。performance_schema表提供了一个存储进度数据的容器，但不会假设你会定义何种度量单位来使用这些进度数据：
-    * 1)、“工作单元”是在执行过程中随时间增加而增加的整数度量，例如执行过程中的字节数、行数、文件数或表数。对于特定instruments的“工作单元”的定义留给提供数据的instruments代码
-    * 2)、WORK_COMPLETED值根据检测的代码不同，可以一次增加一个或多个单元
-    * 3)、WORK_ESTIMATED值根据检测代码，可能在阶段事件执行过程中发生变化
+      * 1)、“工作单元”是在执行过程中随时间增加而增加的整数度量，例如执行过程中的字节数、行数、文件数或表数。对于特定instruments的“工作单元”的定义留给提供数据的instruments代码
+      * 2)、WORK_COMPLETED值根据检测的代码不同，可以一次增加一个或多个单元
+      * 3)、WORK_ESTIMATED值根据检测代码，可能在阶段事件执行过程中发生变化
     * 阶段事件进度指示器的表现行为有以下几种情况：
-    * 1)、instruments不支持进度：没有可用进度数据， WORK_COMPLETED和WORK_ESTIMATED列都显示为NULL
-    * 2)、instruments支持进度但对应的工作负载总工作量不可预估（无限进度）：只有WORK_COMPLETED列有意义（因为他显示正在执行的进度显示），WORK_ESTIMATED列此时无效，显示为0，因为没有可预估的总进度数据。通过查询events_stages_current表来监视会话，监控应用程序到目前为止执行了多少工作，但无法报告对应的工作是否接近完成
-    * 3)、instruments支持进度，总工作量可预估（有限进度）：WORK_COMPLETED和WORK_ESTIMATED列值有效。这种类型的进度显示可用于online DDL期间的copy表阶段监视。通过查询events_stages_current表，可监控应用程序当前已经完成了多少工作，并且可以通过WORK_COMPLETED / WORK_ESTIMATED计算的比率来预估某个阶段总体完成百分比
+      * 1)、instruments不支持进度：没有可用进度数据， WORK_COMPLETED和WORK_ESTIMATED列都显示为NULL
+      * 2)、instruments支持进度但对应的工作负载总工作量不可预估（无限进度）：只有WORK_COMPLETED列有意义（因为他显示正在执行的进度显示），WORK_ESTIMATED列此时无效，显示为0，因为没有可预估的总进度数据。通过查询events_stages_current表来监视会话，监控应用程序到目前为止执行了多少工作，但无法报告对应的工作是否接近完成
+      * 3)、instruments支持进度，总工作量可预估（有限进度）：WORK_COMPLETED和WORK_ESTIMATED列值有效。这种类型的进度显示可用于online DDL期间的copy表阶段监视。通过查询events_stages_current表，可监控应用程序当前已经完成了多少工作，并且可以通过WORK_COMPLETED / WORK_ESTIMATED计算的比率来预估某个阶段总体完成百分比
   * NESTING_EVENT_ID：事件的嵌套事件EVENT_ID值（父事件ID）。
   * NESTING_EVENT_TYPE：嵌套事件类型。有效值为：为TRANSACTION，STATEMENT，STAGE，WAIT。阶段事件的嵌套事件通常是statement
 * 对于events_stages_current表允许使用TRUNCATE TABLE语句来进行清理
