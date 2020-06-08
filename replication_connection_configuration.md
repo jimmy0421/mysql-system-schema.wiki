@@ -70,3 +70,7 @@ CREATE TABLE `replication_connection_configuration` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/replication-connection-configuration-table.html
+
+------
+
+上一篇： [replication_applier_status_by_worker表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_worker) | 下一篇： [replication_connection_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_connection_status)
