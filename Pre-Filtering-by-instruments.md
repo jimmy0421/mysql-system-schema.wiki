@@ -145,3 +145,7 @@ admin@localhost : performance_schema 09:16:59> select * from setup_instruments w
 * 有关setup_instruments字段详解，详见3.1.3小节
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-instrument-filtering.html
+
+------
+
+上一篇： [Pre Filtering 事件配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AE) | 下一篇： [Pre Filtering by objects](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-objects)
