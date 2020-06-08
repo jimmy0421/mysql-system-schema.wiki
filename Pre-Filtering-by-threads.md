@@ -5,6 +5,8 @@
     * threads表中的INSTRUMENTED配置项必须为YES
     * 在setup_instruments表中线程类的配置项需要设置为YES，如，语句select * from setup_instruments where name like '%thread%';能匹配到的配置项
   * 如果要启用线程类对象的历史事件记录，需要满足如下配置：
+    * 在threads表中，对应线程配置行的HISTORY配置项必须为YES
+    * 在setup_instruments表中线程类的配置项需要设置为YES，如，语句select * from setup_instruments where name like '%thread%';能匹配到的配置项
     * 在setup_consumers表中，需要开启对应的consumers（这包括wait events，stage events，statement events和transaction events，为什么会包含这么多consumers？因为在线程中做的事情会涉及到这些）：
 ```
 admin@localhost : performance_schema 10:11:43> select * from setup_consumers where name like '%history%';
@@ -22,9 +24,6 @@ admin@localhost : performance_schema 10:11:43> select * from setup_consumers whe
 +----------------------------------+---------+
 8 rows in set (0.00 sec)
 ```
-
-    * 在threads表中，对应线程配置行的HISTORY配置项必须为YES
-    * 在setup_instruments表中线程类的配置项需要设置为YES，如，语句select * from setup_instruments where name like '%thread%';能匹配到的配置项
 
 * 线程类对象，前台线程与后台线程还有少许差别
   * 对于前台线程（由客户端连接产生的连接，可以是用户发起的连接，也可以是不同server之间发起的连接），当用户或者其他server与某个server创建了一个连接之后（连接方式可能是socket或者TCP/IP），在threads表中就会记录一条这个线程的配置信息行，此时，threads表中该线程的配置行中的INSTRUMENTED和HISTORY列值的默认值是YES还是NO，还需要看与线程相关联的用户帐户是否匹配setup_actors表中的配置行(查看某用户在setup_actors表中配置行的ENABLED和HISTORY列配置为YES还是NO，threads表中与setup_actors表关联用户帐号的线程配置行中的ENABLED和HISTORY列值以setup_actors表中的值为准)
