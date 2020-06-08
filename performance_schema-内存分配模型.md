@@ -32,3 +32,7 @@ performance_schema_users_size
 * 要查看performance_schema使用的内存量，可以查看相应的instruments监控信息。performance_schema记录内部分配内存并将每个缓冲区与对应的instruments相关联，从而可以跟踪到每个缓冲区的内存消耗。如：在表memory_summary_global_by_event_name中记录的数据，以前缀memory/performance_schema命名的instruments可以查看到为这些内部缓冲区分配了多少内存。缓冲区对server而言是全局的，因此对于缓冲区的内存分配不会记录在memory_summary_by_xxx_by_event_name表中。查询示例：SELECT * FROM memory_summary_global_by_event_name WHERE EVENT_NAME LIKE 'memory/performance_schema/%';
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-memory-model.html
+
+------
+
+上一篇： [performance_schema中信息摘要表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E4%B8%AD%E4%BF%A1%E6%81%AF%E6%91%98%E8%A6%81%E8%A1%A8) | 下一篇： [性能分析思路](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E6%80%9D%E8%B7%AF)
