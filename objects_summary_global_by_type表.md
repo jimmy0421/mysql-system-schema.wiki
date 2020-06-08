@@ -33,3 +33,7 @@ CREATE TABLE `objects_summary_global_by_type` (
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/objects-summary-global-by-type-table.html
+
+------
+
+上一篇： [events_transactions_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8) | 下一篇： [file_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_summary_*%E8%A1%A8)
