@@ -354,3 +354,7 @@ SUM_SELECT_FULL_RANGE_JOIN: 0
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/statement-summary-tables.html
+
+------
+
+上一篇： [events_stages_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_summary_*%E8%A1%A8) | 下一篇： [events_transactions_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8)
