@@ -6,7 +6,6 @@
     * 在setup_instruments表中线程类的配置项需要设置为YES，如，语句select * from setup_instruments where name like '%thread%';能匹配到的配置项
   * 如果要启用线程类对象的历史事件记录，需要满足如下配置：
     * 在setup_consumers表中，需要开启对应的consumers（这包括wait events，stage events，statement events和transaction events，为什么会包含这么多consumers？因为在线程中做的事情会涉及到这些）：
-
 ```
 admin@localhost : performance_schema 10:11:43> select * from setup_consumers where name like '%history%';
 +----------------------------------+---------+
@@ -23,6 +22,7 @@ admin@localhost : performance_schema 10:11:43> select * from setup_consumers whe
 +----------------------------------+---------+
 8 rows in set (0.00 sec)
 ```
+
     * 在threads表中，对应线程配置行的HISTORY配置项必须为YES
     * 在setup_instruments表中线程类的配置项需要设置为YES，如，语句select * from setup_instruments where name like '%thread%';能匹配到的配置项
 
