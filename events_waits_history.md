@@ -2,3 +2,7 @@
 * events_waits_history表与events_waits_current表表定义相同
 * 允许执行TRUNCATE TABLE语句
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/events-waits-history-table.html
+
+------
+
+上一篇： [events_waits_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_current) | 下一篇： [events_waits_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history_long)
