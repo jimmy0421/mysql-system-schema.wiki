@@ -337,3 +337,7 @@ MAX_TIMER_WRITE_CONCURRENT_INSERT: 0
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/table-waits-summary-tables.html
+
+------
+
+上一篇： [file_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_summary_*%E8%A1%A8) | 下一篇： [socket_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_summary_*%E8%A1%A8)
