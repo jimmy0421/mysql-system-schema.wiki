@@ -195,3 +195,7 @@ Query OK, 0 rows affected (0.02 sec)
 ### 8、附录
 * profiling功能在5.6开始逐渐被performance_schema取代，performance_schema使用配置方法参考链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-query-profiling.html
 * information_schema中部分性能数据收集迁移到了performance_schema中，详见链接：https://dev.mysql.com/doc/refman/5.7/en/performance-schema-variable-table-migration.html
+
+------
+
+开始 | 下一篇： [简介](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AE%80%E4%BB%8B)
