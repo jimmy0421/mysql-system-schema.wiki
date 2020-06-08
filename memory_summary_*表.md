@@ -190,3 +190,7 @@ CURRENT_NUMBER_OF_BYTES_USED: 131072
 ```
 
 * 参考链接：https://dev.mysql.com/doc/refman/5.7/en/memory-summary-tables.html
+
+------
+
+上一篇： [socket_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_summary_*%E8%A1%A8) | 下一篇： [status_by_account、status_by_host、status_by_user](https://github.com/xiaoboluo768/mysql-system-schema/wiki/status_by_account%E3%80%81status_by_host%E3%80%81status_by_user)
