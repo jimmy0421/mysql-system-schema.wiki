@@ -68,4 +68,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [ps_thread_trx_info()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_trx_info()) | 下一篇： [sys_get_config()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_get_config())
