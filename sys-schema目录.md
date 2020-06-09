@@ -11,63 +11,62 @@
 
 |视图名称|描述信息(数据来源中没明确说明schema的默认为performance_schema，大多数的数值字段都是经过SUM、COUNT等聚合函数进行求和，sys.format_time、format_bytes等函数进行单位转换再输出的，对于x$视图也会进行聚合但不会进行单位转换)|
 |--|--|
-|host_summary,x\$ host_summary|按照主机分组的活跃语句、文件I/O和会话连接摘要信息，数据来源：performance_schema.accounts、sys.x\$host_summary_by_statement_latency、sys.x\$host_summary_by_file_io|
-|host_summary_by_file_io,x\$host_summary_by_file_io|按照主机分组的文件I/O摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
-|host_summary_by_file_io_type,x\$host_summary_by_file_io_type|按照主机和事件名称分组的文件I/O摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
-|host_summary_by_stages,x\$host_summary_by_stages|按照主机分组的阶段事件摘要信息，数据来源：events_stages_summary_by_host_by_event_name|
-|host_summary_by_statement_latency,x\$host_summary_by_statement_latency|按照主机分组的语句事件摘要信息，数据来源：events_statements_summary_by_host_by_event_name|
-|host_summary_by_statement_type,x\$host_summary_by_statement_type|按照主机和语句分组的当前语句执行摘要信息（执行时间不为0），数据来源：events_statements_summary_by_host_by_event_name|
-|innodb_buffer_stats_by_schema,x\$innodb_buffer_stats_by_schema|按照schema分组的 InnoDB缓冲区统计信息，数据来源：information_schema.innodb_buffer_page|
-|innodb_buffer_stats_by_table,x\$innodb_buffer_stats_by_table|按照schema和表分组的 InnoDB缓冲区统计信息，数据来源：information_schema.innodb_buffer_page|
-|innodb_lock_waits,x\$innodb_lock_waits| InnoDB当前锁等待信息，数据来源：information_schema的innodb_trx、innodb_locks、innodb_lock_waits|
-|io_by_thread_by_latency,x\$io_by_thread_by_latency|按照线程ID、进程ID、用户名分组的 I/O等待时间开销统计信息，数据来源：events_waits_summary_by_thread_by_event_name、threadss|
-|io_global_by_file_by_bytes,x\$io_global_by_file_by_bytes|按照文件分组、读写字节数排序的全局I/O读写字节数统计信息，数据来源：file_summary_by_instance|
-|io_global_by_file_by_latency,x\$io_global_by_file_by_latency|按照文件分组、IO等待时间排序的全局I/O读写操作时间开销统计信息，数据来源：file_summary_by_instance|
-|io_global_by_wait_by_bytes,x\$io_global_by_wait_by_bytes|按照文件分组、读写字节数排序的全局I/O等待时间统计信息，数据来源：file_summary_by_event_name|
-|io_global_by_wait_by_latency,x\$io_global_by_wait_by_latency|按照文件分组、IO等待时间排序的全局I/O等待时间统计信息，数据来源：file_summary_by_event_name|
-|latest_file_io,x\$latest_file_io|按照文件和线程分组、文件IO操作开始时间排序的最新的已经执行完成的I/O等待时间信息，数据来源：events_waits_history_long、threads、information_schema.processlist|
-|memory_by_host_by_current_bytes,x\$memory_by_host_by_current_bytes|按照客户端主机分组的内存使用统计信息，数据来源：memory_summary_by_host_by_event_name|
-|memory_by_thread_by_current_bytes,x\$memory_by_thread_by_current_bytes|按照线程ID分组的内存使用统计信息，数据来源：memory_summary_by_thread_by_event_name、threads|
-|memory_by_user_by_current_bytes,x\$memory_by_user_by_current_bytes|按照用户分组的内存使用统计信息，数据来源：memory_summary_by_user_by_event_name|
-|memory_global_by_current_bytes,x\$memory_global_by_current_bytes|按照内存分配类型（事件类型）分组的内存使用统计信息，数据来源：memory_summary_global_by_event_name|
-|memory_global_total,x\$memory_global_total|总内存使用量统计，数据来源：memory_summary_global_by_event_name|
+|host_summary,<br/>x\$ host_summary|按照主机分组的活跃语句、文件I/O和会话连接摘要信息，数据来源：performance_schema.accounts、sys.x\$host_summary_by_statement_latency、sys.x\$host_summary_by_file_io|
+|host_summary_by_file_io,<br/>x\$host_summary_by_file_io|按照主机分组的文件I/O摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
+|host_summary_by_file_io_type,<br/>x\$host_summary_by_file_io_type|按照主机和事件名称分组的文件I/O摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
+|host_summary_by_stages,<br/>x\$host_summary_by_stages|按照主机分组的阶段事件摘要信息，数据来源：events_stages_summary_by_host_by_event_name|
+|host_summary_by_statement_latency,<br/>x\$host_summary_by_statement_latency|按照主机分组的语句事件摘要信息，数据来源：events_statements_summary_by_host_by_event_name|
+|host_summary_by_statement_type,<br/>x\$host_summary_by_statement_type|按照主机和语句分组的当前语句执行摘要信息（执行时间不为0），数据来源：events_statements_summary_by_host_by_event_name|
+|innodb_buffer_stats_by_schema,<br/>x\$innodb_buffer_stats_by_schema|按照schema分组的 InnoDB缓冲区统计信息，数据来源：information_schema.innodb_buffer_page|
+|innodb_buffer_stats_by_table,<br/>x\$innodb_buffer_stats_by_table|按照schema和表分组的 InnoDB缓冲区统计信息，数据来源：information_schema.innodb_buffer_page|
+|innodb_lock_waits,<br/>x\$innodb_lock_waits| InnoDB当前锁等待信息，数据来源：information_schema的innodb_trx、innodb_locks、innodb_lock_waits|
+|io_by_thread_by_latency,<br/>x\$io_by_thread_by_latency|按照线程ID、进程ID、用户名分组的 I/O等待时间开销统计信息，数据来源：events_waits_summary_by_thread_by_event_name、threadss|
+|io_global_by_file_by_bytes,<br/>x\$io_global_by_file_by_bytes|按照文件分组、读写字节数排序的全局I/O读写字节数统计信息，数据来源：file_summary_by_instance|
+|io_global_by_file_by_latency,<br/>x\$io_global_by_file_by_latency|按照文件分组、IO等待时间排序的全局I/O读写操作时间开销统计信息，数据来源：file_summary_by_instance|
+|io_global_by_wait_by_bytes,<br/>x\$io_global_by_wait_by_bytes|按照文件分组、读写字节数排序的全局I/O等待时间统计信息，数据来源：file_summary_by_event_name|
+|io_global_by_wait_by_latency,<br/>x\$io_global_by_wait_by_latency|按照文件分组、IO等待时间排序的全局I/O等待时间统计信息，数据来源：file_summary_by_event_name|
+|latest_file_io,<br/>x\$latest_file_io|按照文件和线程分组、文件IO操作开始时间排序的最新的已经执行完成的I/O等待时间信息，数据来源：events_waits_history_long、threads、information_schema.processlist|
+|memory_by_host_by_current_bytes,<br/>x\$memory_by_host_by_current_bytes|按照客户端主机分组的内存使用统计信息，数据来源：memory_summary_by_host_by_event_name|
+|memory_by_thread_by_current_bytes,<br/>x\$memory_by_thread_by_current_bytes|按照线程ID分组的内存使用统计信息，数据来源：memory_summary_by_thread_by_event_name、threads|
+|memory_by_user_by_current_bytes,<br/>x\$memory_by_user_by_current_bytes|按照用户分组的内存使用统计信息，数据来源：memory_summary_by_user_by_event_name|
+|memory_global_by_current_bytes,<br/>x\$memory_global_by_current_bytes|按照内存分配类型（事件类型）分组的内存使用统计信息，数据来源：memory_summary_global_by_event_name|
+|memory_global_total,<br/>x\$memory_global_total|总内存使用量统计，数据来源：memory_summary_global_by_event_name|
 |metrics|server的计数指标，包含innodb内部的一些度量和全局状态变量，数据来源：performance_schema的global_status、memory_summary_global_by_event_name，information_schema.innodb_metrics、NOW()和UNIX_TIMESTAMP()函数|
-|processlist,x\$processlist|包含所有前台和后台线程的进程列表信息，数据来源：performance_schema的threads、events_waits_current、events_statements_current|
+|processlist,<br/>x\$processlist|包含所有前台和后台线程的进程列表信息，数据来源：performance_schema的threads、events_waits_current、events_statements_current|
 |ps_check_lost_instrumentation|查询发生监控丢失的instruments对应的状态变量值，数据来源：global_status|
 |schema_auto_increment_columns|查询排序系统字典库之外所有库中基表具有自增属性的自增列相关属性及其表相关的信息，数据来源：INFORMATION_SCHEMA的COLUMNS、TABLESS| 
-|schema_index_statistics,x\$schema_index_statistics|查看索引统计信息，数据来源：table_io_waits_summary_by_index_usage|
+|schema_index_statistics,<br/>x\$schema_index_statistics|查看索引统计信息，数据来源：table_io_waits_summary_by_index_usage|
 |schema_object_overview|查看每个schema中所有对象的类型列表及其数量信息，数据来源：information_schema的routines、tables、statistics、triggers、events|
 |schema_redundant_indexes|查找重复或冗余索引，数据来源：x\$schema_flattened_keys|
-|schema_table_lock_waits,x\$schema_table_lock_waits|查看当前链接线程的MDL锁等待信息，数据来源：threads、metadata_locks、events_statements_current|
-|schema_table_statistics,x\$schema_table_statistics|查看表统计信息，数据来源：table_io_waits_summary_by_table、x\$ps_schema_table_statistics_io|
-|schema_table_statistics_with_buffer,x\$schema_table_statistics_with_buffer|查询表统计信息，包括InnoDB缓冲池统计信息，数据来源：table_io_waits_summary_by_table、x\$ps_schema_table_statistics_io、sys.x\$innodb_buffer_stats_by_table|
-|schema_tables_with_full_table_scans,x\$schema_tables_with_full_table_scans|查询正在执行全扫描访问的表，数据来源：table_io_waits_summary_by_index_usage|
+|schema_table_lock_waits,<br/>x\$schema_table_lock_waits|查看当前链接线程的MDL锁等待信息，数据来源：threads、metadata_locks、events_statements_current|
+|schema_table_statistics,<br/>x\$schema_table_statistics|查看表统计信息，数据来源：table_io_waits_summary_by_table、x\$ps_schema_table_statistics_io|
+|schema_table_statistics_with_buffer,<br/>x\$schema_table_statistics_with_buffer|查询表统计信息，包括InnoDB缓冲池统计信息，数据来源：table_io_waits_summary_by_table、x\$ps_schema_table_statistics_io、sys.x\$innodb_buffer_stats_by_table|
+|schema_tables_with_full_table_scans,<br/>x\$schema_tables_with_full_table_scans|查询正在执行全扫描访问的表，数据来源：table_io_waits_summary_by_index_usage|
 |schema_unused_indexes|查看不活跃的索引（未使用），数据来源：table_io_waits_summary_by_index_usage|
-|session,x\$session|查看当前用户会话的进程列表信息，数据来源：sys.processlist|
+|session,<br/>x\$session|查看当前用户会话的进程列表信息，数据来源：sys.processlist|
 |session_ssl_status|查看SSL链接状态信息，数据来源：status_by_thread|
-|statement_analysis,x\$statement_analysis|查看语句汇总统计信息，数据来源：events_statements_summary_by_digest|
-|statements_with_errors_or_warnings,x\$statements_with_errors_or_warnings|查看产生错误或警告的语句，数据来源：events_statements_summary_by_digest|
-|statements_with_full_table_scans,x\$statements_with_full_table_scans|查看全表扫描或者没有使用到最优索引的语句，数据来源：events_statements_summary_by_digest|
-|statements_with_runtimes_in_95th_percentile,x\$statements_with_runtimes_in_95th_percentile|查看平均执行时间值大于95%平均执行时间分布值的语句（可近视地认为是平均执行时间超长的语句），数据来源：events_statements_summary_by_digest、sys.x\$ps_digest_95th_percentile_by_avg_us|
-|statements_with_sorting,x\$statements_with_sorting|查看执行了文件排序的语句，数据来源：events_statements_summary_by_digest|
-|statements_with_temp_tables,x\$statements_with_temp_tables|查看使用了临时表的语句，数据来源：events_statements_summary_by_digest|
-|user_summary,x\$user_summary|查看活跃连接中按用户分组的总执行时间、平均执行时间、总的IOPS、总的内存使用量、表扫描数量等信息，数据来源：accounts、sys.x\$user_summary_by_statement_latency、sys.x\$user_summary_by_file_io、sys.x\$memory_by_user_by_current_bytes|
-|user_summary_by_file_io,x\$user_summary_by_file_io|按照用户分组的文件I/O等待、IOPS摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
-|user_summary_by_file_io_type,x\$user_summary_by_file_io_type|按照用户和事件类型分组的文件I/O等待和IOPS摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
-|user_summary_by_stages,x\$user_summary_by_stages|按用户分组的阶段事件摘要信息，数据来源：events_stages_summary_by_user_by_event_name|
-|user_summary_by_statement_latency,x\$user_summary_by_statement_latency|按照用户分组的语句摘要信息，数据来源：events_statements_summary_by_user_by_event_name|
-|user_summary_by_statement_type,x\$user_summary_by_statement_type|按用户和语句事件类型分组的语句摘要信息，数据来源：events_statements_summary_by_user_by_event_name|
+|statement_analysis,<br/>x\$statement_analysis|查看语句汇总统计信息，数据来源：events_statements_summary_by_digest|
+|statements_with_errors_or_warnings,<br/>x\$statements_with_errors_or_warnings|查看产生错误或警告的语句，数据来源：events_statements_summary_by_digest|
+|statements_with_full_table_scans,<br/>x\$statements_with_full_table_scans|查看全表扫描或者没有使用到最优索引的语句，数据来源：events_statements_summary_by_digest|
+|statements_with_runtimes_in_95th_percentile,<br/>x\$statements_with_runtimes_in_95th_percentile|查看平均执行时间值大于95%平均执行时间分布值的语句（可近视地认为是平均执行时间超长的语句），数据来源：events_statements_summary_by_digest、sys.x\$ps_digest_95th_percentile_by_avg_us|
+|statements_with_sorting,<br/>x\$statements_with_sorting|查看执行了文件排序的语句，数据来源：events_statements_summary_by_digest|
+|statements_with_temp_tables,<br/>x\$statements_with_temp_tables|查看使用了临时表的语句，数据来源：events_statements_summary_by_digest|
+|user_summary,<br/>x\$user_summary|查看活跃连接中按用户分组的总执行时间、平均执行时间、总的IOPS、总的内存使用量、表扫描数量等信息，数据来源：accounts、sys.x\$user_summary_by_statement_latency、sys.x\$user_summary_by_file_io、sys.x\$memory_by_user_by_current_bytes|
+|user_summary_by_file_io,<br/>x\$user_summary_by_file_io|按照用户分组的文件I/O等待、IOPS摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
+|user_summary_by_file_io_type,<br/>x\$user_summary_by_file_io_type|按照用户和事件类型分组的文件I/O等待和IOPS摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
+|user_summary_by_stages,<br/>x\$user_summary_by_stages|按用户分组的阶段事件摘要信息，数据来源：events_stages_summary_by_user_by_event_name|
+|user_summary_by_statement_latency,<br/>x\$user_summary_by_statement_latency|按照用户分组的语句摘要信息，数据来源：events_statements_summary_by_user_by_event_name|
+|user_summary_by_statement_type,<br/>x\$user_summary_by_statement_type|按用户和语句事件类型分组的语句摘要信息，数据来源：events_statements_summary_by_user_by_event_name|
 |version|查看当前的sys schema和MySQL server版本，数据来源：select '1.5.1'常数查询和version()函数输出|
-|wait_classes_global_by_avg_latency,x\$wait_classes_global_by_avg_latency|按照数据库事件大类(等待事件名称前三级前缀)分组（如：wait/io/table、wait/io/file、wait/lock/table）的等待事件平均延迟时间（总等待时间/总IOPS）等摘要信息，数据来源：events_waits_summary_global_by_event_name|
-|wait_classes_global_by_latency,x\$wait_classes_global_by_latency|按照数据库事件大类(等待事件名称前三级前缀)分组（如：wait/io/table、wait/io/file、wait/lock/table）的等待事件等摘要信息，数据来源：events_waits_summary_global_by_event_name|
-|waits_by_host_by_latency,x\$waits_by_host_by_latency|按照主机和事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
-|waits_by_user_by_latency,x\$waits_by_user_by_latency|按照用户和事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
-|waits_global_by_latency,x\$waits_global_by_latency|按照事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_global_by_event_name|
+|wait_classes_global_by_avg_latency,<br/>x\$wait_classes_global_by_avg_latency|按照数据库事件大类(等待事件名称前三级前缀)分组（如：wait/io/table、wait/io/file、wait/lock/table）的等待事件平均延迟时间（总等待时间/总IOPS）等摘要信息，数据来源：events_waits_summary_global_by_event_name|
+|wait_classes_global_by_latency,<br/>x\$wait_classes_global_by_latency|按照数据库事件大类(等待事件名称前三级前缀)分组（如：wait/io/table、wait/io/file、wait/lock/table）的等待事件等摘要信息，数据来源：events_waits_summary_global_by_event_name|
+|waits_by_host_by_latency,<br/>x\$waits_by_host_by_latency|按照主机和事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_by_host_by_event_name|
+|waits_by_user_by_latency,<br/>x\$waits_by_user_by_latency|按照用户和事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_by_user_by_event_name|
+|waits_global_by_latency,<br/>x\$waits_global_by_latency|按照事件名称分组的等待事件摘要信息，数据来源：events_waits_summary_global_by_event_name|
 |x\$ps_digest_95th_percentile_by_avg_us|帮助视图，计算语句百分之九十五的平均执行时间分布值，帮助statements_with_runtimes_in_95th_percentile视图输出语句平均执行时间大于95%平均分布值的语句统计信息，数据来源：events_statements_summary_by_digest、sys.x\$ps_digest_avg_latency_distribution|
 |x\$ps_digest_avg_latency_distribution|帮助视图，用于帮助x\$ps_digest_95th_percentile_by_avg_us视图生成语句百分之九十五的平均执行时间分布值，数据来源：events_statements_summary_by_digest|
 |x\$ps_schema_table_statistics_io|帮助视图，用于帮助schema_table_statistics,x\$schema_table_statistics、schema_table_statistics_with_buffer,x\$schema_table_statistics_with_buffer表统计视图生成表统计信息，数据来源：file_summary_by_instance|
 |x\$schema_flattened_keys|帮助视图，用于帮助schema_redundant_indexes视图输出冗余索引信息，数据来源：INFORMATION_SCHEMA.STATISTICS|
-
 
 * sys Schema存储过程
 
