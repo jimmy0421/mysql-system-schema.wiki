@@ -82,4 +82,6 @@ admin@localhost : sys 10:04:58> select * from x$memory_by_thread_by_current_byte
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [memory_by_host_by_current_bytes,x$memory_by_host_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_by_host_by_current_bytes,x$memory_by_host_by_current_bytes) | 
+
+下一篇： [memory_by_user_by_current_bytes,x$memory_by_user_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_by_user_by_current_bytes,x%24memory_by_user_by_current_bytes)
