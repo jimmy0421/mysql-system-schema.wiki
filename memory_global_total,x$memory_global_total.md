@@ -50,4 +50,6 @@ admin@localhost : sys 10:08:24> select * from x$memory_global_total limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [memory_global_by_current_bytes,x$memory_global_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_global_by_current_bytes,x$memory_global_by_current_bytes) | 
+
+下一篇： [metrics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metrics)
