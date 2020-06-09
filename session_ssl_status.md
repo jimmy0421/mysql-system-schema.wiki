@@ -46,4 +46,6 @@ admin@localhost : sys 12:45:27> select * from session_ssl_status;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [session,x$session视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session,x$session) | 
+
+下一篇： [statement_analysis,x$statement_analysis视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement_analysis,x%24statement_analysis)
