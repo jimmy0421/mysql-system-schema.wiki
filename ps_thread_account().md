@@ -68,4 +68,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [ps_is_thread_instrumented()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_is_thread_instrumented()) | 下一篇： [ps_thread_id()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_id())
