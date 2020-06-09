@@ -76,4 +76,6 @@ admin@localhost : sys 12:59:04> select * from x$waits_by_host_by_latency limit 3
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [wait_classes_global_by_latency,x$wait_classes_global_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/wait_classes_global_by_latency,x$wait_classes_global_by_latency) | 
+
+下一篇： [waits_by_user_by_latency,x$waits_by_user_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/waits_by_user_by_latency,x%24waits_by_user_by_latency)
