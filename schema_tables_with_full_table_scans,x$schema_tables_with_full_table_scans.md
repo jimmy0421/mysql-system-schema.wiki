@@ -65,4 +65,6 @@ admin@localhost : sys 12:39:52> select * from x$schema_tables_with_full_table_sc
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [schema_table_statistics_with_buffer,x$schema_table_statistics_with_buffer视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_statistics_with_buffer,x$schema_table_statistics_with_buffer) | 
+
+下一篇： [schema_unused_indexes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_unused_indexes)
