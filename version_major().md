@@ -46,4 +46,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [sys_get_config()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_get_config()) | 下一篇： [version_minor()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_minor())
