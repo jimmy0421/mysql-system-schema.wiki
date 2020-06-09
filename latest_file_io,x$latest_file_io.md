@@ -85,4 +85,6 @@ admin@localhost : sys 09:50:36> select * from x$latest_file_io limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [io_global_by_wait_by_latency,x$io_global_by_wait_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_wait_by_latency,x$io_global_by_wait_by_latency) | 
+
+下一篇： [memory_by_host_by_current_bytes,x$memory_by_host_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_by_host_by_current_bytes,x%24memory_by_host_by_current_bytes)
