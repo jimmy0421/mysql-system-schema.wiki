@@ -82,4 +82,6 @@ root@localhost : sys 12:40:36> select * from x$host_summary_by_statement_latency
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [host_summary_by_stages,x$host_summary_by_stages视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_stages,x$host_summary_by_stages) | 
+
+下一篇： [host_summary_by_statement_type,x$host_summary_by_statement_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_statement_type,x%24host_summary_by_statement_type)
