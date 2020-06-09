@@ -166,4 +166,6 @@ innodb_buffer_rows_cached: 1162
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [schema_table_statistics,x$schema_table_statistics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_statistics,x$schema_table_statistics) | 
+
+下一篇： [schema_tables_with_full_table_scans,x$schema_tables_with_full_table_scans视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_tables_with_full_table_scans,x%24schema_tables_with_full_table_scans)
