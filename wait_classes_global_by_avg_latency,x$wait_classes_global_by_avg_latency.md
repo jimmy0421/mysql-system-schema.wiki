@@ -78,4 +78,6 @@ admin@localhost : sys 12:58:22> select * from x$wait_classes_global_by_avg_laten
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [version视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version) | 
+
+下一篇： [wait_classes_global_by_latency,x$wait_classes_global_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/wait_classes_global_by_latency,x%24wait_classes_global_by_latency)
