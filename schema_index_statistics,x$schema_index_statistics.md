@@ -92,4 +92,4 @@ admin@localhost : sys 11:20:21> select * from x$schema_index_statistics limit 5;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [schema_auto_increment_columns视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_auto_increment_columns) | 下一篇： [schema_object_overview视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_object_overview)
