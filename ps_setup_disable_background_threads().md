@@ -61,4 +61,4 @@ Query OK, 0 rows affected (0.00 sec)
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [execute_prepared_stmt()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/execute_prepared_stmt()) | 下一篇： [ps_setup_disable_consumer()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_consumer())
