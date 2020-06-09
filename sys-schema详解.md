@@ -128,3 +128,7 @@
 
 ### 3、总结
 * 关于sys schema，在数据库中通过show create 语句查看到的是经过格转换的文本，要查看sql语句原始文本，可以通过mysqldump或mysqlpump导出sys 库并查看语句文本，或者到github上下载：https://github.com/mysql/mysql-sys
+
+------
+
+开始 | 下一篇： [sys schema使用基础环境](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E4%BD%BF%E7%94%A8%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83)
