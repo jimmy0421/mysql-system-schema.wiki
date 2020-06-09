@@ -88,4 +88,6 @@ dominant_index_non_unique: 1
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [schema_object_overview视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_object_overview) | 
+
+下一篇： [schema_table_lock_waits,x$schema_table_lock_waits视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_lock_waits,x%24schema_table_lock_waits)
