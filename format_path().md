@@ -103,4 +103,4 @@ mysql> SELECT format_path('/usr/local/mysql/data/world/City.ibd');
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [format_bytes()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_bytes()) | 下一篇： [format_statement()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_statement())
