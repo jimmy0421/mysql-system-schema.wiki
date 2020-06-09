@@ -40,4 +40,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [ps_setup_show_disabled_consumers()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_disabled_consumers()) | 下一篇： [ps_setup_show_enabled()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_enabled())
