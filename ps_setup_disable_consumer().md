@@ -68,4 +68,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [ps_setup_disable_background_threads()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_background_threads()) | 下一篇： [ps_setup_disable_instrument()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_instrument())
