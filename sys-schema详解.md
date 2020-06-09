@@ -131,4 +131,4 @@
 
 ------
 
-开始 | 下一篇： [sys schema使用基础环境](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E4%BD%BF%E7%94%A8%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83)
+上一篇： [快速入门](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8) | 下一篇： [sys schema使用基础环境](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E4%BD%BF%E7%94%A8%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83)
