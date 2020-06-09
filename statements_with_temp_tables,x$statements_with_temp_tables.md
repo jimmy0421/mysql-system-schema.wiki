@@ -106,4 +106,6 @@ avg_tmp_tables_per_query: 229
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [statements_with_sorting,x$statements_with_sorting视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_sorting,x$statements_with_sorting) | 
+
+下一篇： [user_summary,x$user_summary视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary,x%24user_summary)
