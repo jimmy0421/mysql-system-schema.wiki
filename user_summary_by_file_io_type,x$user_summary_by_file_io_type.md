@@ -72,4 +72,6 @@ admin@localhost : sys 12:56:48> select * from x$user_summary_by_file_io_type lim
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [user_summary_by_file_io,x$user_summary_by_file_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_file_io,x$user_summary_by_file_io) | 
+
+下一篇： [user_summary_by_stages,x$user_summary_by_stages视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_stages,x%24user_summary_by_stages)
