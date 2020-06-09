@@ -76,4 +76,6 @@ root@localhost : sys 12:41:41> select * from x$innodb_buffer_stats_by_table limi
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [innodb_buffer_stats_by_schema,x$innodb_buffer_stats_by_schema视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_buffer_stats_by_schema,x$innodb_buffer_stats_by_schema) | 
+
+下一篇： [innodb_lock_waits,x$innodb_lock_waits视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_lock_waits,x%24innodb_lock_waits)
