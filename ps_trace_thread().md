@@ -430,7 +430,7 @@ Query OK, 0 rows affected (1 min 0.38 sec)
 ```
 
 * 打开这两个文件瞧瞧（还挺漂亮的说）
-
+![ps_trace_thread](https://github.com/xiaoboluo768/mysql-system-schema/blob/master/image/ps_trace_thread.jpeg)
  
 * PS：注意：
  * 语句时间超过10秒的生成PDF和PNG的时间可能会超级长（根据服务器硬件配置而定，dot命令可能效率也不是很高，特别是PNG格式可能会无法处理）
