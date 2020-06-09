@@ -135,4 +135,4 @@
 
 ------
 
-上一篇： []() | 下一篇： []()
+上一篇： [sys schema 进度报告](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema-%E8%BF%9B%E5%BA%A6%E6%8A%A5%E5%91%8A) | 下一篇： [sys_config表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config%E8%A1%A8)
