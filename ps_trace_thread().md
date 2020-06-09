@@ -440,4 +440,4 @@ Query OK, 0 rows affected (1 min 0.38 sec)
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [ps_trace_statement_digest()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_trace_statement_digest()) | 下一篇： [ps_truncate_all_tables()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_truncate_all_tables())
