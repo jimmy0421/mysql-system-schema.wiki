@@ -1,15 +1,20 @@
 ## sys schema详解
 ### 1、初识sys schema
-#### 1.1. sys schema使用基础环境
-#### 1.2. sys schema 初体验
-#### 1.3. sys schema 进度报告
+#### [1.1. sys schema使用基础环境](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E4%BD%BF%E7%94%A8%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83)
+#### [1.2. sys schema 初体验](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema-%E5%88%9D%E4%BD%93%E9%AA%8C)
+#### [1.3. sys schema 进度报告](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema-%E8%BF%9B%E5%BA%A6%E6%8A%A5%E5%91%8A)
 ### 2、 sys schema 对象使用详解
-#### 2.1. sys schema目录
+* sys schema包括表、触发器、视图、存储过程和函数等对象，下文将对这些对象进行详细讲解
+* 参考链接：https://dev.mysql.com/doc/refman/5.7/en/sys-schema-views.html
+
+#### [2.1. sys schema目录](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E7%9B%AE%E5%BD%95)
 #### 2.2. sys schema配置
-##### 2.2.1. sys_config表
-##### 2.2.2. sys_config_insert_set_user触发器
-##### 2.2.3. sys_config_update_set_user触发器
-#### 2.3. sys schema 视图
+* 参考链接：https://dev.mysql.com/doc/refman/5.7/en/sys-schema-tables.html
+
+##### [2.2.1. sys_config表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config%E8%A1%A8)
+##### [2.2.2. sys_config_insert_set_user触发器](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config_insert_set_user%E8%A7%A6%E5%8F%91%E5%99%A8)
+##### [2.2.3. sys_config_update_set_user触发器](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config_update_set_user%E8%A7%A6%E5%8F%91%E5%99%A8)
+#### [2.3. sys schema 视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema-%E8%A7%86%E5%9B%BE)
 ##### 2.3.1. host_summary,x$ host_summary
 ##### 2.3.2. host_summary_by_file_io,x$host_summary_by_file_io
 ##### 2.3.3. host_summary_by_file_io_type,x$host_summary_by_file_io_type
