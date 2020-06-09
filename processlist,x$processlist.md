@@ -281,4 +281,4 @@ last_statement_latency: 2055762000
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [metrics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metrics) | 下一篇： [ps_check_lost_instrumentatio视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_check_lost_instrumentation)
