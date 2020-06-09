@@ -113,4 +113,6 @@ total_requested: 27803648
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [io_global_by_file_by_latency,x$io_global_by_file_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_file_by_latency,x$io_global_by_file_by_latency) | 
+
+下一篇： [io_global_by_wait_by_latency,x$io_global_by_wait_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_wait_by_latency,x%24io_global_by_wait_by_latency)
