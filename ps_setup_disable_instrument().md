@@ -77,4 +77,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [ps_setup_disable_consumer()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_consumer()) | 下一篇： [ps_setup_disable_thread()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_thread())
