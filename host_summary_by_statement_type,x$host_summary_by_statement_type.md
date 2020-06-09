@@ -78,4 +78,6 @@ root@localhost : sys 12:41:00> select * from x$host_summary_by_statement_type li
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [host_summary_by_statement_latency,x$host_summary_by_statement_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_statement_latency,x$host_summary_by_statement_latency) | 
+
+下一篇： [innodb_buffer_stats_by_schema,x$innodb_buffer_stats_by_schema视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_buffer_stats_by_schema,x%24innodb_buffer_stats_by_schema)
