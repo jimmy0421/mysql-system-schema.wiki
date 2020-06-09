@@ -128,4 +128,4 @@ grant select,insert,update on sys.sys_config to 'mysql.sys'@'localhost' identifi
 
 ------
 
-上一篇： []() | 下一篇： []()
+上一篇： [sys schema 目录列表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E7%9B%AE%E5%BD%95) | 下一篇： [sys_config_insert_set_user触发器](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config_insert_set_user%E8%A7%A6%E5%8F%91%E5%99%A8)
