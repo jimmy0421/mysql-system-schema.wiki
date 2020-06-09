@@ -252,4 +252,4 @@ bytes\\nObject: luoxiaobo.t_luoxiaobo\\n", "wait_info": "handler.cc:2947", "sour
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [ps_thread_id()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_id()) | 下一篇： [ps_thread_trx_info()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_trx_info())
