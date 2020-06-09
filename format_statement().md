@@ -80,4 +80,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [format_path()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_path()) | 下一篇： [format_time()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_time())
