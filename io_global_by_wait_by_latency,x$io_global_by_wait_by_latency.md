@@ -118,4 +118,6 @@ total_written: 13500416
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [io_global_by_wait_by_bytes,x$io_global_by_wait_by_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_wait_by_bytes,x$io_global_by_wait_by_bytes) | 
+
+下一篇： [latest_file_io,x$latest_file_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/latest_file_io,x%24latest_file_io)
