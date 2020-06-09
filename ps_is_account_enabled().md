@@ -67,4 +67,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [函数]() | 下一篇： [函数]()
+上一篇： [list_drop()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/list_drop()) | 下一篇： [ps_is_consumer_enabled()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_is_consumer_enabled())
