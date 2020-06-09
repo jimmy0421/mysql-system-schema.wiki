@@ -97,4 +97,4 @@ last_statement_latency: NULL
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [schema_unused_indexes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_unused_indexes) | 下一篇： [session_ssl_status视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_ssl_status)
