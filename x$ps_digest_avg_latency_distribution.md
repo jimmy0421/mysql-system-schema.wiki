@@ -35,4 +35,6 @@ admin@localhost : sys 01:00:38> select * from x$ps_digest_avg_latency_distributi
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [x$ps_digest_95th_percentile_by_avg_us视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x$ps_digest_95th_percentile_by_avg_us) | 
+
+下一篇： [x$ps_schema_table_statistics_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x%24ps_schema_table_statistics_io)
