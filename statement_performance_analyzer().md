@@ -939,4 +939,4 @@ Query OK, 0 rows affected (0.05 sec)
 
 ------
 
-上一篇： [存储过程]() | 下一篇： [存储过程]()
+上一篇： [ps_truncate_all_tables()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_truncate_all_tables()) | 下一篇： [table_exists()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_exists())
