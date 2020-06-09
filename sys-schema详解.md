@@ -125,11 +125,6 @@
 ##### [2.5.20. version_major()](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_major())
 ##### [2.5.21. version_minor()](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_minor())
 ##### [2.5.22. version_patch()](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_patch())
-### 3、性能损耗测试
-#### 3.1. oltp
-#### 3.2. select
-#### 3.3. insert
-#### 3.4. update
-#### 3.5. delete
-### 4、总结
+
+### 3、总结
 * 关于sys schema，在数据库中通过show create 语句查看到的是经过格转换的文本，要查看sql语句原始文本，可以通过mysqldump或mysqlpump导出sys 库并查看语句文本，或者到github上下载：https://github.com/mysql/mysql-sys
