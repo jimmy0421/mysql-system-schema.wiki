@@ -70,4 +70,6 @@ admin@localhost : sys 12:59:40> select * from x$waits_global_by_latency limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [waits_by_user_by_latency,x$waits_by_user_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/waits_by_user_by_latency,x$waits_by_user_by_latency) | 
+
+下一篇： [x$ps_digest_95th_percentile_by_avg_us视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x%24ps_digest_95th_percentile_by_avg_us)
