@@ -66,4 +66,6 @@ admin@localhost : sys 12:56:21> select * from x$user_summary_by_file_io limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [user_summary,x$user_summary视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary,x$user_summary) | 
+
+下一篇： [user_summary_by_file_io_type,x$user_summary_by_file_io_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_file_io_type,x%24user_summary_by_file_io_type)
