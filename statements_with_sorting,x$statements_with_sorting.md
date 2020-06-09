@@ -115,4 +115,6 @@ sort_using_range: 0
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [statements_with_runtimes_in_95th_percentile,x$statements_with_runtimes_in_95th_percentile视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_runtimes_in_95th_percentile,x$statements_with_runtimes_in_95th_percentile) | 
+
+下一篇： [statements_with_temp_tables,x$statements_with_temp_tables视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_temp_tables,x%24statements_with_temp_tables)
