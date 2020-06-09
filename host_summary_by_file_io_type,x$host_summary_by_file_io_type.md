@@ -72,4 +72,6 @@ root@localhost : sys 12:39:54> select * from x$host_summary_by_file_io_type limi
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [host_summary_by_file_io,x$host_summary_by_file_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_file_io,x$host_summary_by_file_io) | 
+
+下一篇： [host_summary_by_stages,x$host_summary_by_stages视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_stages,x%24host_summary_by_stages)
