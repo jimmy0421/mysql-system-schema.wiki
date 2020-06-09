@@ -76,4 +76,6 @@ admin@localhost : sys 10:07:19> select * from x$memory_global_by_current_bytes l
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [memory_by_user_by_current_bytes,x$memory_by_user_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_by_user_by_current_bytes,x$memory_by_user_by_current_bytes) | 
+
+下一篇： [memory_global_total,x$memory_global_total视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_global_total,x%24memory_global_total)
