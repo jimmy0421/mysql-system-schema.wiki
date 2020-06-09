@@ -51,4 +51,6 @@ admin@localhost : sys 01:00:42> select * from x$ps_schema_table_statistics_io li
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [x$ps_digest_avg_latency_distribution视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x$ps_digest_avg_latency_distribution/_history) | 
+
+下一篇： [x$schema_flattened_keys视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x%24schema_flattened_keys)
