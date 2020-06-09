@@ -67,4 +67,5 @@ root@localhost : sys 12:39:25> select * from x$host_summary_by_file_io limit 3;
 ------
 
 上一篇： [host_summary,x$ host_summary视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary,x$-host_summary) | 
+
 下一篇： [host_summary_by_file_io_type,x$host_summary_by_file_io_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_file_io_type,x%24host_summary_by_file_io_type)
