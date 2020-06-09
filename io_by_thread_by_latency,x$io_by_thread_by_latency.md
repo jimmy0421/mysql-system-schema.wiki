@@ -93,4 +93,6 @@ root@localhost : sys 12:43:24> select * from x$io_by_thread_by_latency limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [innodb_lock_waits,x$innodb_lock_waits视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_lock_waits,x$innodb_lock_waits) | 
+
+下一篇： [io_global_by_file_by_bytes,x$io_global_by_file_by_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_file_by_bytes,x%24io_global_by_file_by_bytes)
