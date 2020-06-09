@@ -105,4 +105,4 @@ total_memory_allocated: 0
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [sys schema 视图](https://github.com/xiaoboluo768/mysql-system-sche) | 下一篇： [host_summary_by_file_io,x$host_summary_by_file_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_file_io,x%24host_summary_by_file_io)
