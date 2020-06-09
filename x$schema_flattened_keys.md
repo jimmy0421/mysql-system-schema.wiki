@@ -48,4 +48,6 @@ admin@localhost : sys 01:01:20> select * from x$schema_flattened_keys limit 3;
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [x$ps_schema_table_statistics_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x$ps_schema_table_statistics_io) | 
+
+下一篇： [create_synonym_db()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/create_synonym_db())
