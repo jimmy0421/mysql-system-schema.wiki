@@ -80,4 +80,6 @@ root@localhost : sys 12:43:44> select * from x$io_global_by_file_by_bytes limit 
 
 ------
 
-上一篇： [视图]() | 下一篇： [视图]()
+上一篇： [io_by_thread_by_latency,x$io_by_thread_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_by_thread_by_latency,x$io_by_thread_by_latency) | 
+
+下一篇： [io_global_by_file_by_latency,x$io_global_by_file_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_file_by_latency,x%24io_global_by_file_by_latency)
