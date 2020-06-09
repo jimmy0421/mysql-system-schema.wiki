@@ -198,4 +198,4 @@ Query OK, 0 rows affected (0.02 sec)
 
 ------
 
-开始 | 下一篇： [简介](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AE%80%E4%BB%8B)
+上一篇： [firewall_whitelist表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_whitelist%E8%A1%A8) | 下一篇： [简介](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AE%80%E4%BB%8B)
