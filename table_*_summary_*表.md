@@ -12,9 +12,9 @@ admin@localhost : performance_schema 06:50:03> show tables like '%table%summary%
 ```
 
 * 表I/O等待和锁等待事件摘要表：
-  * table_io_waits_summary_by_index_usage：按照每个索引统计表I/O等待事件信息
-  * table_io_waits_summary_by_table：按照每个表统计表I/O等待事件信息
-  * table_lock_waits_summary_by_table：按照每个表统计锁等待事件信息
+  * table_io_waits_summary_by_index_usage：按照每个索引分组统计的表I/O等待事件信息
+  * table_io_waits_summary_by_table：按照每个表分组统计的表I/O等待事件信息
+  * table_lock_waits_summary_by_table：按照每个表分组统计的锁等待事件信息
 
 * 其中，都有table_io_waits_summary_by_table 表的字段，除持之外，table_io_waits_summary_by_index_usage表多了INDEX_NAME字段，table_lock_waits_summary_by_table表的字段详见后续部分
 ```
