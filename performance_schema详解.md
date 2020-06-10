@@ -169,14 +169,146 @@ Query OK, 0 rows affected (0.02 sec)
 ##### [3.13.1. global_status与session_status](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status)
 #### [3.14. summary tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/summary-tables)
 ##### [3.14.1. events_waits_summary_*表与objects_summary_global_by_type](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合等待事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意：等待事件的采集功能有一部分默认是禁用的，需要的时候可以通过setup_instruments和setup_objects表动态开启（但对于锁、互斥、condition相关的等待事件，需要在server启动之前配置才会生效）
+```
+admin@localhost : performance_schema 06:17:11> show tables like '%events_waits_summary%';
++-------------------------------------------------------+
+| Tables_in_performance_schema (%events_waits_summary%) |
++-------------------------------------------------------+
+| events_waits_summary_by_account_by_event_name        |
+| events_waits_summary_by_host_by_event_name            |
+| events_waits_summary_by_instance                      |
+| events_waits_summary_by_thread_by_event_name          |
+| events_waits_summary_by_user_by_event_name            |
+| events_waits_summary_global_by_event_name            |
++-------------------------------------------------------+
+6 rows in set (0.00 sec)
+
+admin@localhost : performance_schema 06:47:55> show tables like '%objects_%';
++-------------------------------------------+
+| Tables_in_performance_schema (%objects_%) |
++-------------------------------------------+
+| objects_summary_global_by_type            |
++-------------------------------------------+
+1 row in set (0.00 sec)
+```
+
 ##### [3.14.2. events_stages_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_summary_*%E8%A1%A8)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合阶段事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，阶段事件有一部分是默认禁用的，阶段事件的instruments也有一部分是开启的，所以events_stages_xxx consumers在未开启的情况下，stage的摘要表中也会有一些stage事件信息
+```
+admin@localhost : performance_schema 06:23:02> show tables like '%events_stages_summary%';
++--------------------------------------------------------+
+| Tables_in_performance_schema (%events_stages_summary%) |
++--------------------------------------------------------+
+| events_stages_summary_by_account_by_event_name        |
+| events_stages_summary_by_host_by_event_name            |
+| events_stages_summary_by_thread_by_event_name          |
+| events_stages_summary_by_user_by_event_name            |
+| events_stages_summary_global_by_event_name            |
++--------------------------------------------------------+
+5 rows in set (0.00 sec)
+```
+
 ##### [3.14.3. events_statements_summary_*表与prepared_statements_instances](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合语句事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，语句事件instruments默认全部开启，但是consumers配置中events_statements_history_long默认关闭，所以，语句事件摘要表中默认会记录所有的语句事件聚合信息
+```
+admin@localhost : performance_schema 06:27:58> show tables like '%events_statements_summary%';
++------------------------------------------------------------+
+| Tables_in_performance_schema (%events_statements_summary%) |
++------------------------------------------------------------+
+| events_statements_summary_by_account_by_event_name        |
+| events_statements_summary_by_digest                        |
+| events_statements_summary_by_host_by_event_name            |
+| events_statements_summary_by_program                      |
+| events_statements_summary_by_thread_by_event_name          |
+| events_statements_summary_by_user_by_event_name            |
+| events_statements_summary_global_by_event_name            |
++------------------------------------------------------------+
+7 rows in set (0.00 sec)
+
+admin@localhost : performance_schema 06:28:48> show tables like '%prepare%';
++------------------------------------------+
+| Tables_in_performance_schema (%prepare%) |
++------------------------------------------+
+| prepared_statements_instances            |
++------------------------------------------+
+1 row in set (0.00 sec)
+```
+
 ##### [3.14.4. events_transactions_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合事务事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，事务事件instruments只有一个transaction，默认禁用，对应的consumers也默认禁用，所以默认情况下事务事件摘要表中只有对应连接的一个统计行，但是相关聚合字段值都为0，需要启用之后才会进行收集并在摘要表中进行聚合
+```
+admin@localhost : performance_schema 06:37:45> show tables like '%events_transactions_summary%';
++--------------------------------------------------------------+
+| Tables_in_performance_schema (%events_transactions_summary%) |
++--------------------------------------------------------------+
+| events_transactions_summary_by_account_by_event_name        |
+| events_transactions_summary_by_host_by_event_name            |
+| events_transactions_summary_by_thread_by_event_name          |
+| events_transactions_summary_by_user_by_event_name            |
+| events_transactions_summary_global_by_event_name            |
++--------------------------------------------------------------+
+5 rows in set (0.00 sec)
+```
+
 ##### [3.14.5. objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8)
 ##### [3.14.6.file_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_summary_*%E8%A1%A8)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合文件I/O事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，文件I/O事件instruments默认开启，在consumers表中无具体的对应配置，默认文件I/O事件摘要表中就会聚合相关事件信息
+```
+admin@localhost : performance_schema 06:48:12> show tables like '%file_summary%';
++-----------------------------------------------+
+| Tables_in_performance_schema (%file_summary%) |
++-----------------------------------------------+
+| file_summary_by_event_name                    |
+| file_summary_by_instance                      |
++-----------------------------------------------+
+2 rows in set (0.00 sec)
+```
+
 ##### [3.14.7. table_*_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合表IO等待和锁等待事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，表IO等待和锁等待事件instruments（wait/io/table/sql/handler）默认开启，在consumers表中无具体的对应配置，默认表IO等待和锁等待事件摘要表中就会聚合相关事件信息
+```
+admin@localhost : performance_schema 06:50:03> show tables like '%table%summary%';
++------------------------------------------------+
+| Tables_in_performance_schema (%table%summary%) |
++------------------------------------------------+
+| table_io_waits_summary_by_index_usage          |
+| table_io_waits_summary_by_table                |
+| table_lock_waits_summary_by_table              |
++------------------------------------------------+
+3 rows in set (0.00 sec)
+```
+
 ##### [3.14.8. socket_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_summary_*%E8%A1%A8)
+* 包含如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合socket事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，socket事件instruments默认关闭，在consumers表中无具体的对应配置
+```
+admin@localhost : performance_schema 06:53:42> show tables like '%socket%summary%';
++-------------------------------------------------+
+| Tables_in_performance_schema (%socket%summary%) |
++-------------------------------------------------+
+| socket_summary_by_event_name                    |
+| socket_summary_by_instance                      |
++-------------------------------------------------+
+2 rows in set (0.00 sec)
+```
+
 ##### [3.14.9. memory_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8)
+* 有如下几张表，performance_schema在这些表中按照不同的分组列（不同纬度）进行聚合内存事件相关的数据（例如：执行次数，总等待时间，最小、最大、平均等待时间），注意，内存事件instruments
+除了performance_schema自身内存分配相关的事件采集默认开启之外，其他的内存事件都是默认关闭的，在consumers表中无具体的对应配置
+```
+admin@localhost : performance_schema 06:56:56> show tables like '%memory%summary%';
++-------------------------------------------------+
+| Tables_in_performance_schema (%memory%summary%) |
++-------------------------------------------------+
+| memory_summary_by_account_by_event_name        |
+| memory_summary_by_host_by_event_name            |
+| memory_summary_by_thread_by_event_name          |
+| memory_summary_by_user_by_event_name            |
+| memory_summary_global_by_event_name            |
++-------------------------------------------------+
+5 rows in set (0.00 sec)
+```
+
 ##### [3.14.10. status_by_account、status_by_host、status_by_user](https://github.com/xiaoboluo768/mysql-system-schema/wiki/status_by_account%E3%80%81status_by_host%E3%80%81status_by_user)
 #### 3.15. 其他混杂表
 * 以下这些表不属于前面讨论的任何类别，不便分类，所以单独在这个章节进行描述：
