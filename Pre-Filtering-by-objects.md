@@ -79,4 +79,4 @@ admin@localhost : performance_schema 03:06:01> select * from setup_instruments w
 
 ------
 
-上一篇： [Pre Filtering by instruments](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-instruments) | 下一篇： [Pre Filtering by threads](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-threads)
+上一篇： [Pre Filtering by instruments](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-instruments) | 下一篇： [Pre Filtering by threads](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-threads)

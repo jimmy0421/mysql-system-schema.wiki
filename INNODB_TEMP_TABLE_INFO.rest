@@ -34,4 +34,4 @@ admin@localhost : information_schema 06:37:36> select * from INNODB_TEMP_TABLE_I
 
 ------
 
-上一篇：`INNODB_LOCK_WAITS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCK_WAITS>`_ |下一篇：`INNODB_SYS_INDEXES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_INDEXES>`_ 
+上一篇：`INNODB_LOCK_WAITS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_LOCK_WAITS>`_ |下一篇：`INNODB_SYS_INDEXES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_INDEXES>`_ 

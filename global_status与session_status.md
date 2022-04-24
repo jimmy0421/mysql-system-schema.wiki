@@ -88,4 +88,4 @@ CREATE TABLE `status_by_thread` (
 
 ------
 
-上一篇： [global_variables与session_variables表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables) | 下一篇： [summary tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/summary-tables)
+上一篇： [global_variables与session_variables表](https://github.com/jimmy0421/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables) | 下一篇： [summary tables](https://github.com/jimmy0421/mysql-system-schema/wiki/summary-tables)

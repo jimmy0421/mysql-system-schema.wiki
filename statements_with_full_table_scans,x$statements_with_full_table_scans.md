@@ -126,6 +126,6 @@ no_good_index_used_count: 0
 
 ------
 
-上一篇： [statements_with_errors_or_warnings,x$statements_with_errors_or_warnings视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_errors_or_warnings,x$statements_with_errors_or_warnings) | 
+上一篇： [statements_with_errors_or_warnings,x$statements_with_errors_or_warnings视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_errors_or_warnings,x$statements_with_errors_or_warnings) | 
 
-下一篇： [statements_with_runtimes_in_95th_percentile,x$statements_with_runtimes_in_95th_percentile视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_runtimes_in_95th_percentile,x%24statements_with_runtimes_in_95th_percentile)
+下一篇： [statements_with_runtimes_in_95th_percentile,x$statements_with_runtimes_in_95th_percentile视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_runtimes_in_95th_percentile,x%24statements_with_runtimes_in_95th_percentile)

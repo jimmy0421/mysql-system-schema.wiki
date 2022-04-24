@@ -57,4 +57,4 @@ CREATE TABLE `setup_objects` (
 
 ------
 
-上一篇： [setup_instruments表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments) | 下一篇： [setup_timers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_timers)
+上一篇： [setup_instruments表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_instruments) | 下一篇： [setup_timers表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_timers)

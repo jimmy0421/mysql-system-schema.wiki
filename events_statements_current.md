@@ -150,4 +150,4 @@ CREATE TABLE `events_statements_current` (
 
 ------
 
-上一篇： [statement event tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement-event-tables) | 下一篇： [events_statements_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history)
+上一篇： [statement event tables](https://github.com/jimmy0421/mysql-system-schema/wiki/statement-event-tables) | 下一篇： [events_statements_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_statements_history)

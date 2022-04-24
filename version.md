@@ -30,6 +30,6 @@ admin@localhost : sys 12:57:53> select * from version;
 
 ------
 
-上一篇： [user_summary_by_statement_type,x$user_summary_by_statement_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_statement_type,x$user_summary_by_statement_type) | 
+上一篇： [user_summary_by_statement_type,x$user_summary_by_statement_type视图](https://github.com/jimmy0421/mysql-system-schema/wiki/user_summary_by_statement_type,x$user_summary_by_statement_type) | 
 
-下一篇： [wait_classes_global_by_avg_latency,x$wait_classes_global_by_avg_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/wait_classes_global_by_avg_latency,x%24wait_classes_global_by_avg_latency)
+下一篇： [wait_classes_global_by_avg_latency,x$wait_classes_global_by_avg_latency视图](https://github.com/jimmy0421/mysql-system-schema/wiki/wait_classes_global_by_avg_latency,x%24wait_classes_global_by_avg_latency)

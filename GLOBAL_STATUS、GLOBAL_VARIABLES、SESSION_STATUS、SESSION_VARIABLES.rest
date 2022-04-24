@@ -75,4 +75,4 @@ select @@optimizer_switch;
 
 ------
 
-上一篇：`FILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/FILES>`_ |下一篇：`KEY_COLUMN_USAGE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/KEY_COLUMN_USAGE>`_ 
+上一篇：`FILES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/FILES>`_ |下一篇：`KEY_COLUMN_USAGE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/KEY_COLUMN_USAGE>`_ 

@@ -148,6 +148,6 @@ io_misc_requests: 42
 
 ------
 
-上一篇： [schema_table_lock_waits,x$schema_table_lock_waits视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_lock_waits,x$schema_table_lock_waits) | 
+上一篇： [schema_table_lock_waits,x$schema_table_lock_waits视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_table_lock_waits,x$schema_table_lock_waits) | 
 
-下一篇： [schema_table_statistics_with_buffer,x$schema_table_statistics_with_buffer视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_statistics_with_buffer,x%24schema_table_statistics_with_buffer)
+下一篇： [schema_table_statistics_with_buffer,x$schema_table_statistics_with_buffer视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_table_statistics_with_buffer,x%24schema_table_statistics_with_buffer)

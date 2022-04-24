@@ -162,4 +162,4 @@ categories:  # 返回一个帮助类别列表
 
 ------
 
-上一篇：`help_topic表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_topic>`_ |下一篇：`Client 端帮助文档 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3>`_ 
+上一篇：`help_topic表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_topic>`_ |下一篇：`Client 端帮助文档 <https://github.com/jimmy0421/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3>`_ 

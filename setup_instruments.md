@@ -45,4 +45,4 @@ CREATE TABLE `setup_instruments` (
 
 ------
 
-上一篇： [setup_consumers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_consumers) | 下一篇： [setup_objects表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_objects)
+上一篇： [setup_consumers表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_consumers) | 下一篇： [setup_objects表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_objects)

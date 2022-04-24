@@ -43,4 +43,4 @@ admin@localhost : information_schema 06:51:17> select * from INNODB_SYS_COLUMNS 
 
 ------
 
-上一篇：`INNODB_BUFFER_POOL_STATS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_BUFFER_POOL_STATS>`_ |下一篇：`INNODB_SYS_FOREIGN表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FOREIGN>`_ 
+上一篇：`INNODB_BUFFER_POOL_STATS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_BUFFER_POOL_STATS>`_ |下一篇：`INNODB_SYS_FOREIGN表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_FOREIGN>`_ 

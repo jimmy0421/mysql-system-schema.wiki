@@ -29,4 +29,4 @@ mysql> SELECT NAME FROM setup_consumers WHERE NAME LIKE'pattern';
 
 ------
 
-上一篇： [Pre Filtering by consumers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-consumers) | 下一篇： [setup_actors表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_actors)
+上一篇： [Pre Filtering by consumers](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-consumers) | 下一篇： [setup_actors表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_actors)

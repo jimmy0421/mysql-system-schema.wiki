@@ -115,4 +115,4 @@ SUM_NUMBER_OF_BYTES_WRITE: 65536
 
 ------
 
-上一篇： [objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8) | 下一篇： [table_*_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8)
+上一篇： [objects_summary_global_by_type表](https://github.com/jimmy0421/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8) | 下一篇： [table_*_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8)

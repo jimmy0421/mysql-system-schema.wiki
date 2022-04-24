@@ -67,4 +67,4 @@ insert into test_table select max(id) from sbtest1;
 
 ------
 
-上一篇：`server_cost表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/server_cost>`_ |下一篇：`func表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/func>`_ 
+上一篇：`server_cost表 <https://github.com/jimmy0421/mysql-system-schema/wiki/server_cost>`_ |下一篇：`func表 <https://github.com/jimmy0421/mysql-system-schema/wiki/func>`_ 

@@ -48,4 +48,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_setup_disable_thread()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_thread()) | 下一篇： [ps_setup_enable_consumer()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_enable_consumer())
+上一篇： [ps_setup_disable_thread()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_disable_thread()) | 下一篇： [ps_setup_enable_consumer()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_enable_consumer())

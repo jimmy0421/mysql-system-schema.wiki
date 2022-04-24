@@ -56,4 +56,4 @@
 
 ------
 
-上一篇： [global_status与session_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status) | 下一篇： [events_waits_summary_*表与objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type)
+上一篇： [global_status与session_status表](https://github.com/jimmy0421/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status) | 下一篇： [events_waits_summary_*表与objects_summary_global_by_type表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type)

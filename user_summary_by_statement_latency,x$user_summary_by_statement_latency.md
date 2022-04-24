@@ -82,6 +82,6 @@ admin@localhost : sys 12:57:34> select * from x$user_summary_by_statement_latenc
 
 ------
 
-上一篇： [user_summary_by_stages,x$user_summary_by_stages视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_stages,x$user_summary_by_stages) | 
+上一篇： [user_summary_by_stages,x$user_summary_by_stages视图](https://github.com/jimmy0421/mysql-system-schema/wiki/user_summary_by_stages,x$user_summary_by_stages) | 
 
-下一篇： [user_summary_by_statement_type,x$user_summary_by_statement_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_statement_type,x%24user_summary_by_statement_type)
+下一篇： [user_summary_by_statement_type,x$user_summary_by_statement_type视图](https://github.com/jimmy0421/mysql-system-schema/wiki/user_summary_by_statement_type,x%24user_summary_by_statement_type)

@@ -52,4 +52,4 @@ root@localhost : information_schema 12:21:41> show variables where Variable_name
 
 ------------
 
-上一篇：`information_schema详解目录 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3>`_ |下一篇：`CHARACTER_SETS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/CHARACTER_SETS>`_ 
+上一篇：`information_schema详解目录 <https://github.com/jimmy0421/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3>`_ |下一篇：`CHARACTER_SETS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/CHARACTER_SETS>`_ 

@@ -27,4 +27,4 @@ root@localhost : sakila 08:19:35> select * from mysql.firewall_whitelist limit 2
 
 ------
 
-上一篇：`firewall_users表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_users%E8%A1%A8>`_ | 下一篇：`performance_schema详解目录 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/performance_schema%E8%AF%A6%E8%A7%A3>`_ 
+上一篇：`firewall_users表 <https://github.com/jimmy0421/mysql-system-schema/wiki/firewall_users%E8%A1%A8>`_ | 下一篇：`performance_schema详解目录 <https://github.com/jimmy0421/mysql-system-schema/wiki/performance_schema%E8%AF%A6%E8%A7%A3>`_ 

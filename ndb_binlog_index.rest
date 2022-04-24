@@ -2,4 +2,4 @@
 
 ------
 
-上一篇：`innodb_index_stats表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_index_stats>`_ |下一篇：`plugin表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/plugin>`_ 
+上一篇：`innodb_index_stats表 <https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_index_stats>`_ |下一篇：`plugin表 <https://github.com/jimmy0421/mysql-system-schema/wiki/plugin>`_ 

@@ -78,6 +78,6 @@ admin@localhost : sys 12:57:50> select * from x$user_summary_by_statement_type l
 
 ------
 
-上一篇： [user_summary_by_statement_latency,x$user_summary_by_statement_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_statement_latency,x$user_summary_by_statement_latency) | 
+上一篇： [user_summary_by_statement_latency,x$user_summary_by_statement_latency视图](https://github.com/jimmy0421/mysql-system-schema/wiki/user_summary_by_statement_latency,x$user_summary_by_statement_latency) | 
 
-下一篇： [version视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version)
+下一篇： [version视图](https://github.com/jimmy0421/mysql-system-schema/wiki/version)

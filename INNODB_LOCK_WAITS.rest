@@ -30,4 +30,4 @@ blocking_lock_id: 2476292:115:5:2
 
 ------
 
-上一篇：`INNODB_BUFFER_PAGE_LRU表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_BUFFER_PAGE_LRU>`_ |下一篇：`INNODB_TEMP_TABLE_INFO表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_TEMP_TABLE_INFO>`_ 
+上一篇：`INNODB_BUFFER_PAGE_LRU表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_BUFFER_PAGE_LRU>`_ |下一篇：`INNODB_TEMP_TABLE_INFO表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_TEMP_TABLE_INFO>`_ 

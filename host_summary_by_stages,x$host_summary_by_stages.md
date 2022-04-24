@@ -66,6 +66,6 @@ root@localhost : sys 12:40:15> select * from x$host_summary_by_stages limit 3;
 
 ------
 
-上一篇： [host_summary_by_file_io_type,x$host_summary_by_file_io_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_file_io_type,x$host_summary_by_file_io_type) | 
+上一篇： [host_summary_by_file_io_type,x$host_summary_by_file_io_type视图](https://github.com/jimmy0421/mysql-system-schema/wiki/host_summary_by_file_io_type,x$host_summary_by_file_io_type) | 
 
-下一篇： [host_summary_by_statement_latency,x$host_summary_by_statement_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_statement_latency,x%24host_summary_by_statement_latency)
+下一篇： [host_summary_by_statement_latency,x$host_summary_by_statement_latency视图](https://github.com/jimmy0421/mysql-system-schema/wiki/host_summary_by_statement_latency,x%24host_summary_by_statement_latency)

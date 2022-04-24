@@ -45,4 +45,4 @@ CREATE TABLE `mutex_instances` (
 
 ------
 
-上一篇： [file_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_instances) | 下一篇： [rwlock_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/rwlock_instances)
+上一篇： [file_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/file_instances) | 下一篇： [rwlock_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/rwlock_instances)

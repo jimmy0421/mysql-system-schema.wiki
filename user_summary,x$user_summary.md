@@ -112,6 +112,6 @@ total_memory_allocated: 7755173436
 
 ------
 
-上一篇： [statements_with_temp_tables,x$statements_with_temp_tables视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_temp_tables,x$statements_with_temp_tables) | 
+上一篇： [statements_with_temp_tables,x$statements_with_temp_tables视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_temp_tables,x$statements_with_temp_tables) | 
 
-下一篇： [user_summary_by_file_io,x$user_summary_by_file_io视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user_summary_by_file_io,x%24user_summary_by_file_io)
+下一篇： [user_summary_by_file_io,x$user_summary_by_file_io视图](https://github.com/jimmy0421/mysql-system-schema/wiki/user_summary_by_file_io,x%24user_summary_by_file_io)

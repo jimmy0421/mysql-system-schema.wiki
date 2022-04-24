@@ -98,6 +98,6 @@ first_seen: 2017-09-07 11:29:44
 
 ------
 
-上一篇： [statement_analysis,x$statement_analysis视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement_analysis,x$statement_analysis) | 
+上一篇： [statement_analysis,x$statement_analysis视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statement_analysis,x$statement_analysis) | 
 
-下一篇： [statements_with_full_table_scans,x$statements_with_full_table_scans视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_full_table_scans,x%24statements_with_full_table_scans)
+下一篇： [statements_with_full_table_scans,x$statements_with_full_table_scans视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_full_table_scans,x%24statements_with_full_table_scans)

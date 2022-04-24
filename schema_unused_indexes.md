@@ -42,6 +42,6 @@ admin@localhost : sys 12:40:28> select * from schema_unused_indexes limit 3;
 
 ------
 
-上一篇： [schema_tables_with_full_table_scans,x$schema_tables_with_full_table_scans视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_tables_with_full_table_scans,x$schema_tables_with_full_table_scans) | 
+上一篇： [schema_tables_with_full_table_scans,x$schema_tables_with_full_table_scans视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_tables_with_full_table_scans,x$schema_tables_with_full_table_scans) | 
 
-下一篇： [session,x$session视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session,x%24session)
+下一篇： [session,x$session视图](https://github.com/jimmy0421/mysql-system-schema/wiki/session,x%24session)

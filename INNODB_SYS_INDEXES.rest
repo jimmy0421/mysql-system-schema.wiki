@@ -42,4 +42,4 @@ MERGE_THRESHOLD: 50
 
 ------
 
-上一篇：`INNODB_TEMP_TABLE_INFO表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_TEMP_TABLE_INFO>`_ |下一篇：`INNODB_SYS_TABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLES>`_ 
+上一篇：`INNODB_TEMP_TABLE_INFO表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_TEMP_TABLE_INFO>`_ |下一篇：`INNODB_SYS_TABLES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_TABLES>`_ 

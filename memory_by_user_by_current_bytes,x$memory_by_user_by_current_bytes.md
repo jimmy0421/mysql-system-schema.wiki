@@ -69,6 +69,6 @@ admin@localhost : sys 10:05:21> select * from x$memory_by_user_by_current_bytes 
 
 ------
 
-上一篇： [memory_by_thread_by_current_bytes,x$memory_by_thread_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_by_thread_by_current_bytes,x$memory_by_thread_by_current_bytes) | 
+上一篇： [memory_by_thread_by_current_bytes,x$memory_by_thread_by_current_bytes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/memory_by_thread_by_current_bytes,x$memory_by_thread_by_current_bytes) | 
 
-下一篇： [memory_global_by_current_bytes,x$memory_global_by_current_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_global_by_current_bytes,x%24memory_global_by_current_bytes)
+下一篇： [memory_global_by_current_bytes,x$memory_global_by_current_bytes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/memory_global_by_current_bytes,x%24memory_global_by_current_bytes)

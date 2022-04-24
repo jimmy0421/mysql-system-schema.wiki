@@ -91,4 +91,4 @@ PROCESSLIST_COMMAND: Daemon
 
 ------
 
-上一篇：`func表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/func>`_ |下一篇：`time_zone表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone>`_ 
+上一篇：`func表 <https://github.com/jimmy0421/mysql-system-schema/wiki/func>`_ |下一篇：`time_zone表 <https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone>`_ 

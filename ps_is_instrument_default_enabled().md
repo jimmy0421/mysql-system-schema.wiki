@@ -72,4 +72,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_is_consumer_enabled()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_is_consumer_enabled()) | 下一篇： [ps_is_instrument_default_timed()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_is_instrument_default_timed())
+上一篇： [ps_is_consumer_enabled()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_is_consumer_enabled()) | 下一篇： [ps_is_instrument_default_timed()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_is_instrument_default_timed())

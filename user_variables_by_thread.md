@@ -31,4 +31,4 @@ CREATE TABLE `user_variables_by_thread` (
 
 ------
 
-上一篇： [session_connect_attrs表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_connect_attrs) | 下一篇： [replication tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication-tables)
+上一篇： [session_connect_attrs表](https://github.com/jimmy0421/mysql-system-schema/wiki/session_connect_attrs) | 下一篇： [replication tables](https://github.com/jimmy0421/mysql-system-schema/wiki/replication-tables)

@@ -304,4 +304,4 @@ sys.ps_thread_trx_info(50): [
 
 ------
 
-上一篇： [ps_thread_stack()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_stack()) | 下一篇： [quote_identifier()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/quote_identifier())
+上一篇： [ps_thread_stack()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_thread_stack()) | 下一篇： [quote_identifier()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/quote_identifier())

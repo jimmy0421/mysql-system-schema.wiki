@@ -30,4 +30,4 @@ CREATE TABLE `hosts` (
 
 ------
 
-上一篇： [accounts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/accounts) | 下一篇： [users表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/users)
+上一篇： [accounts表](https://github.com/jimmy0421/mysql-system-schema/wiki/accounts) | 下一篇： [users表](https://github.com/jimmy0421/mysql-system-schema/wiki/users)

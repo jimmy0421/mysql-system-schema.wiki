@@ -1,13 +1,13 @@
 ## mysql schema详解
-### [1、MySQL 访问权限系统](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)
+### [1、MySQL 访问权限系统](https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)
 #### 1.1. MySQL 访问权限系统详解
-##### [1.1.1. MySQL 提供了哪些权限](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B%E6%9D%83%E9%99%90)
-##### [1.1.2. MySQL 帐号命名规则](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%90%E5%8F%B7%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99)
+##### [1.1.1. MySQL 提供了哪些权限](https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B%E6%9D%83%E9%99%90)
+##### [1.1.2. MySQL 帐号命名规则](https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E5%B8%90%E5%8F%B7%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99)
 ##### 1.1.3. MySQL 帐号访问控制两阶段
-###### [1.1.3.1. 第一阶段(帐号和密码认证)](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5(%E5%B8%90%E5%8F%B7%E5%92%8C%E5%AF%86%E7%A0%81%E8%AE%A4%E8%AF%81))
-###### [1.1.3.2. 第二阶段(权限检查)](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5(%E6%9D%83%E9%99%90%E6%A3%80%E6%9F%A5))
-##### [1.1.4. 权限变更的影响](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D)
-##### [1.1.5. MySQL 常见连接问题](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98)
+###### [1.1.3.1. 第一阶段(帐号和密码认证)](https://github.com/jimmy0421/mysql-system-schema/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5(%E5%B8%90%E5%8F%B7%E5%92%8C%E5%AF%86%E7%A0%81%E8%AE%A4%E8%AF%81))
+###### [1.1.3.2. 第二阶段(权限检查)](https://github.com/jimmy0421/mysql-system-schema/wiki/%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5(%E6%9D%83%E9%99%90%E6%A3%80%E6%9F%A5))
+##### [1.1.4. 权限变更的影响](https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D)
+##### [1.1.5. MySQL 常见连接问题](https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98)
 #### 1.2. MySQL 访问权限系统表定义详解
 MySQL 访问权限系统表包含如下几张表：
  * user：包含用户帐户和全局权限和其他非权限列表(安全配置选项和资源控制选项列)
@@ -18,19 +18,19 @@ MySQL 访问权限系统表包含如下几张表：
  * proxies_priv：代理用户权限表
 
 要更改权限表的内容，推荐使用帐号管理语句（如：CREATE USER、GRANT、REVOKE）来间接修改，不建议直接使用DML语句修改权限表，否则后果自负
-##### [1.2.1. user](https://github.com/xiaoboluo768/mysql-system-schema/wiki/user)
-##### [1.2.2. db](https://github.com/xiaoboluo768/mysql-system-schema/wiki/db)
-##### [1.2.3. tables_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/tables_priv)
-##### [1.2.4. columns_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/columns_priv)
-##### [1.2.5. procs_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/procs_priv)
-##### [1.2.6. proxies_priv](https://github.com/xiaoboluo768/mysql-system-schema/wiki/proxies_priv)
+##### [1.2.1. user](https://github.com/jimmy0421/mysql-system-schema/wiki/user)
+##### [1.2.2. db](https://github.com/jimmy0421/mysql-system-schema/wiki/db)
+##### [1.2.3. tables_priv](https://github.com/jimmy0421/mysql-system-schema/wiki/tables_priv)
+##### [1.2.4. columns_priv](https://github.com/jimmy0421/mysql-system-schema/wiki/columns_priv)
+##### [1.2.5. procs_priv](https://github.com/jimmy0421/mysql-system-schema/wiki/procs_priv)
+##### [1.2.6. proxies_priv](https://github.com/jimmy0421/mysql-system-schema/wiki/proxies_priv)
 ### 2、元数据和统计信息表
-#### [2.1. 统计信息表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF%E8%A1%A8)
-##### [2.1.1. innodb_table_stats](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_table_stats)
-##### [2.1.2. innodb_index_stats](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_index_stats)
-#### [2.2. ndb_binlog_index](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ndb_binlog_index)
-#### [2.3. plugin](https://github.com/xiaoboluo768/mysql-system-schema/wiki/plugin)
-#### [2.4. proc](https://github.com/xiaoboluo768/mysql-system-schema/wiki/proc)
+#### [2.1. 统计信息表](https://github.com/jimmy0421/mysql-system-schema/wiki/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF%E8%A1%A8)
+##### [2.1.1. innodb_table_stats](https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_table_stats)
+##### [2.1.2. innodb_index_stats](https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_index_stats)
+#### [2.2. ndb_binlog_index](https://github.com/jimmy0421/mysql-system-schema/wiki/ndb_binlog_index)
+#### [2.3. plugin](https://github.com/jimmy0421/mysql-system-schema/wiki/plugin)
+#### [2.4. proc](https://github.com/jimmy0421/mysql-system-schema/wiki/proc)
 #### 2.5. 优化器成本模型数据
 为了生成执行计划，优化器使用了基于成本的模型来对各种操作成本进行估算。优化器具有一组可编辑的默认“成本常量”（这些值存储在mysql系统数据库下的server_cost和engine_cost表中），可用于调节执行计划的决策
 * server_cost：server常规操作需要使用到的优化器成本估算常量值
@@ -47,11 +47,11 @@ server_cost和engine_cost表中的成本常量数据仅适用于当前实例，�
 参考连接：https://dev.mysql.com/doc/refman/5.7/en/cost-model.html
 
 下面分别对这两张表进行详细说明
-##### [2.5.1. engine_cost](https://github.com/xiaoboluo768/mysql-system-schema/wiki/engine_cost)
-##### [2.5.2. server_cost](https://github.com/xiaoboluo768/mysql-system-schema/wiki/server_cost)
-#### [2.6. event](https://github.com/xiaoboluo768/mysql-system-schema/wiki/event)
-#### [2.7. func](https://github.com/xiaoboluo768/mysql-system-schema/wiki/func)
-#### [2.8. gtid_executed](https://github.com/xiaoboluo768/mysql-system-schema/wiki/gtid_executed)
+##### [2.5.1. engine_cost](https://github.com/jimmy0421/mysql-system-schema/wiki/engine_cost)
+##### [2.5.2. server_cost](https://github.com/jimmy0421/mysql-system-schema/wiki/server_cost)
+#### [2.6. event](https://github.com/jimmy0421/mysql-system-schema/wiki/event)
+#### [2.7. func](https://github.com/jimmy0421/mysql-system-schema/wiki/func)
+#### [2.8. gtid_executed](https://github.com/jimmy0421/mysql-system-schema/wiki/gtid_executed)
 #### 2.9. 时区系统表
 ###### MySQL服务器维护几个时区设置：
 系统时区：当Server启动时，尝试确定主机的时区并使用它来设置Server的system_time_zone系统变量值。该变量为只读变量，此外，您还可以在Server启动时使用--timezone = timezone_name选项为mysqld_safe设置MySQL服务器的系统时区。或者在Server启动之前设置 TZ系统环境变量为timezone_name值
@@ -91,12 +91,12 @@ shell> mysql -u root mysql <file_name
 
 参考链接：https://dev.mysql.com/doc/refman/5.7/en/time-zone-support.html
 
-##### [2.9.1. time_zone](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone)
-##### [2.9.2. time_zone_leap_second](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_leap_second)
-##### [2.9.3. time_zone_name](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_name)
-##### [2.9.4. time_zone_transition](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition)
-##### [2.9.5. time_zone_transition_type](https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition_type)
-#### [2.10. servers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers)
+##### [2.9.1. time_zone](https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone)
+##### [2.9.2. time_zone_leap_second](https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_leap_second)
+##### [2.9.3. time_zone_name](https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_name)
+##### [2.9.4. time_zone_transition](https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_transition)
+##### [2.9.5. time_zone_transition_type](https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_transition_type)
+#### [2.10. servers](https://github.com/jimmy0421/mysql-system-schema/wiki/servers)
 ### 3、复制信息表
 复制信息表用于在从库在复制主库的数据期间，用于保存从主库转发到从库的二进制日志事件、记录有关中继日志当前状态和位置的信息。一共有三种类型的日志，如下：
 * master.info文件或者mysql.slave_master_info表：用于保存从库的IO线程连接主库的连接状态、帐号、IP、端口、密码以及IO线程当前读取主库binlog的file和position等信息（被称为IO线程信息日志。默认情况下，IO线程的连接信息和状态保存在master.info文件中(默认位置在datadir下，可以使用master_info_file选项执行master.info文件路径)，如果需要保存在mysql.slave_master_info表中，需要在server启动之前设置master-info-repository = TABLE）
@@ -112,28 +112,28 @@ PS：
 * 不要尝试手动更新slave_master_info或slave_relay_log_info表，否则后果自负
 * 从库中复制线程在持续工作时，不允许任何可能对这两张表加写锁的语句执行，但允许对这两张表做只读的语句执行
 
-#### [3.1. slave_master_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_master_info)
-#### [3.2. slave_relay_log_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info)
-#### [3.3. slave_worker_info](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_worker_info)
-### [4、日志表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8)
-#### [4.1. general_log](https://github.com/xiaoboluo768/mysql-system-schema/wiki/general_log)
-#### [4.2. slow_log](https://github.com/xiaoboluo768/mysql-system-schema/wiki/slow_log)
-### [5、帮助信息表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%B8%AE%E5%8A%A9%E4%BF%A1%E6%81%AF%E8%A1%A8)
-#### [5.1. help_category](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_category)
-#### [5.2. help_keyword](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_keyword)
-#### [5.3. help_relation](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_relation)
-#### [5.4. help_topic](https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_topic)
+#### [3.1. slave_master_info](https://github.com/jimmy0421/mysql-system-schema/wiki/slave_master_info)
+#### [3.2. slave_relay_log_info](https://github.com/jimmy0421/mysql-system-schema/wiki/slave_relay_log_info)
+#### [3.3. slave_worker_info](https://github.com/jimmy0421/mysql-system-schema/wiki/slave_worker_info)
+### [4、日志表](https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8)
+#### [4.1. general_log](https://github.com/jimmy0421/mysql-system-schema/wiki/general_log)
+#### [4.2. slow_log](https://github.com/jimmy0421/mysql-system-schema/wiki/slow_log)
+### [5、帮助信息表](https://github.com/jimmy0421/mysql-system-schema/wiki/%E5%B8%AE%E5%8A%A9%E4%BF%A1%E6%81%AF%E8%A1%A8)
+#### [5.1. help_category](https://github.com/jimmy0421/mysql-system-schema/wiki/help_category)
+#### [5.2. help_keyword](https://github.com/jimmy0421/mysql-system-schema/wiki/help_keyword)
+#### [5.3. help_relation](https://github.com/jimmy0421/mysql-system-schema/wiki/help_relation)
+#### [5.4. help_topic](https://github.com/jimmy0421/mysql-system-schema/wiki/help_topic)
 #### 5.5. MySQL 命令行帮助
-##### [5.5.1. Server端帮助文档](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Server%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
-##### [5.5.2. Client 端帮助文档](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
+##### [5.5.1. Server端帮助文档](https://github.com/jimmy0421/mysql-system-schema/wiki/Server%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
+##### [5.5.2. Client 端帮助文档](https://github.com/jimmy0421/mysql-system-schema/wiki/Client-%E7%AB%AF%E5%B8%AE%E5%8A%A9%E6%96%87%E6%A1%A3)
 ### 6、其他
-#### [6.1. 日志审计表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E5%AE%A1%E8%AE%A1%E8%A1%A8)
-##### [6.1.1. audit_log_filter表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_filter%E8%A1%A8)
-##### [6.1.2. audit_log_user表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_user%E8%A1%A8)
-#### [6.2. 防火墙规则表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E9%98%B2%E7%81%AB%E5%A2%99%E8%A7%84%E5%88%99%E8%A1%A8)
-##### [6.2.1. firewall_users表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_users%E8%A1%A8)
-##### [6.2.2. firewall_whitelist表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_whitelist%E8%A1%A8)
+#### [6.1. 日志审计表](https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E5%AE%A1%E8%AE%A1%E8%A1%A8)
+##### [6.1.1. audit_log_filter表](https://github.com/jimmy0421/mysql-system-schema/wiki/audit_log_filter%E8%A1%A8)
+##### [6.1.2. audit_log_user表](https://github.com/jimmy0421/mysql-system-schema/wiki/audit_log_user%E8%A1%A8)
+#### [6.2. 防火墙规则表](https://github.com/jimmy0421/mysql-system-schema/wiki/%E9%98%B2%E7%81%AB%E5%A2%99%E8%A7%84%E5%88%99%E8%A1%A8)
+##### [6.2.1. firewall_users表](https://github.com/jimmy0421/mysql-system-schema/wiki/firewall_users%E8%A1%A8)
+##### [6.2.2. firewall_whitelist表](https://github.com/jimmy0421/mysql-system-schema/wiki/firewall_whitelist%E8%A1%A8)
 
 ------
 
-上一篇： [information_schema详解 附录](https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95) |下一篇：[MySQL 访问权限系统](https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)
+上一篇： [information_schema详解 附录](https://github.com/jimmy0421/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95) |下一篇：[MySQL 访问权限系统](https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)

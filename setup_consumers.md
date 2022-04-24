@@ -40,4 +40,4 @@ CREATE TABLE `setup_consumers` (
 
 ------
 
-上一篇： [setup_actors表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_actors) | 下一篇： [setup_instruments表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments)
+上一篇： [setup_actors表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_actors) | 下一篇： [setup_instruments表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_instruments)

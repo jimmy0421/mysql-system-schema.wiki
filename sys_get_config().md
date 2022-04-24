@@ -97,4 +97,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [quote_identifier()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/quote_identifier()) | 下一篇： [version_major()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_major())
+上一篇： [quote_identifier()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/quote_identifier()) | 下一篇： [version_major()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/version_major())

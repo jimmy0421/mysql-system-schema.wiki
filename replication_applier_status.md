@@ -36,4 +36,4 @@ CREATE TABLE `replication_applier_status` (
 
 ------
 
-上一篇： [replication_applier_configuration表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_configuration) | 下一篇： [replication_applier_status_by_coordinator表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_coordinator)
+上一篇： [replication_applier_configuration表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_applier_configuration) | 下一篇： [replication_applier_status_by_coordinator表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_applier_status_by_coordinator)

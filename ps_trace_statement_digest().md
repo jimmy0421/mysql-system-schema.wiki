@@ -439,4 +439,4 @@ Query OK, 0 rows affected (10.17 sec)
 
 ------
 
-上一篇： [ps_statement_avg_latency_histogram()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_statement_avg_latency_histogram()) | 下一篇： [ps_trace_thread()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_trace_thread())
+上一篇： [ps_statement_avg_latency_histogram()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_statement_avg_latency_histogram()) | 下一篇： [ps_trace_thread()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_trace_thread())

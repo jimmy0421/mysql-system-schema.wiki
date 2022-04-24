@@ -50,6 +50,6 @@ admin@localhost : sys 11:20:27> select * from schema_object_overview limit 10;
 
 ------
 
-上一篇： [schema_index_statistics,x$schema_index_statistics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_index_statistics,x$schema_index_statistics) | 
+上一篇： [schema_index_statistics,x$schema_index_statistics视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_index_statistics,x$schema_index_statistics) | 
 
-下一篇： [schema_redundant_indexes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_redundant_indexes)
+下一篇： [schema_redundant_indexes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_redundant_indexes)

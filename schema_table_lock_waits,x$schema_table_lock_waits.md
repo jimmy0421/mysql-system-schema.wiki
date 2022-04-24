@@ -158,6 +158,6 @@ sql_kill_blocking_connection: KILL 1175
 
 ------
 
-上一篇： [schema_redundant_indexes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_redundant_indexes) | 
+上一篇： [schema_redundant_indexes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_redundant_indexes) | 
 
-下一篇： [schema_table_statistics,x$schema_table_statistics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_table_statistics,x%24schema_table_statistics)
+下一篇： [schema_table_statistics,x$schema_table_statistics视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_table_statistics,x%24schema_table_statistics)

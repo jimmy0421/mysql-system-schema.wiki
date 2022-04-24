@@ -259,4 +259,4 @@ Query OK, 0 rows affected (0.02 sec)
 
 ------
 
-上一篇： [ps_setup_show_enabled_instruments()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_enabled_instruments()) | 下一篇： [ps_trace_statement_digest()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_trace_statement_digest())
+上一篇： [ps_setup_show_enabled_instruments()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_show_enabled_instruments()) | 下一篇： [ps_trace_statement_digest()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_trace_statement_digest())

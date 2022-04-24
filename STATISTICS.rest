@@ -91,4 +91,4 @@ root@localhost : information_schema 07:04:29> show index from sbtest.sbtest1;
 
 ------
 
-上一篇：`SCHEMA_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/SCHEMA_PRIVILEGES>`_ |下一篇：`TABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLES>`_ 
+上一篇：`SCHEMA_PRIVILEGES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/SCHEMA_PRIVILEGES>`_ |下一篇：`TABLES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TABLES>`_ 

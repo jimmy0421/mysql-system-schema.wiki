@@ -140,4 +140,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_setup_reload_saved()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_reload_saved()) | 下一篇： [ps_setup_save()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_save())
+上一篇： [ps_setup_reload_saved()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_reload_saved()) | 下一篇： [ps_setup_save()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_save())

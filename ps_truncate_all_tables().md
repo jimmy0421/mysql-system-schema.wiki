@@ -85,4 +85,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_trace_thread()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_trace_thread()) | 下一篇： [statement_performance_analyzer()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statement_performance_analyzer())
+上一篇： [ps_trace_thread()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_trace_thread()) | 下一篇： [statement_performance_analyzer()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/statement_performance_analyzer())

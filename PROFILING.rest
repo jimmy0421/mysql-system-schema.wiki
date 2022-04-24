@@ -131,4 +131,4 @@ root@localhost : sbtest 04:33:53> show profile all for query 9;
 
 ------
 
-上一篇：`PROCESSLIST表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROCESSLIST>`_ |下一篇：`REFERENTIAL_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/REFERENTIAL_CONSTRAINTS>`_ 
+上一篇：`PROCESSLIST表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PROCESSLIST>`_ |下一篇：`REFERENTIAL_CONSTRAINTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/REFERENTIAL_CONSTRAINTS>`_ 

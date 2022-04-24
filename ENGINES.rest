@@ -65,4 +65,4 @@ root@localhost : information_schema 10:21:05> show engines;
 
 ------
 
-上一篇：`COLUMN_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMN_PRIVILEGES>`_ |下一篇：`EVENTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/EVENTS>`_ 
+上一篇：`COLUMN_PRIVILEGES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/COLUMN_PRIVILEGES>`_ |下一篇：`EVENTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/EVENTS>`_ 

@@ -30,4 +30,4 @@ root@localhost : mysql 01:13:09> select * from help_relation limit 5;
 
 ------
 
-上一篇：`help_keyword表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_keyword>`_ |下一篇：`help_topic表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_topic>`_ 
+上一篇：`help_keyword表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_keyword>`_ |下一篇：`help_topic表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_topic>`_ 

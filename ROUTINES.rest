@@ -115,4 +115,4 @@ the source database.
 
 ------
 
-上一篇：`REFERENTIAL_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/REFERENTIAL_CONSTRAINTS>`_ |下一篇：`SCHEMATA表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/SCHEMATA>`_ 
+上一篇：`REFERENTIAL_CONSTRAINTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/REFERENTIAL_CONSTRAINTS>`_ |下一篇：`SCHEMATA表 <https://github.com/jimmy0421/mysql-system-schema/wiki/SCHEMATA>`_ 

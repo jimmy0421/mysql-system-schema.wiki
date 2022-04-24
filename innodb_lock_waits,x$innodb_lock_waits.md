@@ -117,6 +117,6 @@ sql_kill_blocking_connection: KILL 6
 
 ------
 
-上一篇： [innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table) | 
+上一篇： [innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table视图](https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table) | 
 
-下一篇： [io_by_thread_by_latency,x$io_by_thread_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_by_thread_by_latency,x%24io_by_thread_by_latency)
+下一篇： [io_by_thread_by_latency,x$io_by_thread_by_latency视图](https://github.com/jimmy0421/mysql-system-schema/wiki/io_by_thread_by_latency,x%24io_by_thread_by_latency)

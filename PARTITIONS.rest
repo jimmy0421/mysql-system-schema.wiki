@@ -110,4 +110,4 @@ SUBPARTITION_ORDINAL_POSITION: NULL
 
 ------
 
-上一篇：`PARAMETERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARAMETERS>`_ |下一篇：`PLUGINS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PLUGINS>`_ 
+上一篇：`PARAMETERS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PARAMETERS>`_ |下一篇：`PLUGINS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PLUGINS>`_ 

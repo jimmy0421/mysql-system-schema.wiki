@@ -123,4 +123,4 @@ password_last_changed: 2018-01-29 00:44:59
 
 ------
 
-上一篇：`TRIGGERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TRIGGERS>`_ |下一篇：`VIEWS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/VIEWS>`_ 
+上一篇：`TRIGGERS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TRIGGERS>`_ |下一篇：`VIEWS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/VIEWS>`_ 

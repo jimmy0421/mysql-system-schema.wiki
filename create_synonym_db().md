@@ -194,4 +194,4 @@ admin@localhost : sys 03:02:44> SHOW FULL TABLES FROM info;
 
 ------
 
-上一篇： [x$schema_flattened_keys视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x$schema_flattened_keys) | 下一篇： [diagnostics(存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/diagnostics())
+上一篇： [x$schema_flattened_keys视图](https://github.com/jimmy0421/mysql-system-schema/wiki/x$schema_flattened_keys) | 下一篇： [diagnostics(存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/diagnostics())

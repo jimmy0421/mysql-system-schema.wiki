@@ -72,4 +72,4 @@ Create_tmp_table_priv: N
 
 ------
 
-上一篇：`user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/user>`_ |下一篇：`tables_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/tables_priv>`_ 
+上一篇：`user表 <https://github.com/jimmy0421/mysql-system-schema/wiki/user>`_ |下一篇：`tables_priv表 <https://github.com/jimmy0421/mysql-system-schema/wiki/tables_priv>`_ 

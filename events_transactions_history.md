@@ -5,4 +5,4 @@
 
 ------
 
-上一篇： [events_transactions_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_current) | 下一篇： [events_transactions_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history_long)
+上一篇： [events_transactions_current表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_current) | 下一篇： [events_transactions_history_long表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_history_long)

@@ -161,6 +161,6 @@ admin@localhost : sys 11:05:31> select * from metrics where type='InnoDB Metrics
 
 ------
 
-上一篇： [memory_global_total,x$memory_global_total视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_global_total,x$memory_global_total) | 
+上一篇： [memory_global_total,x$memory_global_total视图](https://github.com/jimmy0421/mysql-system-schema/wiki/memory_global_total,x$memory_global_total) | 
 
-下一篇： [processlist,x$processlist视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/processlist,x%24processlist)
+下一篇： [processlist,x$processlist视图](https://github.com/jimmy0421/mysql-system-schema/wiki/processlist,x%24processlist)

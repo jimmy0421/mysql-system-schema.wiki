@@ -36,4 +36,4 @@ CREATE TABLE `objects_summary_global_by_type` (
 
 ------
 
-上一篇： [events_transactions_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8) | 下一篇： [file_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/file_summary_*%E8%A1%A8)
+上一篇： [events_transactions_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_summary_*%E8%A1%A8) | 下一篇： [file_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/file_summary_*%E8%A1%A8)

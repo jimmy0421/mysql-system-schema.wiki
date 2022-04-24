@@ -125,4 +125,4 @@ INSERT INTO setup_actors (HOST,USER,ROLE,ENABLED,HISTORY) VALUES('%','sam','%','
 
 ------
 
-上一篇： [Pre Filtering by objects](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-objects) | 下一篇： [Pre Filtering by consumers](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-consumers)
+上一篇： [Pre Filtering by objects](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-objects) | 下一篇： [Pre Filtering by consumers](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-consumers)

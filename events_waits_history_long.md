@@ -5,4 +5,4 @@
 
 ------
 
-上一篇： [events_waits_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history) | 下一篇： [events_stages_current表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_current)
+上一篇： [events_waits_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_waits_history) | 下一篇： [events_stages_current表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_stages_current)

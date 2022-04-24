@@ -115,4 +115,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_setup_save()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_save()) | 下一篇： [ps_setup_show_disabled_consumers()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_disabled_consumers())
+上一篇： [ps_setup_save()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_save()) | 下一篇： [ps_setup_show_disabled_consumers()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_show_disabled_consumers())

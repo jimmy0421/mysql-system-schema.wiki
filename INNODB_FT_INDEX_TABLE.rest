@@ -61,4 +61,4 @@ root@localhost : test 12:28:55> select * from information_schema.INNODB_FT_INDEX
 
 ------
 
-上一篇：`INNODB_FT_DEFAULT_STOPWORD表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_DEFAULT_STOPWORD>`_ |下一篇：`INNODB_FT_INDEX_CACHE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_INDEX_CACHE>`_ 
+上一篇：`INNODB_FT_DEFAULT_STOPWORD表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_FT_DEFAULT_STOPWORD>`_ |下一篇：`INNODB_FT_INDEX_CACHE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_FT_INDEX_CACHE>`_ 

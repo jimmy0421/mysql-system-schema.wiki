@@ -92,4 +92,4 @@ CREATE TABLE `events_waits_current` (
 
 ------
 
-上一篇： [socket_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_instances) | 下一篇： [events_waits_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history)
+上一篇： [socket_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/socket_instances) | 下一篇： [events_waits_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_waits_history)

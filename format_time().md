@@ -87,4 +87,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [format_statement()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_statement()) | 下一篇： [list_add()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/list_add())
+上一篇： [format_statement()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/format_statement()) | 下一篇： [list_add()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/list_add())

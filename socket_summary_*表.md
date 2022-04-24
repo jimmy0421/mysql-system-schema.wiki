@@ -117,4 +117,4 @@ SUM_NUMBER_OF_BYTES_WRITE: 16464
 
 ------
 
-上一篇： [table_*_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8) | 下一篇： [memory_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8)
+上一篇： [table_*_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/table_*_summary_*%E8%A1%A8) | 下一篇： [memory_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8)

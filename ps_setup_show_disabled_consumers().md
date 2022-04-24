@@ -50,4 +50,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_setup_show_disabled()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_disabled()) | 下一篇： [ps_setup_show_disabled_instruments()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_show_disabled_instruments())
+上一篇： [ps_setup_show_disabled()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_show_disabled()) | 下一篇： [ps_setup_show_disabled_instruments()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_show_disabled_instruments())

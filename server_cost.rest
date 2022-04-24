@@ -42,4 +42,4 @@ root@localhost : mysql 01:07:25> select * from server_cost;
 
 ------
 
-上一篇：`engine_cost表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/engine_cost>`_ |下一篇：`event表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/event>`_ 
+上一篇：`engine_cost表 <https://github.com/jimmy0421/mysql-system-schema/wiki/engine_cost>`_ |下一篇：`event表 <https://github.com/jimmy0421/mysql-system-schema/wiki/event>`_ 

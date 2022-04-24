@@ -183,4 +183,4 @@ admin@localhost : (none) 11:53:51> show engine performance_schema status;
 
 ------
 
-上一篇： [性能分析思路](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E6%80%9D%E8%B7%AF) | 下一篇： [快速入门](https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+上一篇： [性能分析思路](https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E6%80%9D%E8%B7%AF) | 下一篇： [快速入门](https://github.com/jimmy0421/mysql-system-schema/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)

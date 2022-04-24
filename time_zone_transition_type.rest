@@ -33,4 +33,4 @@ root@localhost : mysql 05:14:59> select * from time_zone_transition_type limit 2
 
 ------
 
-上一篇：`time_zone_transition表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition>`_ |下一篇：`servers表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/servers>`_ 
+上一篇：`time_zone_transition表 <https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_transition>`_ |下一篇：`servers表 <https://github.com/jimmy0421/mysql-system-schema/wiki/servers>`_ 

@@ -31,4 +31,4 @@ root@localhost : mysql 01:12:07> select * from help_keyword limit 5;
 
 ------
 
-上一篇：`help_category表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_category>`_ |下一篇：`help_relation表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_relation>`_ 
+上一篇：`help_category表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_category>`_ |下一篇：`help_relation表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_relation>`_ 

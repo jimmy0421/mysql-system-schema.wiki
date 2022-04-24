@@ -136,4 +136,4 @@ root@localhost : (none) 11:18:06> show status like '%buffer_pool%';
 
 ------
 
-上一篇：`INNODB_SYS_FIELDS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FIELDS>`_ |下一篇：`INNODB_FT_DEFAULT_STOPWORD表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_DEFAULT_STOPWORD>`_ 
+上一篇：`INNODB_SYS_FIELDS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_FIELDS>`_ |下一篇：`INNODB_FT_DEFAULT_STOPWORD表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_FT_DEFAULT_STOPWORD>`_ 

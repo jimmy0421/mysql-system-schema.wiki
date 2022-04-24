@@ -75,4 +75,4 @@ Column_priv:
 
 ------
 
-上一篇：`TABLE_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ |下一篇：`TRIGGERS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TRIGGERS>`_ 
+上一篇：`TABLE_CONSTRAINTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ |下一篇：`TRIGGERS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TRIGGERS>`_ 

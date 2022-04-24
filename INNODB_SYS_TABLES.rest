@@ -52,4 +52,4 @@ root@localhost : (none) 12:53:44> select * from information_schema.INNODB_SYS_TA
 
 ------
 
-上一篇：`INNODB_SYS_INDEXES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_INDEXES>`_ |下一篇：`INNODB_SYS_FIELDS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FIELDS>`_ 
+上一篇：`INNODB_SYS_INDEXES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_INDEXES>`_ |下一篇：`INNODB_SYS_FIELDS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_FIELDS>`_ 

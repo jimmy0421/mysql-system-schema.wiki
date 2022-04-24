@@ -60,4 +60,4 @@ root@localhost : information_schema 09:39:10> show grants for 'xx'@'%';
 
 ------
 
-上一篇：`COLUMNS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMNS>`_ |下一篇：`ENGINES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ENGINES>`_ 
+上一篇：`COLUMNS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/COLUMNS>`_ |下一篇：`ENGINES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/ENGINES>`_ 

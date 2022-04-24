@@ -95,4 +95,4 @@ CREATE TABLE `replication_group_member_stats` (
 
 ------
 
-上一篇： [replication_connection_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_connection_status) | 下一篇： [replication_group_members表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_members)
+上一篇： [replication_connection_status表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_connection_status) | 下一篇： [replication_group_members表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_group_members)

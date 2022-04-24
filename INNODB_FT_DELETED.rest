@@ -40,4 +40,4 @@ root@localhost : test 11:41:29> SELECT * FROM INFORMATION_SCHEMA.INNODB_FT_DELET
 
 ------
 
-上一篇：`INNODB_CMP_PER_INDEX和INNODB_CMP_PER_INDEX_RESET表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_CMP_PER_INDEX%E5%92%8CINNODB_CMP_PER_INDEX_RESET>`_ |下一篇：`INNODB_BUFFER_PAGE_LRU表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_BUFFER_PAGE_LRU>`_ 
+上一篇：`INNODB_CMP_PER_INDEX和INNODB_CMP_PER_INDEX_RESET表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_CMP_PER_INDEX%E5%92%8CINNODB_CMP_PER_INDEX_RESET>`_ |下一篇：`INNODB_BUFFER_PAGE_LRU表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_BUFFER_PAGE_LRU>`_ 

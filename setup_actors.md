@@ -37,4 +37,4 @@ CREATE TABLE `setup_actors` (
 
 ------
 
-上一篇： [setup_instruments和setup_consumers配置协作示例](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_instruments%E5%92%8Csetup_consumers%E9%85%8D%E7%BD%AE%E5%8D%8F%E4%BD%9C%E7%A4%BA%E4%BE%8B) | 下一篇： [setup_consumers表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_consumers)
+上一篇： [setup_instruments和setup_consumers配置协作示例](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_instruments%E5%92%8Csetup_consumers%E9%85%8D%E7%BD%AE%E5%8D%8F%E4%BD%9C%E7%A4%BA%E4%BE%8B) | 下一篇： [setup_consumers表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_consumers)

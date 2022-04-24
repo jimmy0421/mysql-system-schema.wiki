@@ -59,4 +59,4 @@ COLLATION_CONNECTION: utf8_general_ci
 
 ------
 
-上一篇：`USER_PRIVILEGES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/USER_PRIVILEGES>`_ |下一篇：`INNODB_LOCKS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCKS>`_ 
+上一篇：`USER_PRIVILEGES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/USER_PRIVILEGES>`_ |下一篇：`INNODB_LOCKS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_LOCKS>`_ 

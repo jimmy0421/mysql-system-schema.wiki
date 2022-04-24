@@ -35,4 +35,4 @@ admin@localhost : information_schema 03:32:28> select * from COLLATION_CHARACTER
 
 ------
 
-上一篇：`COLLATIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLLATIONS>`_ |下一篇：`COLUMNS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLUMNS>`_ 
+上一篇：`COLLATIONS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/COLLATIONS>`_ |下一篇：`COLUMNS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/COLUMNS>`_ 

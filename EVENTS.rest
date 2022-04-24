@@ -178,4 +178,4 @@ collation_connection: utf8_general_ci
 
 ------
 
-上一篇：`ENGINES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ENGINES>`_ |下一篇：`FILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/FILES>`_ 
+上一篇：`ENGINES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/ENGINES>`_ |下一篇：`FILES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/FILES>`_ 

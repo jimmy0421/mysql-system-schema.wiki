@@ -31,4 +31,4 @@ admin@localhost : information_schema 06:26:55> select * from INNODB_SYS_DATAFILE
 
 ------
 
-上一篇：`INNODB_TRX表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_TRX>`_ |下一篇：`INNODB_FT_CONFIG表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_CONFIG>`_ 
+上一篇：`INNODB_TRX表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_TRX>`_ |下一篇：`INNODB_FT_CONFIG表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_FT_CONFIG>`_ 

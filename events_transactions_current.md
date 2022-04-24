@@ -112,4 +112,4 @@ CREATE TABLE `events_transactions_current` (
 
 ------
 
-上一篇： [transacton tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/transacton-tables) | 下一篇： [events_transactions_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history)
+上一篇： [transacton tables](https://github.com/jimmy0421/mysql-system-schema/wiki/transacton-tables) | 下一篇： [events_transactions_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_history)

@@ -5,4 +5,4 @@
 
 ------
 
-上一篇： [events_transactions_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history) | 下一篇： [connection tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-tables)
+上一篇： [events_transactions_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_history) | 下一篇： [connection tables](https://github.com/jimmy0421/mysql-system-schema/wiki/connection-tables)

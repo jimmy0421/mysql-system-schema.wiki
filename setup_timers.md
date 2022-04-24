@@ -31,4 +31,4 @@ CREATE TABLE `setup_timers` (
 
 ------
 
-上一篇： [setup_objects表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/setup_objects) | 下一篇： [cond_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/cond_instances)
+上一篇： [setup_objects表](https://github.com/jimmy0421/mysql-system-schema/wiki/setup_objects) | 下一篇： [cond_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/cond_instances)

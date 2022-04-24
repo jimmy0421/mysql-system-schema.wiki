@@ -64,4 +64,4 @@ PLUGIN_LIBRARY_VERSION: NULL
 
 ------
 
-上一篇：`PARTITIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARTITIONS>`_ |下一篇：`PROCESSLIST表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROCESSLIST>`_ 
+上一篇：`PARTITIONS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PARTITIONS>`_ |下一篇：`PROCESSLIST表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PROCESSLIST>`_ 

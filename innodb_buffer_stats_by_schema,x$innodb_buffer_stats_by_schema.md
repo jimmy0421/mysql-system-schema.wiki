@@ -82,6 +82,6 @@ admin@localhost : sys 06:15:54> select * from x$innodb_buffer_stats_by_schema;
 
 ------
 
-上一篇： [host_summary_by_statement_type,x$host_summary_by_statement_type视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_summary_by_statement_type,x$host_summary_by_statement_type) | 
+上一篇： [host_summary_by_statement_type,x$host_summary_by_statement_type视图](https://github.com/jimmy0421/mysql-system-schema/wiki/host_summary_by_statement_type,x$host_summary_by_statement_type) | 
 
-下一篇： [innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_buffer_stats_by_table,x%24innodb_buffer_stats_by_table)
+下一篇： [innodb_buffer_stats_by_table,x$innodb_buffer_stats_by_table视图](https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_buffer_stats_by_table,x%24innodb_buffer_stats_by_table)

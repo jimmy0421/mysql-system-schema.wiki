@@ -172,4 +172,4 @@ MAX_TIMER_READ_ONLY: 0
 
 ------
 
-上一篇： [events_statements_summary_*表与prepared_statements_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances) | 下一篇： [objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8)
+上一篇： [events_statements_summary_*表与prepared_statements_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances) | 下一篇： [objects_summary_global_by_type表](https://github.com/jimmy0421/mysql-system-schema/wiki/objects_summary_global_by_type%E8%A1%A8)

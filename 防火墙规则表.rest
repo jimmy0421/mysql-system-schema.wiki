@@ -571,4 +571,4 @@ root@localhost : (none) 11:05:42> select * from information_schema.mysql_firewal
 
 ------
 
-上一篇：`audit_log_user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/audit_log_user%E8%A1%A8>`_ |下一篇：`firewall_users表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/firewall_users%E8%A1%A8>`_ 
+上一篇：`audit_log_user表 <https://github.com/jimmy0421/mysql-system-schema/wiki/audit_log_user%E8%A1%A8>`_ |下一篇：`firewall_users表 <https://github.com/jimmy0421/mysql-system-schema/wiki/firewall_users%E8%A1%A8>`_ 

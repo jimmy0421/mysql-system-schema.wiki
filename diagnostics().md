@@ -1156,4 +1156,4 @@ root@localhost : sys 12:56:14> notee;
 
 ------
 
-上一篇： [create_synonym_db()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/create_synonym_db()) | 下一篇： [execute_prepared_stmt()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/execute_prepared_stmt())
+上一篇： [create_synonym_db()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/create_synonym_db()) | 下一篇： [execute_prepared_stmt()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/execute_prepared_stmt())

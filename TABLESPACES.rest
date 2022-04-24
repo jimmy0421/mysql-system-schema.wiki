@@ -35,4 +35,4 @@ CREATE TEMPORARY TABLE `TABLESPACES` (
 
 ------
 
-上一篇：`TABLES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLES>`_ |下一篇：`TABLE_CONSTRAINTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ 
+上一篇：`TABLES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TABLES>`_ |下一篇：`TABLE_CONSTRAINTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TABLE_CONSTRAINTS>`_ 

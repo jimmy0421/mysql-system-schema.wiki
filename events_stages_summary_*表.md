@@ -92,4 +92,4 @@ admin@localhost : performance_schema 03:36:18> select * from events_stages_summa
 
 ------
 
-上一篇： [events_waits_summary_*表与objects_summary_global_by_type表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type) | 下一篇： [events_statements_summary_*表与prepared_statements_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances)
+上一篇： [events_waits_summary_*表与objects_summary_global_by_type表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_waits_summary_*%E8%A1%A8%E4%B8%8Eobjects_summary_global_by_type) | 下一篇： [events_statements_summary_*表与prepared_statements_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_statements_summary_*%E8%A1%A8%E4%B8%8Eprepared_statements_instances)

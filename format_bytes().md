@@ -80,4 +80,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [extract_table_from_file_name()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/extract_table_from_file_name()) | 下一篇： [format_path()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_path())
+上一篇： [extract_table_from_file_name()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/extract_table_from_file_name()) | 下一篇： [format_path()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/format_path())

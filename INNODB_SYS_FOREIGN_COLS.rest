@@ -35,4 +35,4 @@ root@localhost : (none) 11:44:52> SELECT * FROM INFORMATION_SCHEMA.INNODB_SYS_FO
 
 ------
 
-上一篇：`INNODB_METRICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_METRICS>`_ |下一篇：`INNODB_CMPMEM和INNODB_CMPMEM_RESET表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_CMPMEM%E5%92%8CINNODB_CMPMEM_RESET>`_ 
+上一篇：`INNODB_METRICS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_METRICS>`_ |下一篇：`INNODB_CMPMEM和INNODB_CMPMEM_RESET表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_CMPMEM%E5%92%8CINNODB_CMPMEM_RESET>`_ 

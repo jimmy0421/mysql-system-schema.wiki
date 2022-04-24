@@ -42,4 +42,4 @@ root@localhost : test 11:58:58> SELECT * FROM INFORMATION_SCHEMA.INNODB_FT_CONFI
 
 ------
 
-上一篇：`INNODB_SYS_DATAFILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ |下一篇：`INNODB_SYS_VIRTUAL表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_VIRTUAL>`_ 
+上一篇：`INNODB_SYS_DATAFILES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ |下一篇：`INNODB_SYS_VIRTUAL表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_VIRTUAL>`_ 

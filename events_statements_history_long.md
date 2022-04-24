@@ -5,4 +5,4 @@
 
 ------
 
-上一篇： [events_statements_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history) | 下一篇： [prepared_statements_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/prepared_statements_instances)
+上一篇： [events_statements_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_statements_history) | 下一篇： [prepared_statements_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/prepared_statements_instances)

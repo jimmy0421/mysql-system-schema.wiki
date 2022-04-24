@@ -95,4 +95,4 @@ stage/innodb/buffer pool load
 
 ------
 
-上一篇： [sys schema 初体验](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema-%E5%88%9D%E4%BD%93%E9%AA%8C) | 下一篇： [sys schema 目录列表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys-schema%E7%9B%AE%E5%BD%95)
+上一篇： [sys schema 初体验](https://github.com/jimmy0421/mysql-system-schema/wiki/sys-schema-%E5%88%9D%E4%BD%93%E9%AA%8C) | 下一篇： [sys schema 目录列表](https://github.com/jimmy0421/mysql-system-schema/wiki/sys-schema%E7%9B%AE%E5%BD%95)

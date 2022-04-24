@@ -25,4 +25,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [sys_config表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config%E8%A1%A8) | 下一篇： [sys_config_update_set_user触发器](https://github.com/xiaoboluo768/mysql-system-schema/wiki/sys_config_update_set_user%E8%A7%A6%E5%8F%91%E5%99%A8)
+上一篇： [sys_config表](https://github.com/jimmy0421/mysql-system-schema/wiki/sys_config%E8%A1%A8) | 下一篇： [sys_config_update_set_user触发器](https://github.com/jimmy0421/mysql-system-schema/wiki/sys_config_update_set_user%E8%A7%A6%E5%8F%91%E5%99%A8)

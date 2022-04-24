@@ -67,4 +67,4 @@ CHARACTER_MAXIMUM_LENGTH: 64
 
 ------
 
-上一篇：`OPTIMIZER_TRACE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/OPTIMIZER_TRACE>`_ |下一篇：`PARTITIONS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PARTITIONS>`_ 
+上一篇：`OPTIMIZER_TRACE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/OPTIMIZER_TRACE>`_ |下一篇：`PARTITIONS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PARTITIONS>`_ 

@@ -59,4 +59,4 @@ admin@localhost : information_schema 06:48:10> select * from INNODB_SYS_TABLESPA
 
 ------
 
-上一篇：`INNODB_FT_INDEX_CACHE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_FT_INDEX_CACHE>`_ |下一篇：`INNODB_METRICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_METRICS>`_ 
+上一篇：`INNODB_FT_INDEX_CACHE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_FT_INDEX_CACHE>`_ |下一篇：`INNODB_METRICS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_METRICS>`_ 

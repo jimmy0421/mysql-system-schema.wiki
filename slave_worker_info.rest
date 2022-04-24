@@ -58,4 +58,4 @@ Checkpoint_master_log_name:
 
 ------
 
-上一篇：`slave_relay_log_info表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_relay_log_info>`_ |下一篇：`日志表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8>`_ 
+上一篇：`slave_relay_log_info表 <https://github.com/jimmy0421/mysql-system-schema/wiki/slave_relay_log_info>`_ |下一篇：`日志表 <https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%97%A5%E5%BF%97%E8%A1%A8>`_ 

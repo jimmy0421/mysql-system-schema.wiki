@@ -66,4 +66,4 @@ root@localhost : information_schema 12:26:23> show collation where COLLATION='ut
 
 ------
 
-上一篇：`CHARACTER_SETS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/CHARACTER_SETS>`_ |下一篇：`COLLATION_CHARACTER_SET_APPLICABILITY表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/COLLATION_CHARACTER_SET_APPLICABILITY>`_ 
+上一篇：`CHARACTER_SETS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/CHARACTER_SETS>`_ |下一篇：`COLLATION_CHARACTER_SET_APPLICABILITY表 <https://github.com/jimmy0421/mysql-system-schema/wiki/COLLATION_CHARACTER_SET_APPLICABILITY>`_ 

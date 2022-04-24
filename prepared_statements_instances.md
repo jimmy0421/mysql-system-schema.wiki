@@ -135,4 +135,4 @@ CREATE TABLE `prepared_statements_instances` (
 
 ------
 
-上一篇： [events_statements_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_statements_history_long) | 下一篇： [transacton tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/transacton-tables)
+上一篇： [events_statements_history_long表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_statements_history_long) | 下一篇： [transacton tables](https://github.com/jimmy0421/mysql-system-schema/wiki/transacton-tables)

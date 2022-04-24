@@ -64,4 +64,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [table_exists()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_exists()) | 下一篇： [extract_table_from_file_name()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/extract_table_from_file_name())
+上一篇： [table_exists()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/table_exists()) | 下一篇： [extract_table_from_file_name()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/extract_table_from_file_name())

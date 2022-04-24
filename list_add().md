@@ -89,4 +89,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [format_time()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/format_time()) | 下一篇： [list_drop()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/list_drop())
+上一篇： [format_time()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/format_time()) | 下一篇： [list_drop()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/list_drop())

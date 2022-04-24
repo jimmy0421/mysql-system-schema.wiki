@@ -62,4 +62,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [ps_thread_account()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_account()) | 下一篇： [ps_thread_stack()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_thread_stack())
+上一篇： [ps_thread_account()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_thread_account()) | 下一篇： [ps_thread_stack()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_thread_stack())

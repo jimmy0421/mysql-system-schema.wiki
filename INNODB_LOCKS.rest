@@ -60,4 +60,4 @@ lock_space: 115
 
 ------
 
-上一篇：`VIEWS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/VIEWS>`_ |下一篇：`INNODB_TRX表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_TRX>`_ 
+上一篇：`VIEWS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/VIEWS>`_ |下一篇：`INNODB_TRX表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_TRX>`_ 

@@ -27,4 +27,4 @@ root@localhost : mysql 04:51:37> select * from time_zone limit 1186,2;
 
 ------
 
-上一篇：`gtid_executed表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/gtid_executed>`_ |下一篇：`time_zone_leap_second表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_leap_second>`_ 
+上一篇：`gtid_executed表 <https://github.com/jimmy0421/mysql-system-schema/wiki/gtid_executed>`_ |下一篇：`time_zone_leap_second表 <https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_leap_second>`_ 

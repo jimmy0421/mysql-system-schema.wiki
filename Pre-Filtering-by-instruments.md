@@ -43,7 +43,7 @@ wait/synch/cond/myisam/MI_SORT_INFO::cond
     * 代码中变量的名称，格式为XXX（全局变量）或CCC::MMM（CCC表示一个类名，MMM表示在类CCC作用域中的一个成员对象），如：'wait/synch/cond/sql/COND_thread_cache' instruments中的COND_thread_cache，'wait/synch/mutex/mysys/THR_LOCK_myisam' instruments中的THR_LOCK_myisam，'wait/synch/mutex/sql/MYSQL_BIN_LOG::LOCK_index' instruments中的MYSQL_BIN_LOG::LOCK_index
 
 * setup_instruments中的instruments name层级结构图如下：
-![instruments_ structure](https://github.com/xiaoboluo768/mysql-system-schema/blob/master/image/instruments_structure.jpeg)
+![instruments_ structure](https://github.com/jimmy0421/mysql-system-schema/blob/master/image/instruments_structure.jpeg)
 
 * 在setup_instruments表中的instruments顶级instruments 组件分类如下：
   * Idle Instrument 组件：用于检测空闲事件的instruments，该instruments没有其他层级的组件，空闲事件收集时机如下：
@@ -148,4 +148,4 @@ admin@localhost : performance_schema 09:16:59> select * from setup_instruments w
 
 ------
 
-上一篇： [Pre Filtering 事件配置](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AE) | 下一篇： [Pre Filtering by objects](https://github.com/xiaoboluo768/mysql-system-schema/wiki/Pre-Filtering-by-objects)
+上一篇： [Pre Filtering 事件配置](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AE) | 下一篇： [Pre Filtering by objects](https://github.com/jimmy0421/mysql-system-schema/wiki/Pre-Filtering-by-objects)

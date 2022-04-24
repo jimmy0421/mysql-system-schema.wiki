@@ -14,4 +14,4 @@
 
 ------
 
-上一篇：`权限变更的影响 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D>`_ |下一篇：`user表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/user>`_ 
+上一篇：`权限变更的影响 <https://github.com/jimmy0421/mysql-system-schema/wiki/%E6%9D%83%E9%99%90%E5%8F%98%E6%9B%B4%E7%9A%84%E5%BD%B1%E5%93%8D>`_ |下一篇：`user表 <https://github.com/jimmy0421/mysql-system-schema/wiki/user>`_ 

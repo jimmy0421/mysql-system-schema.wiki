@@ -84,4 +84,4 @@ Empty set (0.00 sec)
 
 ------
 
-上一篇：`TP_THREAD_STATE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_STATE>`_ |下一篇：`information_schema详解 附录 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95>`_ 
+上一篇：`TP_THREAD_STATE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TP_THREAD_STATE>`_ |下一篇：`information_schema详解 附录 <https://github.com/jimmy0421/mysql-system-schema/wiki/information_schema%E8%AF%A6%E8%A7%A3-%E9%99%84%E5%BD%95>`_ 

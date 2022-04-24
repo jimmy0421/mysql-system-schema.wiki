@@ -77,4 +77,4 @@ CREATE TABLE `events_stages_current` (
 
 ------
 
-上一篇： [events_waits_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_waits_history_long) | 下一篇： [events_stages_history表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_stages_history)
+上一篇： [events_waits_history_long表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_waits_history_long) | 下一篇： [events_stages_history表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_stages_history)

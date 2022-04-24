@@ -80,6 +80,6 @@ admin@localhost : sys 09:34:07> select * from x$io_global_by_file_by_latency lim
 
 ------
 
-上一篇： [io_global_by_file_by_bytes,x$io_global_by_file_by_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_file_by_bytes,x$io_global_by_file_by_bytes) | 
+上一篇： [io_global_by_file_by_bytes,x$io_global_by_file_by_bytes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/io_global_by_file_by_bytes,x$io_global_by_file_by_bytes) | 
 
-下一篇： [io_global_by_wait_by_bytes,x$io_global_by_wait_by_bytes视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/io_global_by_wait_by_bytes,x%24io_global_by_wait_by_bytes)
+下一篇： [io_global_by_wait_by_bytes,x$io_global_by_wait_by_bytes视图](https://github.com/jimmy0421/mysql-system-schema/wiki/io_global_by_wait_by_bytes,x%24io_global_by_wait_by_bytes)

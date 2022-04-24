@@ -25,4 +25,4 @@
 
 ------
 
-上一篇：`slow_log表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slow_log>`_ |下一篇：`help_category表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/help_category>`_ 
+上一篇：`slow_log表 <https://github.com/jimmy0421/mysql-system-schema/wiki/slow_log>`_ |下一篇：`help_category表 <https://github.com/jimmy0421/mysql-system-schema/wiki/help_category>`_ 

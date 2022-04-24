@@ -40,4 +40,4 @@ root@localhost : mysql 12:54:14> select * from tables_priv;
 
 ------
 
-上一篇：`db表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/db>`_ |下一篇：`columns_priv表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/columns_priv>`_ 
+上一篇：`db表 <https://github.com/jimmy0421/mysql-system-schema/wiki/db>`_ |下一篇：`columns_priv表 <https://github.com/jimmy0421/mysql-system-schema/wiki/columns_priv>`_ 

@@ -50,4 +50,4 @@ mysql>  SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'p
 
 ------
 
-上一篇： [events_transactions_history_long表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/events_transactions_history_long) | 下一篇： [accounts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/accounts)
+上一篇： [events_transactions_history_long表](https://github.com/jimmy0421/mysql-system-schema/wiki/events_transactions_history_long) | 下一篇： [accounts表](https://github.com/jimmy0421/mysql-system-schema/wiki/accounts)

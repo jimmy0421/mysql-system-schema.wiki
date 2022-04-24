@@ -62,4 +62,4 @@ admin@localhost : information_schema 06:52:25> select * from INNODB_SYS_TABLESTA
 
 ------
 
-上一篇：`INNODB_SYS_FOREIGN表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FOREIGN>`_ |下一篇：`TP_THREAD_GROUP_STATE表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TP_THREAD_GROUP_STATE>`_ 
+上一篇：`INNODB_SYS_FOREIGN表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_FOREIGN>`_ |下一篇：`TP_THREAD_GROUP_STATE表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TP_THREAD_GROUP_STATE>`_ 

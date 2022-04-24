@@ -90,4 +90,4 @@ trx_autocommit_non_locking: 0
 
 ------
 
-上一篇：`INNODB_LOCKS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_LOCKS>`_ |下一篇：`INNODB_SYS_DATAFILES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ 
+上一篇：`INNODB_LOCKS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_LOCKS>`_ |下一篇：`INNODB_SYS_DATAFILES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_DATAFILES>`_ 

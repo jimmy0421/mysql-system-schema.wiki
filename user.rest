@@ -142,4 +142,4 @@ Create_tablespace_priv: N
 
 ------
 
-上一篇：`MySQL 常见连接问题 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98>`_ |下一篇：`db表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/db>`_ 
+上一篇：`MySQL 常见连接问题 <https://github.com/jimmy0421/mysql-system-schema/wiki/MySQL-%E5%B8%B8%E8%A7%81%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98>`_ |下一篇：`db表 <https://github.com/jimmy0421/mysql-system-schema/wiki/db>`_ 

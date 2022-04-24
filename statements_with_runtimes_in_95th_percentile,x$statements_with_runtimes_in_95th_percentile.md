@@ -128,6 +128,6 @@ rows_examined_avg: 0
 
 ------
 
-上一篇： [statements_with_full_table_scans,x$statements_with_full_table_scans视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_full_table_scans,x$statements_with_full_table_scans) | 
+上一篇： [statements_with_full_table_scans,x$statements_with_full_table_scans视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_full_table_scans,x$statements_with_full_table_scans) | 
 
-下一篇： [statements_with_sorting,x$statements_with_sorting视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_sorting,x%24statements_with_sorting)
+下一篇： [statements_with_sorting,x$statements_with_sorting视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_sorting,x%24statements_with_sorting)

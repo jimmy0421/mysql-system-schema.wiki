@@ -37,4 +37,4 @@ root@localhost : mysql 12:52:05> select * from func;
 
 ------
 
-上一篇：`event表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/event>`_ |下一篇：`gtid_executed表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/gtid_executed>`_ 
+上一篇：`event表 <https://github.com/jimmy0421/mysql-system-schema/wiki/event>`_ |下一篇：`gtid_executed表 <https://github.com/jimmy0421/mysql-system-schema/wiki/gtid_executed>`_ 

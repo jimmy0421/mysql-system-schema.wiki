@@ -20,4 +20,4 @@
 
 ------
 
-上一篇：`CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS>`_ | 下一篇：`mysql schema详解目录 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/mysql-schema%E8%AF%A6%E8%A7%A3>`_ 
+上一篇：`CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/CONNECTION_CONTROL_FAILED_LOGIN_ATTEMPTS>`_ | 下一篇：`mysql schema详解目录 <https://github.com/jimmy0421/mysql-system-schema/wiki/mysql-schema%E8%AF%A6%E8%A7%A3>`_ 

@@ -89,4 +89,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [list_add()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/list_add()) | 下一篇： [ps_is_account_enabled()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_is_account_enabled())
+上一篇： [list_add()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/list_add()) | 下一篇： [ps_is_account_enabled()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_is_account_enabled())

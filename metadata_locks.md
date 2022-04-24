@@ -86,4 +86,4 @@ CREATE TABLE `metadata_locks` (
 
 ------
 
-上一篇： [replication_group_members表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_group_members) | 下一篇： [table_handles表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_handles)
+上一篇： [replication_group_members表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_group_members) | 下一篇： [table_handles表](https://github.com/jimmy0421/mysql-system-schema/wiki/table_handles)

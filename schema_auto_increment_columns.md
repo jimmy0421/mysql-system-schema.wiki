@@ -74,6 +74,6 @@ admin@localhost : sys 11:11:58> select * from schema_auto_increment_columns limi
 
 ------
 
-上一篇： [ps_check_lost_instrumentation视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_check_lost_instrumentation) | 
+上一篇： [ps_check_lost_instrumentation视图](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_check_lost_instrumentation) | 
 
-下一篇： [schema_index_statistics,x$schema_index_statistics视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_index_statistics,x%24schema_index_statistics)
+下一篇： [schema_index_statistics,x$schema_index_statistics视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_index_statistics,x%24schema_index_statistics)

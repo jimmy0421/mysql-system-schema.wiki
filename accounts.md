@@ -32,4 +32,4 @@ CREATE TABLE `accounts` (
 
 ------
 
-上一篇： [connection tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-tables) | 下一篇： [hosts表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/hosts)
+上一篇： [connection tables](https://github.com/jimmy0421/mysql-system-schema/wiki/connection-tables) | 下一篇： [hosts表](https://github.com/jimmy0421/mysql-system-schema/wiki/hosts)

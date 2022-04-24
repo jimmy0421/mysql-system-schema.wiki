@@ -225,4 +225,4 @@ root@localhost Tue Jun 5 00:34:28 2018 00:34:28 [federated]>select * from mysql.
 
 ------
 
-上一篇：`time_zone_transition_type表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/time_zone_transition_type>`_ |下一篇：`slave_master_info表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/slave_master_info>`_ 
+上一篇：`time_zone_transition_type表 <https://github.com/jimmy0421/mysql-system-schema/wiki/time_zone_transition_type>`_ |下一篇：`slave_master_info表 <https://github.com/jimmy0421/mysql-system-schema/wiki/slave_master_info>`_ 

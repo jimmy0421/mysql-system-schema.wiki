@@ -71,4 +71,4 @@ AVG_COUNT_RESET: NULL
 
 ------
 
-上一篇：`INNODB_SYS_TABLESPACES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_TABLESPACES>`_ |下一篇：`INNODB_SYS_FOREIGN_COLS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/INNODB_SYS_FOREIGN_COLS>`_ 
+上一篇：`INNODB_SYS_TABLESPACES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_TABLESPACES>`_ |下一篇：`INNODB_SYS_FOREIGN_COLS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/INNODB_SYS_FOREIGN_COLS>`_ 

@@ -161,6 +161,6 @@ sort_merge_passes: 0
 
 ------
 
-上一篇： [session_ssl_status视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_ssl_status) | 
+上一篇： [session_ssl_status视图](https://github.com/jimmy0421/mysql-system-schema/wiki/session_ssl_status) | 
 
-下一篇： [statements_with_errors_or_warnings,x$statements_with_errors_or_warnings视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/statements_with_errors_or_warnings,x%24statements_with_errors_or_warnings)
+下一篇： [statements_with_errors_or_warnings,x$statements_with_errors_or_warnings视图](https://github.com/jimmy0421/mysql-system-schema/wiki/statements_with_errors_or_warnings,x%24statements_with_errors_or_warnings)

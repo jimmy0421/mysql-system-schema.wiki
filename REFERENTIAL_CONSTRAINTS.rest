@@ -46,4 +46,4 @@ UNIQUE_CONSTRAINT_SCHEMA: employees
 
 ------
 
-上一篇：`PROFILING表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROFILING>`_ |下一篇：`ROUTINES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ROUTINES>`_ 
+上一篇：`PROFILING表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PROFILING>`_ |下一篇：`ROUTINES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/ROUTINES>`_ 

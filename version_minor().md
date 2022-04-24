@@ -46,4 +46,4 @@ DELIMITER ;
 
 ------
 
-上一篇： [version_major()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_major()) | 下一篇： [version_patch()函数](https://github.com/xiaoboluo768/mysql-system-schema/wiki/version_patch())
+上一篇： [version_major()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/version_major()) | 下一篇： [version_patch()函数](https://github.com/jimmy0421/mysql-system-schema/wiki/version_patch())

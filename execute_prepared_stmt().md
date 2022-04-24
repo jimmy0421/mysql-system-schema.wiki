@@ -102,4 +102,4 @@ Query OK, 0 rows affected (0.01 sec)
 
 ------
 
-上一篇： [diagnostics()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/diagnostics()) | 下一篇： [ps_setup_disable_background_threads()存储过程](https://github.com/xiaoboluo768/mysql-system-schema/wiki/ps_setup_disable_background_threads())
+上一篇： [diagnostics()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/diagnostics()) | 下一篇： [ps_setup_disable_background_threads()存储过程](https://github.com/jimmy0421/mysql-system-schema/wiki/ps_setup_disable_background_threads())

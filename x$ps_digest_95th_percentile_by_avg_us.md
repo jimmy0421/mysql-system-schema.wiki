@@ -38,6 +38,6 @@ admin@localhost : sys 12:59:57> select * from x$ps_digest_95th_percentile_by_avg
 
 ------
 
-上一篇： [waits_global_by_latency,x$waits_global_by_latency视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/waits_global_by_latency,x$waits_global_by_latency) | 
+上一篇： [waits_global_by_latency,x$waits_global_by_latency视图](https://github.com/jimmy0421/mysql-system-schema/wiki/waits_global_by_latency,x$waits_global_by_latency) | 
 
-下一篇： [x$ps_digest_avg_latency_distribution视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/x%24ps_digest_avg_latency_distribution)
+下一篇： [x$ps_digest_avg_latency_distribution视图](https://github.com/jimmy0421/mysql-system-schema/wiki/x%24ps_digest_avg_latency_distribution)

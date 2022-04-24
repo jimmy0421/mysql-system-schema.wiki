@@ -45,4 +45,4 @@ CREATE TABLE `replication_applier_status_by_worker` (
 
 ------
 
-上一篇： [replication_applier_status_by_coordinator表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_applier_status_by_coordinator) | 下一篇： [replication_connection_configuration表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/replication_connection_configuration)
+上一篇： [replication_applier_status_by_coordinator表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_applier_status_by_coordinator) | 下一篇： [replication_connection_configuration表](https://github.com/jimmy0421/mysql-system-schema/wiki/replication_connection_configuration)

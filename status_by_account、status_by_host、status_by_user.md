@@ -86,4 +86,4 @@ CREATE TABLE `status_by_user` (
 
 ------
 
-上一篇： [memory_summary_*表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8) | 下一篇： [host_cache表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/host_cache)
+上一篇： [memory_summary_*表](https://github.com/jimmy0421/mysql-system-schema/wiki/memory_summary_*%E8%A1%A8) | 下一篇： [host_cache表](https://github.com/jimmy0421/mysql-system-schema/wiki/host_cache)

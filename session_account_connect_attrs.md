@@ -37,4 +37,4 @@ CREATE TABLE `session_account_connect_attrs` (
 
 ------
 
-上一篇： [connection attribute tables](https://github.com/xiaoboluo768/mysql-system-schema/wiki/connection-attribute-tables) | 下一篇： [session_connect_attrs表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/session_connect_attrs)
+上一篇： [connection attribute tables](https://github.com/jimmy0421/mysql-system-schema/wiki/connection-attribute-tables) | 下一篇： [session_connect_attrs表](https://github.com/jimmy0421/mysql-system-schema/wiki/session_connect_attrs)

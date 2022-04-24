@@ -41,4 +41,4 @@ CREATE TABLE `table_handles` (
 
 ------
 
-上一篇： [metadata_locks表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/metadata_locks) | 下一篇： [global_variables与session_variables表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables)
+上一篇： [metadata_locks表](https://github.com/jimmy0421/mysql-system-schema/wiki/metadata_locks) | 下一篇： [global_variables与session_variables表](https://github.com/jimmy0421/mysql-system-schema/wiki/global_variables%E4%B8%8Esession_variables)

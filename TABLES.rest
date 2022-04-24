@@ -115,4 +115,4 @@ show table status from sbtest like 'sbtest1';
 
 ------
 
-上一篇：`STATISTICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/STATISTICS>`_ |下一篇：`TABLESPACES表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/TABLESPACES>`_ 
+上一篇：`STATISTICS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/STATISTICS>`_ |下一篇：`TABLESPACES表 <https://github.com/jimmy0421/mysql-system-schema/wiki/TABLESPACES>`_ 

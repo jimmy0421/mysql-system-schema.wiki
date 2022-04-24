@@ -94,4 +94,4 @@ Create_tmp_table_priv: Y
 
 ------
 
-上一篇：`SCHEMATA表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/SCHEMATA>`_ |下一篇：`STATISTICS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/STATISTICS>`_ 
+上一篇：`SCHEMATA表 <https://github.com/jimmy0421/mysql-system-schema/wiki/SCHEMATA>`_ |下一篇：`STATISTICS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/STATISTICS>`_ 

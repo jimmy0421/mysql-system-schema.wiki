@@ -30,4 +30,4 @@ Empty set (0.01 sec)
 
 ------
 
-上一篇： [processlist,x$processlist视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/processlist,x$processlist) | 下一篇： [schema_auto_increment_columns视图](https://github.com/xiaoboluo768/mysql-system-schema/wiki/schema_auto_increment_columns)
+上一篇： [processlist,x$processlist视图](https://github.com/jimmy0421/mysql-system-schema/wiki/processlist,x$processlist) | 下一篇： [schema_auto_increment_columns视图](https://github.com/jimmy0421/mysql-system-schema/wiki/schema_auto_increment_columns)

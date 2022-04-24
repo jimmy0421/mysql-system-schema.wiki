@@ -29,4 +29,4 @@ CREATE TABLE `file_instances` (
 
 ------
 
-上一篇： [cond_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/cond_instances) | 下一篇： [mutex_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/mutex_instances)
+上一篇： [cond_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/cond_instances) | 下一篇： [mutex_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/mutex_instances)

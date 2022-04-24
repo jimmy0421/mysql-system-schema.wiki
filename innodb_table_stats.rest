@@ -41,4 +41,4 @@ sum_of_other_index_sizes: 2
 
 ------
 
-上一篇：`统计信息表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF%E8%A1%A8>`_ |下一篇：`innodb_index_stats表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_index_stats>`_ 
+上一篇：`统计信息表 <https://github.com/jimmy0421/mysql-system-schema/wiki/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF%E8%A1%A8>`_ |下一篇：`innodb_index_stats表 <https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_index_stats>`_ 

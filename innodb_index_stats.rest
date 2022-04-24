@@ -78,4 +78,4 @@ root@localhost : mysql 08:31:14> SELECT SUM(stat_value) pages, index_name, SUM(s
 
 ------
 
-上一篇：`innodb_table_stats表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/innodb_table_stats>`_ |下一篇：`ndb_binlog_index表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ndb_binlog_index>`_ 
+上一篇：`innodb_table_stats表 <https://github.com/jimmy0421/mysql-system-schema/wiki/innodb_table_stats>`_ |下一篇：`ndb_binlog_index表 <https://github.com/jimmy0421/mysql-system-schema/wiki/ndb_binlog_index>`_ 

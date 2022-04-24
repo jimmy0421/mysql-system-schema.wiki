@@ -36,4 +36,4 @@ CREATE TABLE `rwlock_instances` (
 
 ------
 
-上一篇： [mutex_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/mutex_instances) | 下一篇： [socket_instances表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/socket_instances)
+上一篇： [mutex_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/mutex_instances) | 下一篇： [socket_instances表](https://github.com/jimmy0421/mysql-system-schema/wiki/socket_instances)

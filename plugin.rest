@@ -27,4 +27,4 @@ root@localhost : mysql 01:00:20> select * from plugin;
 
 ------
 
-上一篇：`ndb_binlog_index表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/ndb_binlog_index>`_ |下一篇：`proc表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/proc>`_ 
+上一篇：`ndb_binlog_index表 <https://github.com/jimmy0421/mysql-system-schema/wiki/ndb_binlog_index>`_ |下一篇：`proc表 <https://github.com/jimmy0421/mysql-system-schema/wiki/proc>`_ 

@@ -83,4 +83,4 @@ CREATE TABLE `variables_by_thread` (
 
 ------
 
-上一篇： [table_handles表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/table_handles) | 下一篇： [global_status与session_status表](https://github.com/xiaoboluo768/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status)
+上一篇： [table_handles表](https://github.com/jimmy0421/mysql-system-schema/wiki/table_handles) | 下一篇： [global_status与session_status表](https://github.com/jimmy0421/mysql-system-schema/wiki/global_status%E4%B8%8Esession_status)

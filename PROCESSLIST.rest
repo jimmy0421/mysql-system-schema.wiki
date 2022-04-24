@@ -69,4 +69,4 @@ Command: Binlog Dump
 
 ------
 
-上一篇：`PLUGINS表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PLUGINS>`_ |下一篇：`PROFILING表 <https://github.com/xiaoboluo768/mysql-system-schema/wiki/PROFILING>`_ 
+上一篇：`PLUGINS表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PLUGINS>`_ |下一篇：`PROFILING表 <https://github.com/jimmy0421/mysql-system-schema/wiki/PROFILING>`_ 
